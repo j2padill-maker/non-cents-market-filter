@@ -2,7 +2,7 @@
   "ticker": "NET",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-11-26T16:48:27.433314-08:00",
+  "generated_at": "2026-11-28T19:03:37.050896-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,46 +17,46 @@
   ],
   "news": [
     {
-      "headline": "Capital Group Growth ETF (CGGR) Adds Rubrik and Rocket on Nov. 24",
+      "headline": "Are recent outages bad for software?",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=c2bcff35ca505d54466ef0a6aff559c5d0c88b88008ad2e4af2c695a2be45e61",
-      "datetime": 1795691054,
-      "summary": "The fund bought $43.4 million of Rubrik and $17.4 million of Rocket Cos. while selling $123.2 million of Nvidia."
+      "url": "https://finnhub.io/api/news?id=bfbf14687675e84b21fcb9c7e5a1ae2c61adaa3a1bcdc2c669bc42acdb209c23",
+      "datetime": 1795837187,
+      "summary": "Investing.com -- Recent system outages could weigh on consumption-based infrastructure software companies heading into 2027, though the broader software sector appears relatively insulated, according to Bernstein."
     },
     {
-      "headline": "Bridgewater Sees 1-in-3 Odds of a Destabilizing Cyberattack. CrowdStrike\u2019s Workload Is Already \u201cUp 50%\u201d",
+      "headline": "Cloudflare\u2019s CEO Says Its Post-Quantum Encryption May Really Be \u201cPost-AI Cryptography\u201d",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=ff2cf787e6d58880a9f2cb1dbdb7f6cf678861b3679396828b2d4fea6a9a1ca5",
-      "datetime": 1795650020,
-      "summary": "Key TakeawaysBridgewater is managing money on a one-in-three chance of an economically destabilizing cyberattack within a year, and incident-response firms are reportedly out of capacity. CrowdStrike\u2019s record $419 million of net new ARR, up 58%, shows the attack surge turning into subscription revenue."
+      "url": "https://finnhub.io/api/news?id=3abde57cc221db856a3f6127580ffc907635f9a24306463eb4551f64b82ec968",
+      "datetime": 1795786544,
+      "summary": "Key TakeawaysCloudflare CEO Matthew Prince said the company\u2019s move to post-quantum cryptography may turn out to be \u201cpost-AI cryptography,\u201d after an unverified rumor that AI labs\u2019 math work could crack RSA encryption. Cloudflare has promised never to charge for that encryption, so it pays off through the paid products customers buy once their traffic runs on its network."
     },
     {
-      "headline": "Amdocs (DOX) Stock Is Up 4.6% Today Without Company News",
+      "headline": "Why Is Cloudflare Stock Rallying Today?",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=0f10daf10baba866b3663886d183c8a8771e4cd495d343650c3d5a1c7c22a39e",
-      "datetime": 1795630513,
-      "summary": "Amdocs shares rose 4.6% on Wednesday, Nov. 25, without company-specific news, while the S&P 500 and software stocks fell."
+      "url": "https://finnhub.io/api/news?id=a66e1006036e0192a39f79c8a1ebc06c23f7e3bd8ea8d75fe8e420ba58748b69",
+      "datetime": 1795786108,
+      "summary": "Shares of Cloudflare (NYSE:NET) rose 4. 4% to $295."
     },
     {
-      "headline": "Satya Nadella Says \u201cthe Floor of Cyber Attacks Has Fallen.\u201d Microsoft Just Declared Code Red After a 24-Hour Outage",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=eb988cfef575f0e403fa91b362b06adb93fb7da74a2ff8b101c76ffbed901251",
-      "datetime": 1795629816,
-      "summary": "Key TakeawaysMicrosoft declared a code red after a 24-hour outage hit Outlook, Teams and Copilot, and it wants to fix future global problems within an hour. Satya Nadella says AI has made cyberattacks easier and fixes must go live instantly, making reliability an ongoing cost."
+      "headline": "Corning shares are trading lower after the company reported Q1 financial results and issued Q2 sales guidance below estimates.",
+      "source": "Benzinga",
+      "url": "https://finnhub.io/api/news?id=c954b68e7a6d5cb8146fc4a50d3bc8b5fac59d105af5c70d152432b65a3f784e",
+      "datetime": 1795782052,
+      "summary": ""
     },
     {
-      "headline": "Backblaze (BLZE) Stock Is Down 10.5% Today in AI-Driven Tech Selloff",
+      "headline": "CrowdStrike CEO Predicts \u201cMore Agents Than Humans on the Internet.\u201d That\u2019s His Case for a $43.9 Billion Zscaler Deal",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=ddf933347759a271a8afc73969be73ebc5035decb7499f7f3dac2b2076a479ff",
-      "datetime": 1795624221,
-      "summary": "On Wednesday, Nov. 25, Backblaze shares fell 10.5% as a tech selloff hit cloud and software stocks, without company-specific news."
+      "url": "https://finnhub.io/api/news?id=75ad246d6fccaebfa90b4c9ae3b2be8c71910f55735d6221c0249db3c57ad8d4",
+      "datetime": 1795761633,
+      "summary": "Key TakeawaysCrowdStrike agreed to buy Zscaler in an all-stock deal valued at $43. 9 billion, and its stock fell 9% on the news."
     },
     {
-      "headline": "Should Analyst Top Pick Require Action From Cloudflare Stock Investors?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=66e5cdbcf4fcc9e6f1a692ced7b854996614240cbb4d6c5875c2f1d255507c5c",
-      "datetime": 1795615999,
-      "summary": "Cloudflare has recently been highlighted for its role in cloud, AI and cybersecurity infrastructure, with attention on its expanding solutions portfolio, subscription-based model and position in enterprise security and networking workloads. Sector reaction to a large cybersecurity acquisition and the use of Cloudflare Registrar in the Nova Registry and Linkme partnership both point to rising inter"
+      "headline": "Cloudflare Short Interest Rises After Third-Quarter Results",
+      "source": "Benzinga",
+      "url": "https://finnhub.io/api/news?id=0b022fe6a6dbb45dc7d27617e604910162ef817f5a2ca750849b6db07b1161e4",
+      "datetime": 1795694414,
+      "summary": "Cloudflare Inc. (NYSE:NET) short sellers added to their positions following the company\u2019s Q3 2026 results.Short interest rose 12.20% to 8.93 million shares as of the Nov. 13 settlement date, from 7.96 million at the"
     }
   ],
   "filings": [
@@ -82,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-11-25",
+  "data_asof": "2026-11-27",
   "price": {
-    "last": 283.3,
-    "open": 275.51,
-    "prev_close": 287.29,
-    "move_day_pct": -1.39,
-    "move_open_close_pct": 2.83,
-    "move_week_pct": -5.85
+    "last": 296.79,
+    "open": 291.76,
+    "prev_close": 283.3,
+    "move_day_pct": 4.76,
+    "move_open_close_pct": 1.72,
+    "move_week_pct": -2.27
   },
   "indicators": {
     "rsi14": {
-      "value": 45.3,
+      "value": 49.7,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -6.096,
-      "signal": -6.352,
-      "hist": 0.256,
-      "hist_prev": 0.643,
-      "read": "Bullish \u2014 MACD above signal"
+      "macd": -5.204,
+      "signal": -6.122,
+      "hist": 0.919,
+      "hist_prev": 0.256,
+      "read": "Bullish \u2014 MACD above signal, momentum building"
     },
     "bollinger_pctb": {
-      "upper": 325.77,
-      "lower": 251.05,
-      "mid": 288.41,
-      "pctb": 0.432,
+      "upper": 323.96,
+      "lower": 251.51,
+      "mid": 287.73,
+      "pctb": 0.625,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 76.85,
-      "read": "77% above its 52-week low"
+      "value": 85.27,
+      "read": "85% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -21.51,
-      "read": "22% below its 52-week high"
+      "value": -17.77,
+      "read": "18% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 257.93,
-      "pct": 9.84,
-      "read": "10% above its 200-day average \u2014 long-term uptrend"
+      "ma200": 258.47,
+      "pct": 14.83,
+      "read": "15% above its 200-day average \u2014 long-term uptrend"
     },
     "atr14": {
-      "value": 21.85,
-      "pct_of_price": 7.71,
+      "value": 21.36,
+      "pct_of_price": 7.2,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.63,
-      "read": "Roughly average volume"
+      "value": 0.39,
+      "read": "Light \u2014 quiet trading"
     },
     "mfi14": {
-      "value": 61.1,
+      "value": 55.8,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 160.19,
   "high_52w": 360.93,
-  "ma50": 316.88,
-  "ma200": 257.93
+  "ma50": 316.14,
+  "ma200": 258.47
 }

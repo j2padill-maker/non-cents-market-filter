@@ -2,7 +2,7 @@
   "ticker": "BOTZ",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-11-26T16:48:35.112055-08:00",
+  "generated_at": "2026-11-28T19:03:51.009499-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,13 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "AI Stock Swings: Has The Investment Story Changed?",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=71dfdd08cbebd1978f7b0da6aee1f7b36aee98c1b0abc5945d73c1f7683fbe0a",
+      "datetime": 1795744500,
+      "summary": "AI and tech stocks have seen some dramatic swings as investors weigh valuations, massive spending and the potential returns from AI."
+    },
     {
       "headline": "Navigating The Fog: Correction, Inflation, Interest Rates And AI",
       "source": "SeekingAlpha",
@@ -50,76 +57,69 @@
       "url": "https://finnhub.io/api/news?id=e422090fa969afd8aceb1db7d7c10c0d15f1b3ff8a2655cca6d26919fd2ab5af",
       "datetime": 1795506300,
       "summary": "We\u00e2\u0080\u0099re seeing rating compression in investment grade credit versus decompression in high yield."
-    },
-    {
-      "headline": "Jensen Huang Just Moved The Entire QQQ",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=d4e01a0d3564227f722cf523a0b772d5dfcb2f9cbfaa4affd1d3b96d5c165e6a",
-      "datetime": 1795491558,
-      "summary": "Nvidia (NVDA) stock is a strong buy, and QQQ is on a three-month hold; Huang\u00e2\u0080\u0099s return highlights key-person and semiconductor risks."
     }
   ],
   "filings": [],
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-11-25",
+  "data_asof": "2026-11-27",
   "price": {
-    "last": 29.23,
-    "open": 28.42,
-    "prev_close": 29.47,
-    "move_day_pct": -0.81,
-    "move_open_close_pct": 2.85,
-    "move_week_pct": -1.62
+    "last": 30.26,
+    "open": 30.13,
+    "prev_close": 29.23,
+    "move_day_pct": 3.52,
+    "move_open_close_pct": 0.43,
+    "move_week_pct": 4.34
   },
   "indicators": {
     "rsi14": {
-      "value": 38.1,
-      "read": "Oversold"
+      "value": 44.9,
+      "read": "Neutral"
     },
     "macd": {
-      "macd": -1.235,
-      "signal": -1.139,
-      "hist": -0.096,
-      "hist_prev": -0.15,
-      "read": "Bearish \u2014 MACD below signal"
+      "macd": -1.116,
+      "signal": -1.135,
+      "hist": 0.019,
+      "hist_prev": -0.096,
+      "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 33.89,
-      "lower": 27.82,
-      "mid": 30.85,
-      "pctb": 0.233,
+      "upper": 33.5,
+      "lower": 27.89,
+      "mid": 30.69,
+      "pctb": 0.422,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 6.91,
+      "value": 10.68,
       "read": "Just off its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -29.75,
-      "read": "30% below its 52-week high"
+      "value": -27.28,
+      "read": "27% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 35.95,
-      "pct": -18.69,
-      "read": "19% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 35.91,
+      "pct": -15.73,
+      "read": "16% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 0.98,
-      "pct_of_price": 3.36,
+      "value": 0.99,
+      "pct_of_price": 3.26,
       "read": "Elevated volatility"
     },
     "rel_volume": {
-      "value": 1.4,
-      "read": "Above-average volume"
+      "value": 0.49,
+      "read": "Light \u2014 quiet trading"
     },
     "mfi14": {
-      "value": 32.7,
+      "value": 37.5,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 27.34,
   "high_52w": 41.61,
-  "ma50": 33.16,
-  "ma200": 35.95
+  "ma50": 33.06,
+  "ma200": 35.91
 }

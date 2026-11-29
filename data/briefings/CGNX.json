@@ -2,7 +2,7 @@
   "ticker": "CGNX",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-11-26T16:48:30.408830-08:00",
+  "generated_at": "2026-11-28T19:03:42.224162-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,13 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "Dividend Champion, Contender, And Challenger Highlights: Week November 29",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=7f5a7e214d69d543468aa4db0db96e64820b5ebff89b1a65861a47c9e5b89edc",
+      "datetime": 1795816339,
+      "summary": "Dividend Champions, Contenders and Challengers: this week's roundup lists companies that changed payouts and upcoming ex-dividend dates and pay dates."
+    },
     {
       "headline": "Asia-Pacific Digital Transformation Market: Size, Trends, and Forecast (2026-2034) Featuring Intelligence on Accenture, Google (Alphabet), IBM, Microsoft, Oracle, HPE, SAP, EMC (Dell EMC), Cognex, Adobe and Siemens",
       "source": "Yahoo",
@@ -36,27 +43,6 @@
       "url": "https://finnhub.io/api/news?id=5ef0bce2e0ba814a77ad40d679642615d9929592c97ee04ea6d1e7d0b2a03f14",
       "datetime": 1795443353,
       "summary": ""
-    },
-    {
-      "headline": "Cognex Sees More Margin Upside, Targets Deeper Customer Ties in 2027",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=8bbdb1db3fbc08e01d20b8e2402d8d8bd5dda987c55f6bca513bcc6a8ae26aca",
-      "datetime": 1795270329,
-      "summary": "Cognex (NASDAQ:CGNX) sees room to expand margins further and plans to shift its sales focus toward deepening relationships with recently acquired customers, Chief Financial Officer Dennis Fehr said at a Stephens conference in Nashville. Fehr also outlined the rationale for the company\u2019s announced R"
-    },
-    {
-      "headline": "Phaos Technology Shares Halted On Circuit Breaker To The Downside, Stock Now Down -47.57%",
-      "source": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=ddb6c18d9d2a8e4a1cb94ba37a0952ae16edfd9b683db2d55328ce750b9e77aa",
-      "datetime": 1795185854,
-      "summary": ""
-    },
-    {
-      "headline": "Cognex (CGNX) Stock Looks Fully Priced After A 38% Run",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=183e49d997bebe8a1659d0d0dfb23284fa23fe4556c93f3767f60e871cdac1d3",
-      "datetime": 1795137286,
-      "summary": "Cognex has delivered a 37.5% gain over the past year, even after a recent pullback, which puts fresh focus on whether that climb is supported by the cash the business can generate over time. With the stock now around US$47.66 at the last close, the key issue is how that price lines up against the value implied by its future cash flows. The 37.5% rise over the last 12 months means anyone looking at"
     }
   ],
   "filings": [
@@ -82,63 +68,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-11-25",
+  "data_asof": "2026-11-27",
   "price": {
-    "last": 46.91,
-    "open": 44.55,
-    "prev_close": 46.48,
-    "move_day_pct": 0.93,
-    "move_open_close_pct": 5.3,
-    "move_week_pct": -4.34
+    "last": 48.41,
+    "open": 48.93,
+    "prev_close": 46.91,
+    "move_day_pct": 3.2,
+    "move_open_close_pct": -1.06,
+    "move_week_pct": 1.57
   },
   "indicators": {
     "rsi14": {
-      "value": 39.9,
-      "read": "Oversold"
+      "value": 43.7,
+      "read": "Neutral"
     },
     "macd": {
-      "macd": -2.715,
-      "signal": -2.617,
-      "hist": -0.099,
-      "hist_prev": -0.179,
-      "read": "Bearish \u2014 MACD below signal"
+      "macd": -2.521,
+      "signal": -2.597,
+      "hist": 0.076,
+      "hist_prev": -0.099,
+      "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 58.33,
-      "lower": 42.66,
-      "mid": 50.5,
-      "pctb": 0.271,
+      "upper": 56.84,
+      "lower": 43.1,
+      "mid": 49.97,
+      "pctb": 0.386,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 35.62,
-      "read": "36% above its 52-week low"
+      "value": 39.95,
+      "read": "40% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -35.02,
-      "read": "35% below its 52-week high"
+      "value": -32.94,
+      "read": "33% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 58.53,
-      "pct": -19.85,
-      "read": "20% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 58.56,
+      "pct": -17.33,
+      "read": "17% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 2.98,
-      "pct_of_price": 6.35,
+      "value": 2.91,
+      "pct_of_price": 6.01,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.84,
-      "read": "Roughly average volume"
+      "value": 0.38,
+      "read": "Light \u2014 quiet trading"
     },
     "mfi14": {
-      "value": 35.3,
+      "value": 41.4,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 34.59,
   "high_52w": 72.19,
-  "ma50": 55.76,
-  "ma200": 58.53
+  "ma50": 55.51,
+  "ma200": 58.56
 }

@@ -2,7 +2,7 @@
   "ticker": "TOELF",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-11-26T16:48:25.412731-08:00",
+  "generated_at": "2026-11-28T19:03:33.637236-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,20 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "SoftBank Group Stocks Jump 7.32% as AI Rebound Lifts Tokyo After a 14.83% Rout",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=620f5cf3823aaab3d5c1273067dc90896fced985ab8cfe5affc32a6076cfd682",
+      "datetime": 1795718907,
+      "summary": "The OpenAI investor recovered about two-fifths of Wednesday's plunge as Kioxia surged 12.6% and the Nikkei closed 0.9% higher."
+    },
+    {
+      "headline": "Global markets rebound as tech shares recover and tariff fears ease",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=2b478c0a3a7398e0180f83a1d6188f2c734afeaa505a7a0823ea013b17ed5139",
+      "datetime": 1795687636,
+      "summary": "Asian stocks staged a rebound on Thursday from another hard day of selling as trading in the tech sector stabilised, while investors took in their stride a fresh round of proposed US tariffs.View on euronews"
+    },
     {
       "headline": "Why My Analysis Points to Nearly 40% Semiconductor Equipment Growth in 2026",
       "source": "Yahoo",
@@ -43,83 +57,69 @@
       "url": "https://finnhub.io/api/news?id=d923e198bd8fb09d4112fd2b7ed2e4ffac341567214a31b78a586c7c7668ebb1",
       "datetime": 1795569172,
       "summary": "SoftBank shares fell about 10% in Tokyo as Samsung and SK Hynix lost over 7% in an AI-linked Asian chip sell-off."
-    },
-    {
-      "headline": "Asian stocks rally after Wall Street rebound as Jensen Huang returns as Nvidia\u2019s CEO",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=7f5d81a3a41a511f97040b73e0259305cee5b85e387e0edf9f8d7de2928acb61",
-      "datetime": 1795491085,
-      "summary": "HONG KONG (AP) \u2014 Asian stocks advanced after a rally on Wall Street as Jensen Huang returned as Nvidia\u2019s CEO, while U. futures edged higher and oil prices fell."
-    },
-    {
-      "headline": "Nikkei 225 Falls 4.5% and SoftBank Plunges 15% as Wall Street\u2019s AI Selloff Puts Asian Stocks on Track for Their Worst Week Since 2020",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=eb9b2d4859a9e685b16b9ead3374df3a6c2097b58c66488b6276ea4f17a69a30",
-      "datetime": 1795146068,
-      "summary": "The Nikkei 225 fell 4.5% in Friday's morning session and SoftBank plunged 15% as Wall Street's AI selloff reached Asia. Taiwan lost 10% in two sessions. Here is what fell most, why, and what it means for U.S. holders of Asia funds."
     }
   ],
   "filings": [],
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-11-25",
+  "data_asof": "2026-11-27",
   "price": {
-    "last": 49.15,
-    "open": 45.86,
-    "prev_close": 51.62,
-    "move_day_pct": -4.78,
-    "move_open_close_pct": 7.17,
-    "move_week_pct": -8.35
+    "last": 51.0,
+    "open": 50.21,
+    "prev_close": 49.15,
+    "move_day_pct": 3.76,
+    "move_open_close_pct": 1.57,
+    "move_week_pct": -4.64
   },
   "indicators": {
     "rsi14": {
-      "value": 38.1,
-      "read": "Oversold"
+      "value": 41.1,
+      "read": "Neutral"
     },
     "macd": {
-      "macd": -3.706,
-      "signal": -3.499,
-      "hist": -0.207,
-      "hist_prev": -0.091,
-      "read": "Bearish \u2014 MACD below signal, momentum building to the downside"
+      "macd": -3.647,
+      "signal": -3.528,
+      "hist": -0.118,
+      "hist_prev": -0.207,
+      "read": "Bearish \u2014 MACD below signal"
     },
     "bollinger_pctb": {
-      "upper": 65.47,
-      "lower": 46.84,
-      "mid": 56.16,
-      "pctb": 0.124,
-      "read": "Near the lower band"
+      "upper": 64.49,
+      "lower": 46.59,
+      "mid": 55.54,
+      "pctb": 0.246,
+      "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 30.74,
-      "read": "31% above its 52-week low"
+      "value": 35.66,
+      "read": "36% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -48.7,
-      "read": "49% below its 52-week high"
+      "value": -46.77,
+      "read": "47% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 64.45,
-      "pct": -23.74,
-      "read": "24% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 64.44,
+      "pct": -20.86,
+      "read": "21% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 4.2,
-      "pct_of_price": 8.55,
+      "value": 4.08,
+      "pct_of_price": 7.99,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.57,
-      "read": "Roughly average volume"
+      "value": 2.22,
+      "read": "Heavy volume \u2014 well above average"
     },
     "mfi14": {
-      "value": 65.7,
+      "value": 69.7,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 37.59,
   "high_52w": 95.82,
-  "ma50": 64.38,
-  "ma200": 64.45
+  "ma50": 64.14,
+  "ma200": 64.44
 }

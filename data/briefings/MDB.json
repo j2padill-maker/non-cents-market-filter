@@ -2,7 +2,7 @@
   "ticker": "MDB",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-11-26T16:48:14.725096-08:00",
+  "generated_at": "2026-11-28T19:03:19.106801-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,20 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "MongoDB Set to Report Q3 Earnings: Is the MDB Stock a Smart Buy?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=526a11ed736e28581f491cb1f670ed26bb9f95f1ba7af99d0bfa9be85007a349",
+      "datetime": 1795796220,
+      "summary": "MDB heads into Q3 earnings with strong Atlas demand, expanding AI adoption and potential for an earnings beat, strengthening its investment appeal."
+    },
+    {
+      "headline": "76% Upside for Snowflake? Citi Thinks So, and Here\u2019s How",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=868ee70082e552775a9b2fc06d27254a74621fd63922b302f6291c8e95145bdd",
+      "datetime": 1795780558,
+      "summary": "Key TakeawaysCiti cut its Snowflake target to $470 from $490 on Nov. 25 and kept a Buy rating."
+    },
     {
       "headline": "MongoDB Stock (MDB): Wells Fargo Says Buy Ahead of Earnings After Positive Customer Survey",
       "source": "Yahoo",
@@ -43,20 +57,6 @@
       "url": "https://finnhub.io/api/news?id=93c12e1113c86cd04f399eb0c283d8635da8f6d60a0982d7e85fbeee58dffcac",
       "datetime": 1795687080,
       "summary": "MDB, VRT, and EXTR it to the Zacks Rank #1 (Strong Buy) growth stocks list on November 26, 2026."
-    },
-    {
-      "headline": "MongoDB Remains 'Database Provider of Choice' for GenAI Apps, RBC Says",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=00e5dd8077fb4782bde2a49e99c2a8e8263e2fb26c733fc96b0c9f14a24a0cf0",
-      "datetime": 1795621711,
-      "summary": "MongoDB (MDB) continues to be the \"database provider of choice\" for developing applications based on"
-    },
-    {
-      "headline": "Autodesk Q3 Earnings Beat on Strong Renewals, Revenues Rise Y/Y",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=c65e52763c6a7cbfb2f21a06370fc4e1d1d40f683206b26a0f1d77be841446ef",
-      "datetime": 1795621080,
-      "summary": "ADSK beats Q3 earnings and revenue estimates on strong renewals, construction momentum and operating leverage, while raising its fiscal 2027 outlook."
     }
   ],
   "filings": [
@@ -82,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-11-25",
+  "data_asof": "2026-11-27",
   "price": {
-    "last": 313.53,
-    "open": 293.6,
-    "prev_close": 308.5,
-    "move_day_pct": 1.63,
-    "move_open_close_pct": 6.79,
-    "move_week_pct": 2.22
+    "last": 320.12,
+    "open": 320.48,
+    "prev_close": 313.53,
+    "move_day_pct": 2.1,
+    "move_open_close_pct": -0.11,
+    "move_week_pct": 7.78
   },
   "indicators": {
     "rsi14": {
-      "value": 44.5,
+      "value": 46.8,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -15.109,
-      "signal": -15.038,
-      "hist": -0.071,
-      "hist_prev": -1.212,
-      "read": "Bearish \u2014 MACD below signal"
+      "macd": -13.531,
+      "signal": -14.737,
+      "hist": 1.206,
+      "hist_prev": -0.071,
+      "read": "Bullish \u2014 MACD above signal, momentum building"
     },
     "bollinger_pctb": {
-      "upper": 366.64,
-      "lower": 279.44,
-      "mid": 323.04,
-      "pctb": 0.391,
+      "upper": 352.88,
+      "lower": 286.72,
+      "mid": 319.8,
+      "pctb": 0.505,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 38.76,
-      "read": "39% above its 52-week low"
+      "value": 41.68,
+      "read": "42% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -33.61,
-      "read": "34% below its 52-week high"
+      "value": -32.22,
+      "read": "32% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 332.32,
-      "pct": -5.65,
-      "read": "6% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 332.1,
+      "pct": -3.61,
+      "read": "4% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 21.9,
-      "pct_of_price": 6.98,
+      "value": 21.02,
+      "pct_of_price": 6.57,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.69,
-      "read": "Roughly average volume"
+      "value": 0.47,
+      "read": "Light \u2014 quiet trading"
     },
     "mfi14": {
-      "value": 49.6,
+      "value": 47.7,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 225.95,
   "high_52w": 472.29,
-  "ma50": 354.59,
-  "ma200": 332.32
+  "ma50": 353.12,
+  "ma200": 332.1
 }

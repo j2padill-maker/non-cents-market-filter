@@ -2,7 +2,7 @@
   "ticker": "FSLY",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-11-26T16:48:39.217639-08:00",
+  "generated_at": "2026-11-28T19:03:59.043866-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,13 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "Comcast (CMCSA) Stock May Be A Bargain After Gaming Network News",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=6873c1e35443b0c0c222ad1b41fccc17c30b99f41437a369aae5a92b3ae8dd8e",
+      "datetime": 1795667942,
+      "summary": "Comcast shares have climbed in the short term but are still well below where they were five years ago, which puts fresh focus on whether the current price really lines up with what the business earns. With the spotlight back on its connectivity and media assets, the core issue for you is how much of Comcast's earnings story is already baked into the US$25.73 share price. Over the past 5 years the "
+    },
     {
       "headline": "Fastly vs. Okta: Which Technology Stock Is a Better Buy for 2027?",
       "source": "Yahoo",
@@ -43,20 +50,6 @@
       "url": "https://finnhub.io/api/news?id=7048e043d22f52376e0e42cb943a41cb5a1b0ba31ebd572ed20ae2a1f3d9698a",
       "datetime": 1795309912,
       "summary": "Fastly has recently attracted more optimistic analyst views, with the Zacks consensus estimate for its full year earnings rising by 28.2% and the stock carrying a Zacks Rank of #2 (Buy), even as its broader Internet software peer group has faced weaker returns in 2026. What stands out for investors is that Fastly\u2019s strong year to date return of 65.6% has come in a year when the wider Internet soft"
-    },
-    {
-      "headline": "On June 30, ClearOne Declared A One-time Special Stock Dividend To Provide Its Legacy Stockholders With A 100% Stake In The Proceeds From An Eventual Sale, The Board Of Directors Fixed July 11, 2025 As The Record Date For The Special Stock Dividend, And Will Be Payable On July 18, 2025",
-      "source": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=60ace17f87a81cfaebed9f22dfdef47c76e3335e320f0f9f19e3983120d26a8f",
-      "datetime": 1795188355,
-      "summary": ""
-    },
-    {
-      "headline": "Are Computer and Technology Stocks Lagging  Fastly (FSLY) This Year?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=c911bcf7815b81060d6ba2bcd8b655b6d9da1025d324d6b8109d0f93ac1254f5",
-      "datetime": 1795182004,
-      "summary": "Here is how Fastly (FSLY) and Ambiq Micro, Inc. (AMBQ) have performed compared to their sector so far this year."
     }
   ],
   "filings": [
@@ -82,63 +75,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-11-25",
+  "data_asof": "2026-11-27",
   "price": {
-    "last": 15.74,
-    "open": 14.98,
-    "prev_close": 15.63,
-    "move_day_pct": 0.7,
-    "move_open_close_pct": 5.07,
-    "move_week_pct": -12.07
+    "last": 16.53,
+    "open": 16.24,
+    "prev_close": 15.74,
+    "move_day_pct": 5.02,
+    "move_open_close_pct": 1.79,
+    "move_week_pct": -1.96
   },
   "indicators": {
     "rsi14": {
-      "value": 39.0,
-      "read": "Oversold"
+      "value": 42.3,
+      "read": "Neutral"
     },
     "macd": {
-      "macd": -1.971,
-      "signal": -2.021,
-      "hist": 0.05,
-      "hist_prev": 0.004,
+      "macd": -1.84,
+      "signal": -1.985,
+      "hist": 0.145,
+      "hist_prev": 0.05,
       "read": "Bullish \u2014 MACD above signal, momentum building"
     },
     "bollinger_pctb": {
-      "upper": 23.48,
-      "lower": 12.03,
-      "mid": 17.75,
-      "pctb": 0.324,
+      "upper": 21.75,
+      "lower": 12.84,
+      "mid": 17.3,
+      "pctb": 0.414,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 97.74,
-      "read": "98% above its 52-week low"
+      "value": 107.66,
+      "read": "108% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -53.01,
-      "read": "53% below its 52-week high"
+      "value": -50.66,
+      "read": "51% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 22.18,
-      "pct": -29.04,
-      "read": "29% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 22.21,
+      "pct": -25.57,
+      "read": "26% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 1.87,
-      "pct_of_price": 11.9,
+      "value": 1.8,
+      "pct_of_price": 10.87,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.78,
-      "read": "Roughly average volume"
+      "value": 0.34,
+      "read": "Light \u2014 quiet trading"
     },
     "mfi14": {
-      "value": 53.3,
+      "value": 48.2,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 7.96,
   "high_52w": 33.5,
-  "ma50": 22.38,
-  "ma200": 22.18
+  "ma50": 22.22,
+  "ma200": 22.21
 }

@@ -2,7 +2,7 @@
   "ticker": "GNRC",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-11-26T16:48:28.584422-08:00",
+  "generated_at": "2026-11-28T19:03:39.246839-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,6 +17,34 @@
   ],
   "news": [
     {
+      "headline": "S&P 500 Top Movers: Gainers and Decliners in Today's US Session",
+      "source": "ChartMill",
+      "url": "https://finnhub.io/api/news?id=e788036fed1f195b48e92257128877a7b601d4c64fb3df5ee55d94afb3b7e490",
+      "datetime": 1795809975,
+      "summary": "S&P 500 top movers for today's US session: SNDK led gainers at 15.96%, while VRTX led decliners at -5.24% after an FDA PDUFA date extension."
+    },
+    {
+      "headline": "Generac Holdings (GNRC) Up 0.3% Since Last Earnings Report: Can It Continue?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=89ff1d179bd20bc24f42333859709fd3dc98711dc09feade8058a7f001adf833",
+      "datetime": 1795793426,
+      "summary": "Generac Holdings (GNRC) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues."
+    },
+    {
+      "headline": "Can Generac's Data Center Push Unlock a Multi-Year Growth Cycle?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=32965817869667ec6309ab3bc0b7eb5f4bfb3f4e9b4e6e0e0d6f03677c579778",
+      "datetime": 1795786920,
+      "summary": "GNRC's $4.5 billion data center backlog, Amazon supply deal and aggressive capacity expansion plans could pave the way for a multi-year growth cycle."
+    },
+    {
+      "headline": "Solar Stocks Diverge as Resilient Renewable Infrastructure Names Buck the Selloff",
+      "source": "ChartMill",
+      "url": "https://finnhub.io/api/news?id=e47d9f38132f140365f44cb1e44125e4945de5cd342b6dc6cede7a4bba83dc0e",
+      "datetime": 1795784764,
+      "summary": "Solar stocks are weak overall, but diversified renewable names like NEE, AES and GNRC show relative strength as investors discriminate by business mix."
+    },
+    {
       "headline": "Generac Holdings\u2019 (GNRC) Data Center Backlog Offsets Softer Home Demand",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=a5496de99c252692eae9be97d8377d98548fead26fa91ed4d6d855b965428d8f",
@@ -29,34 +57,6 @@
       "url": "https://finnhub.io/api/news?id=4a93b4122345b877d0292ae9a2a8abea03d2e1a3b4abb0568ccbd90f335cb37c",
       "datetime": 1795536297,
       "summary": "Diamond Hill Capital, a First Eagle Investment Management company, issued its Q3 2026 investor letter for its \u201cMid Cap Strategy\u201d. The letter can be downloaded here. Small- and mid-cap US equities fell in Q3, reversing gains from earlier in the year and underperforming larger-cap stocks. The decline, largely concentrated in September, followed the Federal Reserve\u2019s rate hike [\u2026]"
-    },
-    {
-      "headline": "DCP Midstream Says It Will Lay Off 10% Of Workforce, 300 Operational/Corporate Roles Across 17-States, Has Reduced Capital Budget To $250M",
-      "source": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=2f40821e66f472f9c148898ede1bd56f908f59c50193c8e73603f4a00a642fbe",
-      "datetime": 1795433453,
-      "summary": ""
-    },
-    {
-      "headline": "Generac Stock In Focus After Earnings Beat And Amazon Supply Deal",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=5850d7247851659fe14bd0e69ea670d8e74eb776ce92ef4f51a0f0a84253dc25",
-      "datetime": 1795220377,
-      "summary": "Generac Holdings reported Q3 2026 results with 16.2% revenue growth, better than expected adjusted EPS and EBITDA, and highlighted rapid data center demand. A long term Amazon supply agreement and a larger data center backlog illustrate how Generac Holdings is focusing on large scale power needs despite weaker residential energy storage. This article examines how Generac Holdings' investment narra"
-    },
-    {
-      "headline": "Is Generac Holdings (GNRC) Fully Valued As PWRmicro Wins Best In Show?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=2d080bcccf31138bd9e486a3d22067a65ebf1038e2e5b4cf0be9d5793f75a3d0",
-      "datetime": 1795216341,
-      "summary": "Generac Holdings (GNRC) is back on traders\u2019 screens after its PWRmicro product was named Best in Show in the 2026 Solar Power World Top Products Awards, coinciding with a sharp single day share move. Generac Holdings now trades at US$193.22 after a sharp one day pullback of about 5.8%. The share price return year to date is up 36.9%, with a 1 year total shareholder return of 32.3% and a 3 year tot"
-    },
-    {
-      "headline": "Generac (GNRC) Stock May Be 23% Undervalued Despite AI Backlog Growth",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=16908f999798cce813dc015a0b54dcc9f92b9ff178e20e732510be5a49245a7d",
-      "datetime": 1795212487,
-      "summary": "Generac Holdings has ridden a powerful demand story around power equipment for AI data centers, and the stock\u2019s strong run raises a basic question for you as an investor. Is the current share price properly grounded in the cash the business can generate, or has sentiment moved ahead of the underlying economics? Over the past 3 years the stock has returned 82.6%, which puts a lot of recent optimism"
     }
   ],
   "filings": [
@@ -82,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-11-25",
+  "data_asof": "2026-11-27",
   "price": {
-    "last": 203.99,
-    "open": 190.1,
-    "prev_close": 198.36,
-    "move_day_pct": 2.84,
-    "move_open_close_pct": 7.31,
-    "move_week_pct": -0.71
+    "last": 219.17,
+    "open": 208.51,
+    "prev_close": 203.99,
+    "move_day_pct": 7.44,
+    "move_open_close_pct": 5.11,
+    "move_week_pct": 6.87
   },
   "indicators": {
     "rsi14": {
-      "value": 54.0,
-      "read": "Neutral"
+      "value": 60.5,
+      "read": "Firm \u2014 approaching overbought"
     },
     "macd": {
-      "macd": 0.742,
-      "signal": -1.183,
-      "hist": 1.925,
-      "hist_prev": 1.78,
+      "macd": 2.435,
+      "signal": -0.46,
+      "hist": 2.895,
+      "hist_prev": 1.925,
       "read": "Bullish \u2014 MACD above signal, momentum building"
     },
     "bollinger_pctb": {
-      "upper": 214.06,
-      "lower": 174.21,
-      "mid": 194.13,
-      "pctb": 0.747,
-      "read": "Mid-band \u2014 no extreme"
+      "upper": 217.35,
+      "lower": 172.5,
+      "mid": 194.93,
+      "pctb": 1.041,
+      "read": "Above the upper band \u2014 stretched to the upside"
     },
     "pct_from_52w_low": {
-      "value": 49.59,
-      "read": "50% above its 52-week low"
+      "value": 60.72,
+      "read": "61% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -30.98,
-      "read": "31% below its 52-week high"
+      "value": -25.84,
+      "read": "26% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 220.39,
-      "pct": -7.44,
-      "read": "7% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 220.41,
+      "pct": -0.56,
+      "read": "1% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 12.98,
-      "pct_of_price": 6.36,
+      "value": 13.2,
+      "pct_of_price": 6.02,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.9,
+      "value": 0.64,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 66.5,
+      "value": 66.0,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 136.37,
   "high_52w": 295.54,
-  "ma50": 200.9,
-  "ma200": 220.39
+  "ma50": 201.13,
+  "ma200": 220.41
 }

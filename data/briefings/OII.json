@@ -2,7 +2,7 @@
   "ticker": "OII",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-11-26T16:48:35.754451-08:00",
+  "generated_at": "2026-11-28T19:03:52.234968-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -22,13 +22,6 @@
       "url": "https://finnhub.io/api/news?id=47c78a8b4ff76cd97bb0453a7b959b940659346b509b935044ee131069e4b26e",
       "datetime": 1795625220,
       "summary": "Core Laboratories shares drop 50.2% YTD. Can a 2027 upstream recovery offset geopolitical disruptions, weak cash flow and margin pressure?"
-    },
-    {
-      "headline": "Oceaneering International (OII) Down 9.1% Since Last Earnings Report: Can It Rebound?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=0765f4b1637fd0f18f5bed9aa6f6dae2e63a95b6729bf0b7fbdf2397103e438e",
-      "datetime": 1795188609,
-      "summary": "Oceaneering International (OII) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues."
     }
   ],
   "filings": [
@@ -54,63 +47,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-11-25",
+  "data_asof": "2026-11-27",
   "price": {
-    "last": 32.83,
-    "open": 31.13,
-    "prev_close": 31.96,
-    "move_day_pct": 2.72,
-    "move_open_close_pct": 5.46,
-    "move_week_pct": -3.64
+    "last": 33.87,
+    "open": 33.81,
+    "prev_close": 32.83,
+    "move_day_pct": 3.17,
+    "move_open_close_pct": 0.18,
+    "move_week_pct": 1.71
   },
   "indicators": {
     "rsi14": {
-      "value": 34.2,
+      "value": 39.7,
       "read": "Oversold"
     },
     "macd": {
-      "macd": -2.45,
-      "signal": -2.485,
-      "hist": 0.035,
-      "hist_prev": -0.052,
-      "read": "Bullish \u2014 MACD above signal"
+      "macd": -2.264,
+      "signal": -2.44,
+      "hist": 0.177,
+      "hist_prev": 0.035,
+      "read": "Bullish \u2014 MACD above signal, momentum building"
     },
     "bollinger_pctb": {
-      "upper": 40.43,
-      "lower": 29.94,
-      "mid": 35.18,
-      "pctb": 0.276,
+      "upper": 39.17,
+      "lower": 30.43,
+      "mid": 34.8,
+      "pctb": 0.394,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 40.84,
-      "read": "41% above its 52-week low"
+      "value": 45.3,
+      "read": "45% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -39.33,
-      "read": "39% below its 52-week high"
+      "value": -37.41,
+      "read": "37% below its 52-week high"
     },
     "price_vs_ma200": {
       "ma200": 40.74,
-      "pct": -19.42,
-      "read": "19% below its 200-day average \u2014 long-term downtrend"
+      "pct": -16.86,
+      "read": "17% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 1.64,
-      "pct_of_price": 5.01,
+      "value": 1.6,
+      "pct_of_price": 4.74,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.55,
-      "read": "Roughly average volume"
+      "value": 0.23,
+      "read": "Light \u2014 quiet trading"
     },
     "mfi14": {
-      "value": 33.6,
+      "value": 42.0,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 23.31,
   "high_52w": 54.11,
-  "ma50": 40.5,
+  "ma50": 40.25,
   "ma200": 40.74
 }

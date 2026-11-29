@@ -2,7 +2,7 @@
   "ticker": "TPL",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-11-26T16:48:40.358380-08:00",
+  "generated_at": "2026-11-28T19:04:01.191619-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,27 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "Dividend Champion, Contender, And Challenger Highlights: Week November 29",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=7f5a7e214d69d543468aa4db0db96e64820b5ebff89b1a65861a47c9e5b89edc",
+      "datetime": 1795816339,
+      "summary": "Dividend Champions, Contenders and Challengers: this week's roundup lists companies that changed payouts and upcoming ex-dividend dates and pay dates."
+    },
+    {
+      "headline": "Texas Pacific Land (TPL) Stock Looks Expensive On Its 107% Five Year Run",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=932c2a07946bf543ff996778c420afc2dd8fa2c497a93f973e6347259f78cbcb",
+      "datetime": 1795763300,
+      "summary": "Texas Pacific Land has seen its share price slide in recent months after a strong multi year run, which puts a fresh spotlight on whether the current valuation is still supported by its earnings power. With the stock reacting to both market swings and company specific developments, the question is how much of its profit profile is already reflected in today\u2019s price. Over the past 5 years, Texas Pa"
+    },
+    {
+      "headline": "Texas Pacific Land to acquire EagleRock in $3bn transaction",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=b726f9ea335d179a306ba7cc14557a8bd9dc65c707bbdb044573ae1e7d137aca",
+      "datetime": 1795738873,
+      "summary": "Land and royalty company Texas Pacific Land (NYSE: TPL) has struck a deal to acquire EagleRock Land (NYSE: EROK) in an all-stock deal that has an implied equity value of around $3bn. EagleRock is a land and water company that operates in the US\u2019 prolific Permian Basin."
+    },
     {
       "headline": "Texas Pacific Land Corporation (TPL) M&A Call Presentation - SlideShow",
       "source": "SeekingAlpha",
@@ -36,27 +57,6 @@
       "url": "https://finnhub.io/api/news?id=fac9f5ba536f75ca1f9e8202b170f1bd8db9acb07a364da9b23b5999a3d16d00",
       "datetime": 1795588399,
       "summary": "Texas Pacific Land (TPL) stock is a buy near $265, with $320-$330 fair value at about 26x forward earnings, below its five-year averages."
-    },
-    {
-      "headline": "Texas Pacific Land's $3B EagleRock Deal Expands Permian Footprint",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=d4b417b6f06a209d4c2193377a7ef64aa44d52db684de689603ee859bc67bcbf",
-      "datetime": 1795537620,
-      "summary": "TPL's $3 billion EROK deal is set to expand its Permian footprint, boost water solutions capacity and unlock stronger cash flow and shareholder returns."
-    },
-    {
-      "headline": "EagleRock Land (EROK) Agrees To Texas Pacific Land Merger, Is 45% Below Fair Value?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=c3747fcf8911823091d87e2feb41b6d8dd8cd425ff7cba20cb053d2122c33918",
-      "datetime": 1795515545,
-      "summary": "Texas Pacific Land Corporation has agreed to acquire EagleRock Land (NYSE:EROK) in an all stock merger valued at about $3b, a deal that immediately puts exchange terms and future ownership structure in focus for investors. The Texas Pacific Land deal has arrived after a sharp swing in EagleRock Land\u2019s trading pattern, with a 1-day share price return of 7.7% and a 30-day share price return of 16.3%"
-    },
-    {
-      "headline": "What Does EagleRock Land (EROK) Merger Deal Mean For Shareholders?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=8e72ef1cb7b208fb745867d77683390dcbc34486bfbf4fa472272ec7c0cc6863",
-      "datetime": 1795508071,
-      "summary": "Texas Pacific Land Corporation agreed to acquire EagleRock Land (NYSE:EROK) in a merger valued at about US$620 million. The deal will create a new public holding company that will own both Texas Pacific Land Corporation and EagleRock Land. EagleRock Land shareholders are set to receive stock in the new parent entity, reshaping the ownership mix of the combined group. The merger is expected to clos"
     }
   ],
   "filings": [
@@ -82,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-11-25",
+  "data_asof": "2026-11-27",
   "price": {
-    "last": 261.37,
-    "open": 253.2,
-    "prev_close": 251.4,
-    "move_day_pct": 3.97,
-    "move_open_close_pct": 3.23,
-    "move_week_pct": -8.58
+    "last": 263.51,
+    "open": 264.51,
+    "prev_close": 261.37,
+    "move_day_pct": 0.82,
+    "move_open_close_pct": -0.38,
+    "move_week_pct": -5.12
   },
   "indicators": {
     "rsi14": {
-      "value": 31.7,
+      "value": 33.3,
       "read": "Oversold"
     },
     "macd": {
-      "macd": -18.613,
-      "signal": -17.161,
-      "hist": -1.452,
-      "hist_prev": -1.902,
+      "macd": -18.161,
+      "signal": -17.361,
+      "hist": -0.8,
+      "hist_prev": -1.452,
       "read": "Bearish \u2014 MACD below signal"
     },
     "bollinger_pctb": {
-      "upper": 335.23,
-      "lower": 239.08,
-      "mid": 287.15,
-      "pctb": 0.232,
+      "upper": 329.19,
+      "lower": 238.68,
+      "mid": 283.93,
+      "pctb": 0.274,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 3.97,
+      "value": 4.82,
       "read": "Sitting right at its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -51.43,
+      "value": -51.03,
       "read": "51% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 394.94,
-      "pct": -33.82,
-      "read": "34% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 394.19,
+      "pct": -33.15,
+      "read": "33% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 15.61,
-      "pct_of_price": 5.97,
+      "value": 15.0,
+      "pct_of_price": 5.69,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 2.19,
-      "read": "Heavy volume \u2014 well above average"
+      "value": 0.51,
+      "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 37.4,
+      "value": 42.5,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 251.4,
   "high_52w": 538.1,
-  "ma50": 321.98,
-  "ma200": 394.94
+  "ma50": 320.31,
+  "ma200": 394.19
 }

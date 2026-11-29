@@ -2,7 +2,7 @@
   "ticker": "TER",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-11-26T16:48:34.016712-08:00",
+  "generated_at": "2026-11-28T19:03:48.769666-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,20 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "Semiconductor Equipment Stocks Face a Valuation Reset Despite Still-Strong Growth and Returns",
+      "source": "ChartMill",
+      "url": "https://finnhub.io/api/news?id=b1500f939bfe2b59d5f76c8c49b7e27838c344659b77437ccde169c7aeea015b",
+      "datetime": 1795871149,
+      "summary": "Semiconductor equipment stocks are down sharply despite strong growth and high returns, creating a valuation-versus-technical disconnect worth watching."
+    },
+    {
+      "headline": "S&P 500 Premarket Gainers on Nov. 27 Led by Technology and Semiconductor Stocks",
+      "source": "ChartMill",
+      "url": "https://finnhub.io/api/news?id=8c142413e577dbf403b2be407b869aae5dc7acca17e61db7254bd7d2825f35dd",
+      "datetime": 1795786568,
+      "summary": "S&P 500 premarket gainers on Nov. 27 were led by technology and semiconductor stocks, including SNDK, COHR, LITE, STLD, BE, STX, WDC, LRCX, TER and MRVL."
+    },
     {
       "headline": "3 Great Automation Stocks To Own In November 2026",
       "source": "Yahoo",
@@ -43,20 +57,6 @@
       "url": "https://finnhub.io/api/news?id=2545e08ad1801f02aee19a490d41387afb17caf6489ee93f09466d5cce1b40ef",
       "datetime": 1795705972,
       "summary": "Semiconductor chips recently overtook oil and gas as the world\u2019s largest export category, which tells you where global money and policy focus are heading. The hardware that feeds AI now sits at the crossroads of trade, geopolitics and capital flows, and investors risk watching from the sidelines. This article walks through three stocks from our semiconductor hardware supply chain screener that aim"
-    },
-    {
-      "headline": "Teradyne (TER) Stock Could Be 14% Undervalued As Omnyx Edge Expands AI Testing",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=50c6484883dc3ecef345a6ec894432c85d23f96b1a211f5e4f233bb5bc373430",
-      "datetime": 1795687936,
-      "summary": "Teradyne has delivered a powerful run for long term holders, yet the recent pullback puts a sharper spotlight on a simple question for you as an investor. Is the current US$212.15 share price still aligned with the cash flows the business can realistically generate and sustain? Over the past 3 years the stock has returned 131.1%. This puts a lot of expectations into the price and raises the stakes"
-    },
-    {
-      "headline": "Learn Why The Bull Case For Teradyne Stock Could Change Following Built In AI Vision",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=92e303a3286329eb4d20ef1a2269b4260dfcbe7e03f5582a277deb124b3ab2c1",
-      "datetime": 1795667793,
-      "summary": "Universal Robots, part of Teradyne, recently integrated Inbolt's AI-powered 3D vision guidance software directly into its Gen 7 robot platform, removing the need for extra hardware and external cabling. This tighter link between Teradyne's robotics hardware and AI software could make automation projects simpler, reduce deployment friction, and broaden real-world use across automotive, electronics,"
     }
   ],
   "filings": [
@@ -82,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-11-25",
+  "data_asof": "2026-11-27",
   "price": {
-    "last": 212.15,
-    "open": 199.01,
-    "prev_close": 213.22,
-    "move_day_pct": -0.5,
-    "move_open_close_pct": 6.6,
-    "move_week_pct": -9.75
+    "last": 222.96,
+    "open": 221.97,
+    "prev_close": 212.15,
+    "move_day_pct": 5.1,
+    "move_open_close_pct": 0.45,
+    "move_week_pct": -1.9
   },
   "indicators": {
     "rsi14": {
-      "value": 35.5,
+      "value": 39.3,
       "read": "Oversold"
     },
     "macd": {
-      "macd": -28.47,
-      "signal": -29.446,
-      "hist": 0.975,
-      "hist_prev": 0.977,
-      "read": "Bullish \u2014 MACD above signal"
+      "macd": -27.094,
+      "signal": -28.975,
+      "hist": 1.882,
+      "hist_prev": 0.975,
+      "read": "Bullish \u2014 MACD above signal, momentum building"
     },
     "bollinger_pctb": {
-      "upper": 289.67,
-      "lower": 194.64,
-      "mid": 242.16,
-      "pctb": 0.184,
-      "read": "Near the lower band"
+      "upper": 279.7,
+      "lower": 197.31,
+      "mid": 238.5,
+      "pctb": 0.311,
+      "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 26.76,
-      "read": "27% above its 52-week low"
+      "value": 24.52,
+      "read": "25% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -56.11,
-      "read": "56% below its 52-week high"
+      "value": -53.87,
+      "read": "54% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 347.68,
-      "pct": -38.98,
-      "read": "39% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 347.19,
+      "pct": -35.78,
+      "read": "36% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 23.25,
-      "pct_of_price": 10.96,
+      "value": 22.61,
+      "pct_of_price": 10.14,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.87,
+      "value": 0.63,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 38.7,
+      "value": 45.5,
       "read": "Neutral money flow"
     }
   },
-  "low_52w": 167.37,
+  "low_52w": 179.05,
   "high_52w": 483.35,
-  "ma50": 320.94,
-  "ma200": 347.68
+  "ma50": 318.34,
+  "ma200": 347.19
 }
