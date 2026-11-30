@@ -2,7 +2,7 @@
   "ticker": "NET",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-11-28T19:03:37.050896-08:00",
+  "generated_at": "2026-11-30T14:41:16.009790-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,20 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "Amazon Stock And AI Infrastructure Names Investors Should Watch Now",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=2ce87487da8f018bd9f9070d5c44c7aa2801844398241c6910280f0b50126e75",
+      "datetime": 1795929074,
+      "summary": "Anthropic\u2019s blockbuster IPO, debuting around a $1.76t valuation and now near $1t, has thrown a spotlight on anything tied to advanced AI, from chipmakers to cloud platforms. Money is chasing whatever looks even loosely connected, and sitting on the sidelines can feel like missing the plot twist. This article breaks down three stocks exposed to the Anthropic story and how this shifting AI focus cou"
+    },
+    {
+      "headline": "SAP Mulls Cutting 10,000 Jobs as AI Reshapes Workforce; Software Giant Also Investigates Suspicious Cyber Activity: Report",
+      "source": "Benzinga",
+      "url": "https://finnhub.io/api/news?id=aa64f2bac6cb4ca6a0672d449867c769ab793cc7ac561233160f12632cd2eef1",
+      "datetime": 1795919415,
+      "summary": "SAP reportedly plans to cut at least 10,000 jobs as AI adoption and restructuring reshape its global workforce."
+    },
     {
       "headline": "Are recent outages bad for software?",
       "source": "Yahoo",
@@ -43,20 +57,6 @@
       "url": "https://finnhub.io/api/news?id=c954b68e7a6d5cb8146fc4a50d3bc8b5fac59d105af5c70d152432b65a3f784e",
       "datetime": 1795782052,
       "summary": ""
-    },
-    {
-      "headline": "CrowdStrike CEO Predicts \u201cMore Agents Than Humans on the Internet.\u201d That\u2019s His Case for a $43.9 Billion Zscaler Deal",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=75ad246d6fccaebfa90b4c9ae3b2be8c71910f55735d6221c0249db3c57ad8d4",
-      "datetime": 1795761633,
-      "summary": "Key TakeawaysCrowdStrike agreed to buy Zscaler in an all-stock deal valued at $43. 9 billion, and its stock fell 9% on the news."
-    },
-    {
-      "headline": "Cloudflare Short Interest Rises After Third-Quarter Results",
-      "source": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=0b022fe6a6dbb45dc7d27617e604910162ef817f5a2ca750849b6db07b1161e4",
-      "datetime": 1795694414,
-      "summary": "Cloudflare Inc. (NYSE:NET) short sellers added to their positions following the company\u2019s Q3 2026 results.Short interest rose 12.20% to 8.93 million shares as of the Nov. 13 settlement date, from 7.96 million at the"
     }
   ],
   "filings": [
@@ -82,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-11-27",
+  "data_asof": "2026-11-30",
   "price": {
-    "last": 296.79,
-    "open": 291.76,
-    "prev_close": 283.3,
-    "move_day_pct": 4.76,
-    "move_open_close_pct": 1.72,
-    "move_week_pct": -2.27
+    "last": 331.75,
+    "open": 309.69,
+    "prev_close": 296.79,
+    "move_day_pct": 11.78,
+    "move_open_close_pct": 7.12,
+    "move_week_pct": 20.65
   },
   "indicators": {
     "rsi14": {
-      "value": 49.7,
+      "value": 59.0,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -5.204,
-      "signal": -6.122,
-      "hist": 0.919,
-      "hist_prev": 0.256,
+      "macd": -1.656,
+      "signal": -5.229,
+      "hist": 3.573,
+      "hist_prev": 0.919,
       "read": "Bullish \u2014 MACD above signal, momentum building"
     },
     "bollinger_pctb": {
-      "upper": 323.96,
-      "lower": 251.51,
-      "mid": 287.73,
-      "pctb": 0.625,
-      "read": "Mid-band \u2014 no extreme"
+      "upper": 331.07,
+      "lower": 249.5,
+      "mid": 290.28,
+      "pctb": 1.008,
+      "read": "Above the upper band \u2014 stretched to the upside"
     },
     "pct_from_52w_low": {
-      "value": 85.27,
-      "read": "85% above its 52-week low"
+      "value": 107.1,
+      "read": "107% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -17.77,
-      "read": "18% below its 52-week high"
+      "value": -8.08,
+      "read": "Modestly below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 258.47,
-      "pct": 14.83,
-      "read": "15% above its 200-day average \u2014 long-term uptrend"
+      "ma200": 259.2,
+      "pct": 27.99,
+      "read": "28% above its 200-day average \u2014 long-term uptrend"
     },
     "atr14": {
-      "value": 21.36,
-      "pct_of_price": 7.2,
+      "value": 22.34,
+      "pct_of_price": 6.73,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.39,
-      "read": "Light \u2014 quiet trading"
+      "value": 1.62,
+      "read": "Above-average volume"
     },
     "mfi14": {
-      "value": 55.8,
+      "value": 56.8,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 160.19,
   "high_52w": 360.93,
-  "ma50": 316.14,
-  "ma200": 258.47
+  "ma50": 316.3,
+  "ma200": 259.2
 }

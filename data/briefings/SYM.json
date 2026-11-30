@@ -2,7 +2,7 @@
   "ticker": "SYM",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-11-28T19:03:46.601003-08:00",
+  "generated_at": "2026-11-30T14:41:25.276256-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,13 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "Symbotic CEO Sees \u2018Path To Unlocking\u2019 $5 Billion-Plus Order Beyond $7 Billion Walmart Expansion",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=81ba716cb596236b48a5776e0b8c9230405427748b6d8f3559a2058ce03ed2be",
+      "datetime": 1795978800,
+      "summary": "Symbotic Inc. said Monday that its expanded agreement with Walmart Inc. includes about $7 billion in additional work, with a potential 400-store automation deal representing another $5 billion-plus in backlog opportunities. The Massachusetts-based warehouse automation company outlined the expansion during..."
+    },
     {
       "headline": "3 U.S. Automation Stocks Riding The Shift From Labor To Capital",
       "source": "Yahoo",
@@ -50,13 +57,6 @@
       "url": "https://finnhub.io/api/news?id=d5eddc958310af3982fd3a534a75993d60ab6a32b772d15c92ea8b53fb35d590",
       "datetime": 1795618389,
       "summary": "The analyst rates Symbotic Inc. a Strong Buy with a $78 target, citing nearly $7 billion in added Walmart backlog and a 25% gross margin goal for FY2028."
-    },
-    {
-      "headline": "Keybanc Maintains Overweight on Symbotic, Lowers Price Target to $58",
-      "source": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=6bfdcab05520548e526f90dc7c3c3cb2f59f14edc678fdb04ddaf10fc16a2361",
-      "datetime": 1795606254,
-      "summary": "Keybanc  analyst Ken Newman   maintains Symbotic (NASDAQ:SYM) with a Overweight and lowers the price target from $70 to $58."
     }
   ],
   "filings": [
@@ -82,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-11-27",
+  "data_asof": "2026-11-30",
   "price": {
-    "last": 38.7,
-    "open": 39.06,
-    "prev_close": 38.02,
-    "move_day_pct": 1.79,
-    "move_open_close_pct": -0.92,
-    "move_week_pct": 16.71
+    "last": 39.99,
+    "open": 39.27,
+    "prev_close": 38.7,
+    "move_day_pct": 3.33,
+    "move_open_close_pct": 1.83,
+    "move_week_pct": 28.59
   },
   "indicators": {
     "rsi14": {
-      "value": 55.8,
+      "value": 59.2,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -0.756,
-      "signal": -1.327,
-      "hist": 0.571,
-      "hist_prev": 0.381,
+      "macd": -0.384,
+      "signal": -1.138,
+      "hist": 0.754,
+      "hist_prev": 0.571,
       "read": "Bullish \u2014 MACD above signal, momentum building"
     },
     "bollinger_pctb": {
-      "upper": 40.04,
-      "lower": 31.89,
-      "mid": 35.97,
-      "pctb": 0.835,
+      "upper": 40.43,
+      "lower": 31.71,
+      "mid": 36.07,
+      "pctb": 0.949,
       "read": "Near the upper band"
     },
     "pct_from_52w_low": {
-      "value": 24.44,
-      "read": "24% above its 52-week low"
+      "value": 28.59,
+      "read": "29% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -55.67,
-      "read": "56% below its 52-week high"
+      "value": -53.12,
+      "read": "53% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 45.84,
-      "pct": -15.58,
-      "read": "16% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 45.77,
+      "pct": -12.63,
+      "read": "13% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 2.58,
-      "pct_of_price": 6.67,
+      "value": 2.5,
+      "pct_of_price": 6.24,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.97,
+      "value": 1.25,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 58.0,
+      "value": 59.8,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 31.1,
-  "high_52w": 87.3,
-  "ma50": 39.2,
-  "ma200": 45.84
+  "high_52w": 85.3,
+  "ma50": 39.16,
+  "ma200": 45.77
 }

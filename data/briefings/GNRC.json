@@ -2,7 +2,7 @@
   "ticker": "GNRC",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-11-28T19:03:39.246839-08:00",
+  "generated_at": "2026-11-30T14:41:18.087857-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,13 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "Missed Generac's Rally? Here Is What Holders Saw",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=27a8d40a049dca55eee3678ef9bd5f675831dcb42d5fd948c515beafeb00f23b",
+      "datetime": 1795954165,
+      "summary": "If Generac was on your watchlist rather than in your portfolio, the outcome over the past year may feel like a missed shot. Holding Generac over the past year would have returned 44.5%, including dividends. That result invites a harder question. Back on 27 November 2025, when analysts were arguing over whether diesel exposure and grid upgrades would cap long term potential, what clues in Generac\u2019s"
+    },
     {
       "headline": "S&P 500 Top Movers: Gainers and Decliners in Today's US Session",
       "source": "ChartMill",
@@ -50,13 +57,6 @@
       "url": "https://finnhub.io/api/news?id=a5496de99c252692eae9be97d8377d98548fead26fa91ed4d6d855b965428d8f",
       "datetime": 1795627920,
       "summary": "SouthernSun Asset Management, LLC, an investment management firm, released its third-quarter 2026 investor letter for \u201cSouthernSun Smid Cap Strategy\u201d. The letter can be downloaded here. The Composite returned -9.34% gross (-9.50% net) in the quarter, trailing both the Russell 2500 and Russell 2500 Value; its trailing-year return (3.35% on a gross basis (2.65% net)) also [\u2026]"
-    },
-    {
-      "headline": "What Makes Generac Holdings (GNRC) an Investment Bet?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=4a93b4122345b877d0292ae9a2a8abea03d2e1a3b4abb0568ccbd90f335cb37c",
-      "datetime": 1795536297,
-      "summary": "Diamond Hill Capital, a First Eagle Investment Management company, issued its Q3 2026 investor letter for its \u201cMid Cap Strategy\u201d. The letter can be downloaded here. Small- and mid-cap US equities fell in Q3, reversing gains from earlier in the year and underperforming larger-cap stocks. The decline, largely concentrated in September, followed the Federal Reserve\u2019s rate hike [\u2026]"
     }
   ],
   "filings": [
@@ -82,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-11-27",
+  "data_asof": "2026-11-30",
   "price": {
-    "last": 219.17,
-    "open": 208.51,
-    "prev_close": 203.99,
-    "move_day_pct": 7.44,
-    "move_open_close_pct": 5.11,
-    "move_week_pct": 6.87
+    "last": 219.48,
+    "open": 221.2,
+    "prev_close": 219.17,
+    "move_day_pct": 0.14,
+    "move_open_close_pct": -0.78,
+    "move_week_pct": 13.59
   },
   "indicators": {
     "rsi14": {
-      "value": 60.5,
+      "value": 60.6,
       "read": "Firm \u2014 approaching overbought"
     },
     "macd": {
-      "macd": 2.435,
-      "signal": -0.46,
-      "hist": 2.895,
-      "hist_prev": 1.925,
+      "macd": 3.759,
+      "signal": 0.384,
+      "hist": 3.375,
+      "hist_prev": 2.895,
       "read": "Bullish \u2014 MACD above signal, momentum building"
     },
     "bollinger_pctb": {
-      "upper": 217.35,
-      "lower": 172.5,
-      "mid": 194.93,
-      "pctb": 1.041,
-      "read": "Above the upper band \u2014 stretched to the upside"
+      "upper": 220.84,
+      "lower": 171.16,
+      "mid": 196.0,
+      "pctb": 0.973,
+      "read": "Near the upper band"
     },
     "pct_from_52w_low": {
-      "value": 60.72,
+      "value": 60.94,
       "read": "61% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -25.84,
+      "value": -25.74,
       "read": "26% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 220.41,
-      "pct": -0.56,
-      "read": "1% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 220.43,
+      "pct": -0.43,
+      "read": "0% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 13.2,
-      "pct_of_price": 6.02,
+      "value": 12.69,
+      "pct_of_price": 5.78,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.64,
+      "value": 0.96,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 66.0,
+      "value": 65.5,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 136.37,
   "high_52w": 295.54,
-  "ma50": 201.13,
-  "ma200": 220.41
+  "ma50": 201.37,
+  "ma200": 220.43
 }

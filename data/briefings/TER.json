@@ -2,7 +2,7 @@
   "ticker": "TER",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-11-28T19:03:48.769666-08:00",
+  "generated_at": "2026-11-30T14:41:27.470020-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,27 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "S&P 500 Premarket Movers on Nov. 30, 2026: Chip Stocks Rise as Healthcare and Casino Names Fall",
+      "source": "ChartMill",
+      "url": "https://finnhub.io/api/news?id=e0c478051e0e3fd2a7144f85a7bdb45b1d4bbf627d595b087b10b5615cabe975",
+      "datetime": 1796045800,
+      "summary": "S&P 500 premarket movers for Nov. 30, 2026, included gains in STX, SNDK, WDC, COHR, MU and declines in RMD, NVDA, LVS, MRK and DGX."
+    },
+    {
+      "headline": "Brokers Suggest Investing in Teradyne (TER): Read This Before Placing a Bet",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=01b4d67a17005e521c8364fd5fe12bff2aa3fe4c9ac1900b3d15a618efa0b212",
+      "datetime": 1796045403,
+      "summary": "Based on the average brokerage recommendation (ABR), Teradyne (TER) should be added to one's portfolio. Wall Street analysts' overly optimistic recommendations cast doubt on the effectiveness of this highly sought-after metric. So, is the stock worth buying?"
+    },
+    {
+      "headline": "Teradyne: The Selloff Leaves Room For Upside, But SoC Has To Reaccelerate",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=65dc01ae309a78ebb13f4888a882e1f51bf6ac1d2800028593c3615876fa1f54",
+      "datetime": 1796010232,
+      "summary": "Analyst rates Teradyne a Buy with a $251 FY 2027 target implying 13% upside; a rebound hinges on SoC reacceleration and dual-vendor wins."
+    },
     {
       "headline": "Semiconductor Equipment Stocks Face a Valuation Reset Despite Still-Strong Growth and Returns",
       "source": "ChartMill",
@@ -36,27 +57,6 @@
       "url": "https://finnhub.io/api/news?id=01a77a4691c669a7873da50832388036adfc1e4a4f05f74985314127d4d5acca",
       "datetime": 1795723829,
       "summary": "Semiconductor chips recently overtook oil and gas in global export value, which indicates a shift in where economic influence is growing. Hardware that runs AI needs brains and hands, not just code. That is where real world automation leaders come in. This article explains why this surge matters for robotics focused businesses and highlights three stocks from our specialist screener that aim to tu"
-    },
-    {
-      "headline": "FormFactor And 2 Other AI Chip Stocks To Watch",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=a7e8b79b0275db1a675eea1858fee7940d5b508829cad0d3af5768eaa421a49c",
-      "datetime": 1795709425,
-      "summary": "Semiconductors recently overtook oil and gas in global export value, turning the AI hardware supply chain into one of the clearest battlegrounds for capital. This shift puts chip tooling, contract manufacturers and designers at the heart of how data gets processed and stored. Miss this wave and you risk watching it from the sidelines. This article highlights 3 stocks from our AI hardware supply ch"
-    },
-    {
-      "headline": "Why Is Teradyne (TER) Down 32.3% Since Last Earnings Report?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=445d3e2cb1d7d9fd51b5e4c4fe531d27ef97f31da21e1b29634ef2b85aaf5212",
-      "datetime": 1795707018,
-      "summary": "Teradyne (TER) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues."
-    },
-    {
-      "headline": "Micronics Japan And 2 More AI Chip Stocks To Watch",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=2545e08ad1801f02aee19a490d41387afb17caf6489ee93f09466d5cce1b40ef",
-      "datetime": 1795705972,
-      "summary": "Semiconductor chips recently overtook oil and gas as the world\u2019s largest export category, which tells you where global money and policy focus are heading. The hardware that feeds AI now sits at the crossroads of trade, geopolitics and capital flows, and investors risk watching from the sidelines. This article walks through three stocks from our semiconductor hardware supply chain screener that aim"
     }
   ],
   "filings": [
@@ -82,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-11-27",
+  "data_asof": "2026-11-30",
   "price": {
-    "last": 222.96,
-    "open": 221.97,
-    "prev_close": 212.15,
-    "move_day_pct": 5.1,
-    "move_open_close_pct": 0.45,
-    "move_week_pct": -1.9
+    "last": 236.6,
+    "open": 228.77,
+    "prev_close": 222.96,
+    "move_day_pct": 6.12,
+    "move_open_close_pct": 3.42,
+    "move_week_pct": 15.61
   },
   "indicators": {
     "rsi14": {
-      "value": 39.3,
-      "read": "Oversold"
+      "value": 43.8,
+      "read": "Neutral"
     },
     "macd": {
-      "macd": -27.094,
-      "signal": -28.975,
-      "hist": 1.882,
-      "hist_prev": 0.975,
+      "macd": -24.618,
+      "signal": -28.104,
+      "hist": 3.486,
+      "hist_prev": 1.882,
       "read": "Bullish \u2014 MACD above signal, momentum building"
     },
     "bollinger_pctb": {
-      "upper": 279.7,
-      "lower": 197.31,
-      "mid": 238.5,
-      "pctb": 0.311,
+      "upper": 274.42,
+      "lower": 198.82,
+      "mid": 236.62,
+      "pctb": 0.5,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 24.52,
-      "read": "25% above its 52-week low"
+      "value": 31.95,
+      "read": "32% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -53.87,
-      "read": "54% below its 52-week high"
+      "value": -51.05,
+      "read": "51% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 347.19,
-      "pct": -35.78,
-      "read": "36% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 346.82,
+      "pct": -31.78,
+      "read": "32% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 22.61,
-      "pct_of_price": 10.14,
+      "value": 22.33,
+      "pct_of_price": 9.44,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.63,
+      "value": 1.0,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 45.5,
+      "value": 44.1,
       "read": "Neutral money flow"
     }
   },
-  "low_52w": 179.05,
+  "low_52w": 179.3,
   "high_52w": 483.35,
-  "ma50": 318.34,
-  "ma200": 347.19
+  "ma50": 315.65,
+  "ma200": 346.82
 }

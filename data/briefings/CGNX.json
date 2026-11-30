@@ -2,7 +2,7 @@
   "ticker": "CGNX",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-11-28T19:03:42.224162-08:00",
+  "generated_at": "2026-11-30T14:41:21.034276-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,13 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "Cognex Corporation (CGNX) Declined after the Revenue Fell Short of Investor Expectations",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=adaa2b9891c3e2a10aa4505c66c79699a6a6f6a33083be9d8947ec2e0f7d73e5",
+      "datetime": 1796054430,
+      "summary": "Brown Capital Management, an investment management company, released its third-quarter 2026 investor letter for \u201cThe Brown Capital Management Small Company Strategy.\u201d The letter can be downloaded here. During the quarter, the strategy returned 8.72%, outperforming the Russell 2000\u00ae Growth Index\u2019s -9.39% return, amidst market volatility driven by opportunities and risks surrounding artificial intel"
+    },
     {
       "headline": "Dividend Champion, Contender, And Challenger Highlights: Week November 29",
       "source": "SeekingAlpha",
@@ -68,63 +75,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-11-27",
+  "data_asof": "2026-11-30",
   "price": {
-    "last": 48.41,
-    "open": 48.93,
-    "prev_close": 46.91,
-    "move_day_pct": 3.2,
-    "move_open_close_pct": -1.06,
-    "move_week_pct": 1.57
+    "last": 49.83,
+    "open": 49.17,
+    "prev_close": 48.41,
+    "move_day_pct": 2.93,
+    "move_open_close_pct": 1.34,
+    "move_week_pct": 12.33
   },
   "indicators": {
     "rsi14": {
-      "value": 43.7,
+      "value": 47.1,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -2.521,
-      "signal": -2.597,
-      "hist": 0.076,
-      "hist_prev": -0.099,
-      "read": "Bullish \u2014 MACD above signal"
+      "macd": -2.227,
+      "signal": -2.523,
+      "hist": 0.296,
+      "hist_prev": 0.076,
+      "read": "Bullish \u2014 MACD above signal, momentum building"
     },
     "bollinger_pctb": {
-      "upper": 56.84,
-      "lower": 43.1,
-      "mid": 49.97,
-      "pctb": 0.386,
+      "upper": 55.94,
+      "lower": 43.38,
+      "mid": 49.66,
+      "pctb": 0.513,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 39.95,
-      "read": "40% above its 52-week low"
+      "value": 44.06,
+      "read": "44% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -32.94,
-      "read": "33% below its 52-week high"
+      "value": -30.97,
+      "read": "31% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 58.56,
-      "pct": -17.33,
-      "read": "17% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 58.52,
+      "pct": -14.85,
+      "read": "15% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 2.91,
-      "pct_of_price": 6.01,
+      "value": 2.83,
+      "pct_of_price": 5.67,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.38,
-      "read": "Light \u2014 quiet trading"
+      "value": 0.71,
+      "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 41.4,
+      "value": 38.7,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 34.59,
   "high_52w": 72.19,
-  "ma50": 55.51,
-  "ma200": 58.56
+  "ma50": 55.28,
+  "ma200": 58.52
 }

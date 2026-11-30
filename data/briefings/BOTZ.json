@@ -2,7 +2,7 @@
   "ticker": "BOTZ",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-11-28T19:03:51.009499-08:00",
+  "generated_at": "2026-11-30T14:41:29.607336-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,27 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "Has The Market Selloff Gone Too Far?",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=422f1585f07fda0363e736039512aba785eb733a0358c8ddcdf3d73c5224ddc9",
+      "datetime": 1796052000,
+      "summary": "Since the beginning of Nov., investors have had a lot to digest. The result seemed like an almost perfect storm for the parts of the market that had benefited most from enthusiasm around AI."
+    },
+    {
+      "headline": "3 Stocks I'm Buying After Chip Stocks Tanked",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=a79dd5ab3275648e70e014896411c74bdce693c0579200bd28763e6f73b30cb0",
+      "datetime": 1796044105,
+      "summary": "Analyst rates Sandisk, Applied Materials and Taiwan Semiconductor a Buy, saying tight AI memory supply and 2027 spending make the chip selloff excessive."
+    },
+    {
+      "headline": "Weekly Market Pulse: Random Thoughts",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=1bb20f479f8f4708d936434af7ffe45bc403f1d360c5c2f3bd52ce0668d814d2",
+      "datetime": 1796017320,
+      "summary": "Americans are making their biggest bet ever on stocks. Equities as a percentage of household financial assets hit a record of 48.2% in the second quarter of 2026."
+    },
     {
       "headline": "AI Stock Swings: Has The Investment Story Changed?",
       "source": "SeekingAlpha",
@@ -36,90 +57,69 @@
       "url": "https://finnhub.io/api/news?id=da35f567241813d114beded05080baa18204d9af0244e329c6356d87f462acac",
       "datetime": 1795527900,
       "summary": "Concerns around AI, valuations and interest rates are fueling market volatility. TD Asset Management's Michael Craig discusses how investors can position their portfolios for the road ahead."
-    },
-    {
-      "headline": "Tap Jensen-Led AI Rally With These ETFs",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=9925ebb33ec96480756cf5dce253aeff35981d2e00cc13b619ff12a7540e6f28",
-      "datetime": 1795520520,
-      "summary": "Jensen Huang's return sparked a massive AI rally. Explore ETFs positioned to benefit from renewed investor confidence in the AI trade."
-    },
-    {
-      "headline": "Flash Note: Sentiment Selloff Or Valuation Downshift",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=d91817252c69148a22512a9aa15cc1f59c30eb4aee2fd0096b8e99088dc6dbe4",
-      "datetime": 1795509000,
-      "summary": "A series of proximate events has weighed on sentiment, but geopolitical and monetary policy risks likely outweigh broader concerns about AI and the investment cycle."
-    },
-    {
-      "headline": "The Credit Market Lens: Making Sense Of Diverging Signals In Investment Grade And High Yield Credit",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=e422090fa969afd8aceb1db7d7c10c0d15f1b3ff8a2655cca6d26919fd2ab5af",
-      "datetime": 1795506300,
-      "summary": "We\u00e2\u0080\u0099re seeing rating compression in investment grade credit versus decompression in high yield."
     }
   ],
   "filings": [],
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-11-27",
+  "data_asof": "2026-11-30",
   "price": {
-    "last": 30.26,
-    "open": 30.13,
-    "prev_close": 29.23,
-    "move_day_pct": 3.52,
-    "move_open_close_pct": 0.43,
-    "move_week_pct": 4.34
+    "last": 31.2,
+    "open": 30.77,
+    "prev_close": 30.26,
+    "move_day_pct": 3.11,
+    "move_open_close_pct": 1.4,
+    "move_week_pct": 14.12
   },
   "indicators": {
     "rsi14": {
-      "value": 44.9,
+      "value": 50.3,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -1.116,
-      "signal": -1.135,
-      "hist": 0.019,
-      "hist_prev": -0.096,
-      "read": "Bullish \u2014 MACD above signal"
+      "macd": -0.935,
+      "signal": -1.095,
+      "hist": 0.16,
+      "hist_prev": 0.019,
+      "read": "Bullish \u2014 MACD above signal, momentum building"
     },
     "bollinger_pctb": {
-      "upper": 33.5,
-      "lower": 27.89,
-      "mid": 30.69,
-      "pctb": 0.422,
+      "upper": 33.37,
+      "lower": 27.92,
+      "mid": 30.64,
+      "pctb": 0.602,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 10.68,
+      "value": 14.12,
       "read": "Just off its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -27.28,
-      "read": "27% below its 52-week high"
+      "value": -25.02,
+      "read": "25% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 35.91,
-      "pct": -15.73,
-      "read": "16% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 35.88,
+      "pct": -13.04,
+      "read": "13% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
       "value": 0.99,
-      "pct_of_price": 3.26,
+      "pct_of_price": 3.16,
       "read": "Elevated volatility"
     },
     "rel_volume": {
-      "value": 0.49,
-      "read": "Light \u2014 quiet trading"
+      "value": 3.15,
+      "read": "Heavy volume \u2014 well above average"
     },
     "mfi14": {
-      "value": 37.5,
+      "value": 47.0,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 27.34,
   "high_52w": 41.61,
-  "ma50": 33.06,
-  "ma200": 35.91
+  "ma50": 32.99,
+  "ma200": 35.88
 }

@@ -2,7 +2,7 @@
   "ticker": "TPL",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-11-28T19:04:01.191619-08:00",
+  "generated_at": "2026-11-30T14:41:39.260329-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,13 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "Option Candidates For Dec. 2026: Earn 10-15% Annual Income Potentially",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=fb2208cf6907bde31604ec34f255f70fffd06077bbeb19af64feb75840c21ed0",
+      "datetime": 1795940400,
+      "summary": "The analyst sees options selling as a potential 12%-15% annual income strategy that requires discipline, risk management, and due diligence."
+    },
     {
       "headline": "Dividend Champion, Contender, And Challenger Highlights: Week November 29",
       "source": "SeekingAlpha",
@@ -50,13 +57,6 @@
       "url": "https://finnhub.io/api/news?id=fe6f2039495fc19de83cc5c1cec19294613db47628c53b7b3f8b50b2b64c502a",
       "datetime": 1795637153,
       "summary": "S&P 500 top movers for November 25, 2026: HPQ led gainers at 10.79%, while LRCX led decliners at -7.31%. See the session's strongest and weakest constituents."
-    },
-    {
-      "headline": "Texas Pacific Land: Attractive Long-Term Buy After The Pullback",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=fac9f5ba536f75ca1f9e8202b170f1bd8db9acb07a364da9b23b5999a3d16d00",
-      "datetime": 1795588399,
-      "summary": "Texas Pacific Land (TPL) stock is a buy near $265, with $320-$330 fair value at about 26x forward earnings, below its five-year averages."
     }
   ],
   "filings": [
@@ -82,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-11-27",
+  "data_asof": "2026-11-30",
   "price": {
-    "last": 263.51,
-    "open": 264.51,
-    "prev_close": 261.37,
-    "move_day_pct": 0.82,
-    "move_open_close_pct": -0.38,
-    "move_week_pct": -5.12
+    "last": 267.52,
+    "open": 266.61,
+    "prev_close": 263.51,
+    "move_day_pct": 1.52,
+    "move_open_close_pct": 0.34,
+    "move_week_pct": 0.03
   },
   "indicators": {
     "rsi14": {
-      "value": 33.3,
+      "value": 36.2,
       "read": "Oversold"
     },
     "macd": {
-      "macd": -18.161,
-      "signal": -17.361,
-      "hist": -0.8,
-      "hist_prev": -1.452,
-      "read": "Bearish \u2014 MACD below signal"
+      "macd": -17.281,
+      "signal": -17.345,
+      "hist": 0.064,
+      "hist_prev": -0.8,
+      "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 329.19,
-      "lower": 238.68,
-      "mid": 283.93,
-      "pctb": 0.274,
+      "upper": 320.79,
+      "lower": 240.66,
+      "mid": 280.72,
+      "pctb": 0.335,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 4.82,
-      "read": "Sitting right at its 52-week low"
+      "value": 6.41,
+      "read": "Just off its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -51.03,
-      "read": "51% below its 52-week high"
+      "value": -50.28,
+      "read": "50% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 394.19,
-      "pct": -33.15,
-      "read": "33% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 393.48,
+      "pct": -32.01,
+      "read": "32% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 15.0,
-      "pct_of_price": 5.69,
+      "value": 14.61,
+      "pct_of_price": 5.46,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.51,
-      "read": "Roughly average volume"
+      "value": 1.63,
+      "read": "Above-average volume"
     },
     "mfi14": {
-      "value": 42.5,
+      "value": 44.9,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 251.4,
   "high_52w": 538.1,
-  "ma50": 320.31,
-  "ma200": 394.19
+  "ma50": 318.6,
+  "ma200": 393.48
 }
