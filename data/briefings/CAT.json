@@ -2,7 +2,7 @@
   "ticker": "CAT",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-11-30T14:41:41.482716-08:00",
+  "generated_at": "2026-11-30T16:46:12.104827-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,11 +17,25 @@
   ],
   "news": [
     {
+      "headline": "Stock Market Today: Dow Gains As Alphabet Surges; Bill Ackman Makes This Bullish Call (Live Coverage)",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=2f97e1d426f74bdc29e8f387ebc128d6703a78a757ed9f1303535bc74d1f5f79",
+      "datetime": 1796075558,
+      "summary": "Stock Market Today: The Dow Jones index gains Monday while Anthropic and Alphabet surge. Investor Bill Ackman makes a bullish call."
+    },
+    {
       "headline": "Stock Market Today: Dow Rises, Alphabet Surges As AI Trade Heats Up; These Plays Offers Entries (Live Coverage)",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=ca9fb641621bc7ffc08b239cbc0f0fe85dd4c22d72a16f5980404a5c078dffd8",
       "datetime": 1796075558,
       "summary": "Stock Market Today: The Dow Jones index gains Monday. Anthropic surges after CEO Dario Amodei outlined some new initiatives. Chip plays pop."
+    },
+    {
+      "headline": "Dow Jones Top Gainers: Alphabet, Boeing, Caterpillar and Goldman Sachs Lead Today's Session",
+      "source": "ChartMill",
+      "url": "https://finnhub.io/api/news?id=c5d9c5d51a53fe720136c3da0ff3601b82a265770732e721e41803e9a2ee508c",
+      "datetime": 1796069484,
+      "summary": "Alphabet, Boeing, Caterpillar and Goldman Sachs led Dow Jones components today, rising 6.37%, 2.71%, 2.43% and 2.18%, though all were lower over three months."
     },
     {
       "headline": "5 Safest Stocks to Buy for 2027 According to Bill Gates\u2019 Portfolio",
@@ -43,20 +57,6 @@
       "url": "https://finnhub.io/api/news?id=dcbe9b63bf34e3ad8f170735c30a2676aa86c58305399bcfa5d81e2caa96ada8",
       "datetime": 1796041069,
       "summary": "Retirees who lean on a single industry for income risk a pay cut whenever it stumbles. Three Dow components spread that bet across soda, oil, and heavy machinery, but one of them swings far harder than the others."
-    },
-    {
-      "headline": "Caterpillar Stock: Is CAT Underperforming the Industrials Sector?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=6f7202152203aeba550fe35b4c2ee11d8acfd4258cf1a253537a8c4e161a6683",
-      "datetime": 1796041005,
-      "summary": "Caterpillar has significantly underperformed its peers amid cost pressures and cautious guidance, while analysts remain cautiously optimistic about its future prospects."
-    },
-    {
-      "headline": "What Could Walmart (WMT) Gain From Adding Joe Creed To Its Board?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=4e6c86dde6498f4698d591ca9be72ef53d611c989131472fd4c87d1a3330045d",
-      "datetime": 1796004455,
-      "summary": "Walmart (NasdaqGS:WMT) has appointed Joseph E. Creed, Chairman and CEO of Caterpillar Inc., to its Board of Directors. Creed is set to join Walmart's board in a non executive capacity, adding large scale industrial and manufacturing experience. His background at Caterpillar brings exposure to global supply chains, heavy equipment cycles and large capital project oversight. Joe Creed's arrival on W"
     }
   ],
   "filings": [

@@ -2,7 +2,7 @@
   "ticker": "TER",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-11-30T14:41:27.470020-08:00",
+  "generated_at": "2026-11-30T16:46:03.177763-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,13 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "S&P 500 Gap Movers for November 30, 2026",
+      "source": "ChartMill",
+      "url": "https://finnhub.io/api/news?id=2819425bec27b491cd63db490072e4aef05fc67bd145b602d87e9e345a8bbb42",
+      "datetime": 1796052996,
+      "summary": "S&P 500 gap movers on November 30, 2026 included technology and storage gap-ups, while retail, consumer, and media names led gap-downs."
+    },
     {
       "headline": "S&P 500 Premarket Movers on Nov. 30, 2026: Chip Stocks Rise as Healthcare and Casino Names Fall",
       "source": "ChartMill",
@@ -50,13 +57,6 @@
       "url": "https://finnhub.io/api/news?id=8c142413e577dbf403b2be407b869aae5dc7acca17e61db7254bd7d2825f35dd",
       "datetime": 1795786568,
       "summary": "S&P 500 premarket gainers on Nov. 27 were led by technology and semiconductor stocks, including SNDK, COHR, LITE, STLD, BE, STX, WDC, LRCX, TER and MRVL."
-    },
-    {
-      "headline": "3 Great Automation Stocks To Own In November 2026",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=01a77a4691c669a7873da50832388036adfc1e4a4f05f74985314127d4d5acca",
-      "datetime": 1795723829,
-      "summary": "Semiconductor chips recently overtook oil and gas in global export value, which indicates a shift in where economic influence is growing. Hardware that runs AI needs brains and hands, not just code. That is where real world automation leaders come in. This article explains why this surge matters for robotics focused businesses and highlights three stocks from our specialist screener that aim to tu"
     }
   ],
   "filings": [

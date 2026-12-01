@@ -2,7 +2,7 @@
   "ticker": "GOOG",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-11-30T14:41:43.745972-08:00",
+  "generated_at": "2026-11-30T16:46:13.489561-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,6 +17,34 @@
   ],
   "news": [
     {
+      "headline": "Why Moving Fast is the Secret",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=ec1d66700b9630490ace7fdfb649f939efb7d40ec5e4debdbbc2f5ed0cb5cb5a",
+      "datetime": 1796081698,
+      "summary": "Why Moving Fast is the Secret"
+    },
+    {
+      "headline": "OpenAI and Anthropic hit the brakes: Is AI moving too fast?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=2735af4a04e384d77d915e995df1f7771838eac24f4e71665028a5642290325c",
+      "datetime": 1796077498,
+      "summary": "As OpenAI and Anthropic publish letters calling for limits on how fast AI can advance, with OpenAI revealing a September training pause and Anthropic delaying its next models by six weeks, Deirdre Bosa argues the people building the models are saying the opposite of what a nervous Wall Street fears: capabilities are accelerating faster than they can keep up. Notable Capital managing partner Jeff R"
+    },
+    {
+      "headline": "Is oversupply contributing to rising GPU prices, falling token costs?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=b2bb51d3c2c10855e296a401b598ed1f67cbe83d8c871038dbf93b7edfd58ece",
+      "datetime": 1796076381,
+      "summary": "Theory Ventures founder Tomasz Tunguz sits down with Deirdre Bosa for a conversation about why GPU rental prices are on the rise as AI token costs decrease, hinting that oversupply conditions are likely taking hold."
+    },
+    {
+      "headline": "Stock Market Today: Dow Gains As Alphabet Surges; Bill Ackman Makes This Bullish Call (Live Coverage)",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=2f97e1d426f74bdc29e8f387ebc128d6703a78a757ed9f1303535bc74d1f5f79",
+      "datetime": 1796075558,
+      "summary": "Stock Market Today: The Dow Jones index gains Monday while Anthropic and Alphabet surge. Investor Bill Ackman makes a bullish call."
+    },
+    {
       "headline": "Stock Market Today: Dow Rises, Alphabet Surges As AI Trade Heats Up; These Plays Offers Entries (Live Coverage)",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=ca9fb641621bc7ffc08b239cbc0f0fe85dd4c22d72a16f5980404a5c078dffd8",
@@ -29,34 +57,6 @@
       "url": "https://finnhub.io/api/news?id=faa1112d015b53980986036df328eeb0871ce6363f8fac7f704f6389bb45426a",
       "datetime": 1796073540,
       "summary": "Anthropic (ANT) stock is back above its initial public offering (IPO) price, but that doesn\u2019t necessarily make it a Buy. The stock has had a wild first six sessions of trading. The Claude maker priced the largest IPO in history at $83 a share and opened at $111.50 on November 19. Shares then slipped below the offer price for two sessions before rebounding 11% to $91.88 in Friday\u2019s shortened Black "
-    },
-    {
-      "headline": "5 Best Stocks to Buy for 2027 According to Jim Simons\u2019 Renaissance",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=de5689bf381802632b6ff13f2b4622666a27de6c0b776582932170d2248f23e4",
-      "datetime": 1796072835,
-      "summary": "Jim Simons proved that a computer could beat Wall Street. A mathematician and former codebreaker, he founded Renaissance Technologies in 1982 and replaced human judgment with models that sift huge data sets for small, repeatable patterns in prices. He staffed the firm with mathematicians, physicists, and computer scientists rather than MBAs. Simons died on May [\u2026]"
-    },
-    {
-      "headline": "Sector Update: Tech Stocks Gain Late Afternoon",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=45f891361006d6e44489d9ca568c73fbfdccd2e01ea794838f91b8a6fe52db83",
-      "datetime": 1796072095,
-      "summary": "Tech stocks advanced late Monday afternoon with the State Street Technology Select Sector SPDR ETF ("
-    },
-    {
-      "headline": "Alphabet shares could shine in 2027 as Jefferies backs Gemini AI momentum",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=227b9a9f83c729f145008455286b56a07ea39943a7bd7d2d3f93e915a2e37dd6",
-      "datetime": 1796070660,
-      "summary": "Alphabet Inc (NASDAQ:GOOG) could be heading for a stronger 2027 as its Gemini artificial intelligence models gain traction and investors begin to see more opportunities to monetize AI-powered search, according to Jefferies. The broker reiterated its Buy rating, arguing that Alphabet's recent..."
-    },
-    {
-      "headline": "Netflix Nabs 2 Star Film Execs, Reports Say. Why It Needs Them Now More Than Ever.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=acc3934d29bbdf61efbc662396f375abd4dee9851e9efbb098d85fdec68cb022",
-      "datetime": 1796070540,
-      "summary": "Michael De Luca and Pamela Abdy recently left Warner Bros. when it merged to form Skydance."
     }
   ],
   "filings": [

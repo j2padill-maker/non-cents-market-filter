@@ -2,7 +2,7 @@
   "ticker": "ZS",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-11-30T14:41:32.982304-08:00",
+  "generated_at": "2026-11-30T16:46:06.564161-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,11 +17,32 @@
   ],
   "news": [
     {
+      "headline": "CrowdStrike\u2019s (CRWD) $44 Billion Zscaler (ZS) Bet Might Pay Off",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=6fec74d70f027b7c5839aca29ce99c1a562b32fc9dd08052afd8d700bf64732e",
+      "datetime": 1796073900,
+      "summary": "CrowdStrike (CRWD) could see major long-term upside from its $43.9 billion all-stock agreement, announced November 23, to acquire Zscaler (ZS), a landmark deal that reshapes both the company and the broader cybersecurity market. Best known for its Falcon platform, which secures endpoints including laptops, servers, and cloud workloads from cyberattacks, CrowdStrike now wants to extend that reach i"
+    },
+    {
+      "headline": "Vercel\u2019s CEO Says \u201cMy Main Customer Is an Agent.\u201d That\u2019s the Bet Behind CrowdStrike\u2019s $43.9 Billion Zscaler Deal",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=7848a44cfd454c81eb93c0950142bf923c2f11c362631ae01388106bedb0e9a8",
+      "datetime": 1796051097,
+      "summary": "Key TakeawaysCrowdStrike agreed to buy Zscaler in an all-stock deal valued at about $43. 9 billion, betting that AI agents will soon outnumber people on the internet."
+    },
+    {
       "headline": "CrowdStrike Just Agreed to Buy Zscaler for $44 Billion. Is the Stock a Buy?",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=ecffdb5de6ca1ac80ffb30f85b394be93ab908a077b60f5dec4b4b47d88f6755",
       "datetime": 1796038322,
       "summary": "CrowdStrike's $44 billion Zscaler deal sent shares down 13%, but accelerating growth suggests the sell-off may be an opportunity."
+    },
+    {
+      "headline": "Not Good: CrowdStrike Will Pay $43.9 Billion in Stock for Zscaler, and Its Shares Are Falling",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=6d1083dc226adc88901532e9feda9adea7fceecae9bc526947eb7dbbae2971b3",
+      "datetime": 1796027227,
+      "summary": "Key TakeawaysCrowdStrike (CRWD:NASDAQ) shares fell 9% after it agreed to buy Zscaler (ZS:NASDAQ) for $43. 9 billion in stock."
     },
     {
       "headline": "CrowdStrike CEO Dismisses Dilution, Integration Concerns Over $44 Billion Zscaler Deal, Says It Will Boost Cash Flow: 'Immediately Accretive'",
@@ -36,27 +57,6 @@
       "url": "https://finnhub.io/api/news?id=e9e0f309845ec7cbd740790894b43f041815f39750fc1f75ef5750f10df45f7b",
       "datetime": 1795972206,
       "summary": "Here are some of the top software stocks to watch this week, including Okta, DocuSign, Snowflake, and Rubrik."
-    },
-    {
-      "headline": "CrowdStrike Is Buying Zscaler for $43.9 Billion. Don\u2019t Get Too Comfortable Yet.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=4f9cbd01b6cfd6d41abac02b4e03bbfab4564c3875f93d34879f0e2bd0085d3b",
-      "datetime": 1795969803,
-      "summary": "CrowdStrike's proposed $43.9 billion acquisition puts a 34% premium on Zscaler, but the all-stock structure leaves the final payout tied to CrowdStrike's share price"
-    },
-    {
-      "headline": "Datadog And 2 Other AI Stocks To Own",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=94a39440aaccfb1f444d4a7927c5758ec63e6c54f846c3dcc4f105135f5b19cb",
-      "datetime": 1795925435,
-      "summary": "Central banks are signalling that higher interest rates could stick around for years, while AI spending remains a key driver of corporate investment. That combination punishes companies that only sell a dream and rewards businesses that already convert AI spending into real earnings. This article spotlights three profitable AI players from our screener that are using today\u2019s heavy capex cycle to b"
-    },
-    {
-      "headline": "Consumer Tech (Nov 23-27): Palantir Wins Polish Defense Deal, Nvidia Faces China Curbs & More",
-      "source": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=d9b5b0d6785e07ee76583c3c3413e65a596f58ce11b3cf7b29d3ac3672da2424",
-      "datetime": 1795881191,
-      "summary": "SpaceX faces scrutiny over Mexican airspace, while Nvidia, ASML and TSMC navigate escalating U.S. trade restrictions, geopolitical tensions and policy uncertainty."
     }
   ],
   "filings": [

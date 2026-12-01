@@ -2,7 +2,7 @@
   "ticker": "AVGO",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-11-30T14:41:35.089967-08:00",
+  "generated_at": "2026-11-30T16:46:08.084048-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,13 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "Broadcom (AVGO) is Officially the #11 Stock Among Hedge Funds",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=29eb18d4283d93b4d234a855d46dcab80c25523faee900afa0ed44dece63930d",
+      "datetime": 1796078683,
+      "summary": "We just published our quarterly rankings of the 30 Most Popular Stocks Among Hedge Funds and Broadcom Inc. (AVGO) ranks #11. Crushing the stock market consistently is the ultimate challenge in investing. While passive investing simply mirrors the broader market, settling for index funds guarantees average, middle-of-the-pack returns. Spotting generational businesses before Wall Street fully [\u2026]"
+    },
     {
       "headline": "Broadcom Replaces Nvidia as Morgan Stanley\u2019s Top Chip Pick, Sees 61.7% Upside",
       "source": "Yahoo",
@@ -31,6 +38,13 @@
       "summary": "Broadcom (NasdaqGS:AVGO) was named Morgan Stanley's top semiconductor pick, replacing Nvidia, in a new report released this week. The shift comes as memory chip stocks rally, drawing more investor attention to that segment of the semiconductor industry. Regulatory scrutiny around Nvidia has intensified ahead of upcoming Congressional hearings that will feature its CEO. Morgan Stanley's move to put"
     },
     {
+      "headline": "Stocks Close Out Volatile November With a Win: Stock Market Today",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=33adc01b9bf8031cb39ab7c11766cabf203603f35f4f6f7eeb5f1fa303b6a4d4",
+      "datetime": 1796072946,
+      "summary": "Tech stocks started the week on solid footing, with Anthropic, Palo Alto Networks and Cloudflare among the day's biggest gainers."
+    },
+    {
       "headline": "5 Stocks That Will Make You Rich in 10 Years",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=c98f9191549148dba9de42e7a7e6305c7741e8597e3300c92bdf6a9f598191c1",
@@ -43,20 +57,6 @@
       "url": "https://finnhub.io/api/news?id=5ad8cc4cf32f9220f9cadceb8f81f41b8df69a1762f93b09a9e52112c7770f56",
       "datetime": 1796069152,
       "summary": "Key TakeawaysAnthropic fell below its $83 IPO price within three trading days of listing, and Mohamed El-Erian says it is tracing SpaceX\u2019s post-IPO path \u201cin fast-forward. \u201dSpaceX recovered from a 54% fall as its AI compute revenue tripled in a quarter and analysts raised their estimates."
-    },
-    {
-      "headline": "Greg Brockman Says OpenAI\u2019s Model Gave AMD \u201ca Year\u2019s Worth\u201d of Gains in Five Months. That\u2019s a Huge Warning for Nvidia",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=a7456ab302a009c711610cc8f571d5192e527b4ad2b5ccacc5441a6ad5370ea6",
-      "datetime": 1796068979,
-      "summary": "Key TakeawaysOpenAI president Greg Brockman says OpenAI\u2019s AI models gave AMD a year\u2019s worth of chip-design gains in five months. If AI speeds up chip design this much, Nvidia\u2019s lead over AMD, which supports its gross margin above 70%, could shrink faster than expected."
-    },
-    {
-      "headline": "Anthropic \u201ca Train Wreck\u201d per Veteran Investor. Here\u2019s the Bear Case in Numbers",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=b3e71df7346b664c086c7a9c9400abb791c9051a7904db94a014b529636252f4",
-      "datetime": 1796064203,
-      "summary": "Key TakeawaysAnthropic closed at $91. 88 on Nov."
     }
   ],
   "filings": [

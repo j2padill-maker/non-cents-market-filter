@@ -2,7 +2,7 @@
   "ticker": "NET",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-11-30T14:41:16.009790-08:00",
+  "generated_at": "2026-11-30T16:45:54.845796-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,27 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "TD Cowen Names Cloudflare (NET) a Top Pick for 2027 Despite Premium Valuation",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=5347e65ec159e7bc5f92adb7ead6228b685913f2415f03f94f840512f2c6b950",
+      "datetime": 1796075201,
+      "summary": "We just published our list of Billionaire Steve Cohen\u2019s 10 Biggest New Buys for 2027 and Cloudflare, Inc. (NYSE:NET) ranked 9th on this list. Steve Cohen\u2019s Point72 Asset Management filed its Q3 2026 13F with the SEC on November 16, reporting approximately $90 billion in holdings as of September 30, including options. Unlike traditional long-term [\u2026]"
+    },
+    {
+      "headline": "Stocks Close Out Volatile November With a Win: Stock Market Today",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=33adc01b9bf8031cb39ab7c11766cabf203603f35f4f6f7eeb5f1fa303b6a4d4",
+      "datetime": 1796072946,
+      "summary": "Tech stocks started the week on solid footing, with Anthropic, Palo Alto Networks and Cloudflare among the day's biggest gainers."
+    },
+    {
+      "headline": "Vercel\u2019s CEO Says \u201cMy Main Customer Is an Agent.\u201d That\u2019s the Bet Behind CrowdStrike\u2019s $43.9 Billion Zscaler Deal",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=7848a44cfd454c81eb93c0950142bf923c2f11c362631ae01388106bedb0e9a8",
+      "datetime": 1796051097,
+      "summary": "Key TakeawaysCrowdStrike agreed to buy Zscaler in an all-stock deal valued at about $43. 9 billion, betting that AI agents will soon outnumber people on the internet."
+    },
     {
       "headline": "Amazon Stock And AI Infrastructure Names Investors Should Watch Now",
       "source": "Yahoo",
@@ -36,27 +57,6 @@
       "url": "https://finnhub.io/api/news?id=bfbf14687675e84b21fcb9c7e5a1ae2c61adaa3a1bcdc2c669bc42acdb209c23",
       "datetime": 1795837187,
       "summary": "Investing.com -- Recent system outages could weigh on consumption-based infrastructure software companies heading into 2027, though the broader software sector appears relatively insulated, according to Bernstein."
-    },
-    {
-      "headline": "Cloudflare\u2019s CEO Says Its Post-Quantum Encryption May Really Be \u201cPost-AI Cryptography\u201d",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=3abde57cc221db856a3f6127580ffc907635f9a24306463eb4551f64b82ec968",
-      "datetime": 1795786544,
-      "summary": "Key TakeawaysCloudflare CEO Matthew Prince said the company\u2019s move to post-quantum cryptography may turn out to be \u201cpost-AI cryptography,\u201d after an unverified rumor that AI labs\u2019 math work could crack RSA encryption. Cloudflare has promised never to charge for that encryption, so it pays off through the paid products customers buy once their traffic runs on its network."
-    },
-    {
-      "headline": "Why Is Cloudflare Stock Rallying Today?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=a66e1006036e0192a39f79c8a1ebc06c23f7e3bd8ea8d75fe8e420ba58748b69",
-      "datetime": 1795786108,
-      "summary": "Shares of Cloudflare (NYSE:NET) rose 4. 4% to $295."
-    },
-    {
-      "headline": "Corning shares are trading lower after the company reported Q1 financial results and issued Q2 sales guidance below estimates.",
-      "source": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=c954b68e7a6d5cb8146fc4a50d3bc8b5fac59d105af5c70d152432b65a3f784e",
-      "datetime": 1795782052,
-      "summary": ""
     }
   ],
   "filings": [
