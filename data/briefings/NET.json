@@ -2,7 +2,7 @@
   "ticker": "NET",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-11-30T16:45:54.845796-08:00",
+  "generated_at": "2026-12-03T16:53:43.943020-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,46 +17,46 @@
   ],
   "news": [
     {
-      "headline": "TD Cowen Names Cloudflare (NET) a Top Pick for 2027 Despite Premium Valuation",
+      "headline": "Dow Jones Futures: Stocks Resilient As Nvidia's Jensen Huang Grilled; CrowdStrike, Palo Alto, Anthropic Flash Buy Signals",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=5347e65ec159e7bc5f92adb7ead6228b685913f2415f03f94f840512f2c6b950",
-      "datetime": 1796075201,
-      "summary": "We just published our list of Billionaire Steve Cohen\u2019s 10 Biggest New Buys for 2027 and Cloudflare, Inc. (NYSE:NET) ranked 9th on this list. Steve Cohen\u2019s Point72 Asset Management filed its Q3 2026 13F with the SEC on November 16, reporting approximately $90 billion in holdings as of September 30, including options. Unlike traditional long-term [\u2026]"
+      "url": "https://finnhub.io/api/news?id=65b13f54799b8f0ade153450eb73efc4f91609d359b0a6089814e6775a105599",
+      "datetime": 1796343513,
+      "summary": "The stock market held support as senators grilled Nvidia CEO Jensen Huang. Cybersecurity stocks soared on an encryption warning."
     },
     {
-      "headline": "Stocks Close Out Volatile November With a Win: Stock Market Today",
+      "headline": "Will AI and Quantum Break Bitcoin in 2027? What Experts are Saying",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=33adc01b9bf8031cb39ab7c11766cabf203603f35f4f6f7eeb5f1fa303b6a4d4",
-      "datetime": 1796072946,
-      "summary": "Tech stocks started the week on solid footing, with Anthropic, Palo Alto Networks and Cloudflare among the day's biggest gainers."
+      "url": "https://finnhub.io/api/news?id=261d24edcad08376bb20de6908c92b9e6ed25a7bf0bf469cebc90190aca3a27b",
+      "datetime": 1796340087,
+      "summary": "Bitcoin's biggest names say AI and quantum cannot break it yet. One Ethereum researcher disagrees. Here is the split."
     },
     {
-      "headline": "Vercel\u2019s CEO Says \u201cMy Main Customer Is an Agent.\u201d That\u2019s the Bet Behind CrowdStrike\u2019s $43.9 Billion Zscaler Deal",
+      "headline": "Why bitcoin investors shouldn't panic over NSA warnings",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=7848a44cfd454c81eb93c0950142bf923c2f11c362631ae01388106bedb0e9a8",
-      "datetime": 1796051097,
-      "summary": "Key TakeawaysCrowdStrike agreed to buy Zscaler in an all-stock deal valued at about $43. 9 billion, betting that AI agents will soon outnumber people on the internet."
+      "url": "https://finnhub.io/api/news?id=6e118f731047b648e6f2ce1648be256f6564d6ee4a32515db163058ae9da5176",
+      "datetime": 1796336400,
+      "summary": "Algorand Chief Scientific Officer & University of Michigan professor Chris Peikert joins Dierdre Bosa Live to discuss mounting concerns over encryption security as Big Tech executives sound the alarm. Peikert explains that while existing cryptographic systems aren't broken, cracks are beginning to emerge. When asked whether cryptocurrency holders should sell their digital assets, Peikert responded"
     },
     {
-      "headline": "Amazon Stock And AI Infrastructure Names Investors Should Watch Now",
+      "headline": "Nvidia, Palo Alto, Strategy, Quantinuum, Salesforce, Anthropic, and More Stocks That Explain Today\u2019s Market",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=2ce87487da8f018bd9f9070d5c44c7aa2801844398241c6910280f0b50126e75",
-      "datetime": 1795929074,
-      "summary": "Anthropic\u2019s blockbuster IPO, debuting around a $1.76t valuation and now near $1t, has thrown a spotlight on anything tied to advanced AI, from chipmakers to cloud platforms. Money is chasing whatever looks even loosely connected, and sitting on the sidelines can feel like missing the plot twist. This article breaks down three stocks exposed to the Anthropic story and how this shifting AI focus cou"
+      "url": "https://finnhub.io/api/news?id=f4bfc51f7ba0897e0961e30f7600fe532b763ee60374a1df94bf847c22cec0e9",
+      "datetime": 1796335980,
+      "summary": "Nvidia CEO Jensen Huang testifies before Congress cybersecurity stocks soar on an encryption technology warning."
     },
     {
-      "headline": "SAP Mulls Cutting 10,000 Jobs as AI Reshapes Workforce; Software Giant Also Investigates Suspicious Cyber Activity: Report",
-      "source": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=aa64f2bac6cb4ca6a0672d449867c769ab793cc7ac561233160f12632cd2eef1",
-      "datetime": 1795919415,
-      "summary": "SAP reportedly plans to cut at least 10,000 jobs as AI adoption and restructuring reshape its global workforce."
+      "headline": "One Government Warning Sent Cybersecurity Stocks Surging and Bitcoin Plunging More Than 10%. Here's What Investors Should Do",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=6ed86aee7dbe1ccffd417b1b94a679c77a032b7784515908830103b5ce5dde11",
+      "datetime": 1796335181,
+      "summary": "Federal security agencies told companies to speed up their move to new encryption. Investors bid up the companies that sell protection and sold the assets that depend on old math."
     },
     {
-      "headline": "Are recent outages bad for software?",
+      "headline": "Crypto Leaders Call For Teamwork, Cool Heads After Quantum Warnings",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=bfbf14687675e84b21fcb9c7e5a1ae2c61adaa3a1bcdc2c669bc42acdb209c23",
-      "datetime": 1795837187,
-      "summary": "Investing.com -- Recent system outages could weigh on consumption-based infrastructure software companies heading into 2027, though the broader software sector appears relatively insulated, according to Bernstein."
+      "url": "https://finnhub.io/api/news?id=5df9b6fcab2f4b86cb7b01eb93203f06d3ca2c66085f8c4cd51343bd868e4eef",
+      "datetime": 1796335136,
+      "summary": "Coinbase CEO Brian Armstrong, SpaceX's Elon Musk and other crypto leaders respond to latest quantum computing warnings. Bitcoin price dives."
     }
   ],
   "filings": [
@@ -82,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-11-30",
+  "data_asof": "2026-12-03",
   "price": {
-    "last": 331.75,
-    "open": 309.69,
-    "prev_close": 296.79,
-    "move_day_pct": 11.78,
-    "move_open_close_pct": 7.12,
-    "move_week_pct": 20.65
+    "last": 373.65,
+    "open": 368.0,
+    "prev_close": 329.98,
+    "move_day_pct": 13.23,
+    "move_open_close_pct": 1.54,
+    "move_week_pct": 31.89
   },
   "indicators": {
     "rsi14": {
-      "value": 59.0,
-      "read": "Neutral"
+      "value": 67.4,
+      "read": "Firm \u2014 approaching overbought"
     },
     "macd": {
-      "macd": -1.656,
-      "signal": -5.229,
-      "hist": 3.573,
-      "hist_prev": 0.919,
+      "macd": 8.26,
+      "signal": -0.355,
+      "hist": 8.615,
+      "hist_prev": 5.736,
       "read": "Bullish \u2014 MACD above signal, momentum building"
     },
     "bollinger_pctb": {
-      "upper": 331.07,
-      "lower": 249.5,
-      "mid": 290.28,
-      "pctb": 1.008,
+      "upper": 355.66,
+      "lower": 247.98,
+      "mid": 301.82,
+      "pctb": 1.167,
       "read": "Above the upper band \u2014 stretched to the upside"
     },
     "pct_from_52w_low": {
-      "value": 107.1,
-      "read": "107% above its 52-week low"
+      "value": 133.25,
+      "read": "133% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -8.08,
-      "read": "Modestly below its 52-week high"
+      "value": 0.0,
+      "read": "At or near its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 259.2,
-      "pct": 27.99,
-      "read": "28% above its 200-day average \u2014 long-term uptrend"
+      "ma200": 261.48,
+      "pct": 42.9,
+      "read": "43% above its 200-day average \u2014 long-term uptrend"
     },
     "atr14": {
-      "value": 22.34,
-      "pct_of_price": 6.73,
+      "value": 23.77,
+      "pct_of_price": 6.36,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 1.62,
-      "read": "Above-average volume"
+      "value": 2.3,
+      "read": "Heavy volume \u2014 well above average"
     },
     "mfi14": {
-      "value": 56.8,
+      "value": 62.4,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 160.19,
-  "high_52w": 360.93,
-  "ma50": 316.3,
-  "ma200": 259.2
+  "high_52w": 373.65,
+  "ma50": 315.89,
+  "ma200": 261.48
 }

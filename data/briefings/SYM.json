@@ -2,7 +2,7 @@
   "ticker": "SYM",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-11-30T16:46:01.677255-08:00",
+  "generated_at": "2026-12-03T16:53:51.215162-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,6 +17,34 @@
   ],
   "news": [
     {
+      "headline": "Symbotic Inc. (SYM) is Attracting Investor Attention: Here is What You Should Know",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=b7c7c58c67d051f0097a22519ff9dfc306bcffb740a29f4be3c7041abead211d",
+      "datetime": 1796216402,
+      "summary": "Zacks.com users have recently been watching SYMBOTIC INC (SYM) quite a bit. Thus, it is worth knowing the facts that could determine the stock's prospects."
+    },
+    {
+      "headline": "Can Serve Robotics' Chicago Expansion Broaden Its Delivery Reach?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=610cae4afbbc851a58bd5afd186571457744a5f95d9d7a307a28c2661883b846",
+      "datetime": 1796215860,
+      "summary": "SERV expands into Chicago's 6th Ward, reaching more than 48,000 residents and securing approval for six more wards, extending its autonomous delivery footprint."
+    },
+    {
+      "headline": "Will SYMBOTIC INC (SYM) Gain on Rising Earnings Estimates?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=2df57137fba0e5fb36ef796ecf2102e5db2ecf32ca521adecd56958a57e294dc",
+      "datetime": 1796142002,
+      "summary": "Symbotic Inc. (SYM) shares have started gaining and might continue moving higher in the near term, as indicated by solid earnings estimate revisions."
+    },
+    {
+      "headline": "3 ETFs That Hold Walmart In Very Different Ways",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=2e8d9e0674bd14d3c03fe9ac0f74864fdf588c8c05c2b4e630c4fa07b589fc89",
+      "datetime": 1796044172,
+      "summary": "You can own Walmart directly or hold it through a fund that owns a basket of businesses. Owning just Walmart leaves you carrying company specific issues on your own. Simply Wall St flags a high level of debt and pressure on profit margins from loss making online operations and grocery delivery. A fund that spreads your money across several holdings limits how much any one of those Walmart risks ca"
+    },
+    {
       "headline": "Symbotic CEO Sees \u2018Path To Unlocking\u2019 $5 Billion-Plus Order Beyond $7 Billion Walmart Expansion",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=81ba716cb596236b48a5776e0b8c9230405427748b6d8f3559a2058ce03ed2be",
@@ -29,34 +57,6 @@
       "url": "https://finnhub.io/api/news?id=dd672a560b41feb13db2a669eb1eed0b48e2f3195e7058788375f9dac189131b",
       "datetime": 1795900205,
       "summary": "Retirement math in the United States is creaking, with Social Security facing tougher questions and more of the economic pie leaning toward capital instead of wages. That shift can reward businesses that automate, scale physical assets and lean less on payroll-heavy models. This article walks through three U.S. stocks from a capital-heavy, automation-enabled screener that appear well aligned with "
-    },
-    {
-      "headline": "Walmart Is Now a $1 Trillion Stock at 51 Times Earnings. Time to Take Profits?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=b46400b71b047b8545e55a487f7be428a4e34a8e6acbc5cd27236ca2eebec02f",
-      "datetime": 1795886523,
-      "summary": "Walmart just logged its best month in over 25 years, yet the numbers beneath the rally tell a more complicated story. Thin cash flow, a swelling debt load, and a surprise earnings drop raise a pointed question for anyone holding the stock."
-    },
-    {
-      "headline": "YMM vs. SYM: Which Stock Is the Better Value Option?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=5d8f11ec9bb7576e8c75e22dfeb04b9d077984d0e6e1fb940f0e19e60a872d3f",
-      "datetime": 1795794003,
-      "summary": "YMM vs. SYM: Which Stock Is the Better Value Option?"
-    },
-    {
-      "headline": "Wall Street Analysts Think SYMBOTIC INC (SYM) Could Surge 46.79%: Read This Before Placing a Bet",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=7ec14d9508e5c0fc89085c863f93326b82a8d0f627d8387d6599dd7fb587fe1a",
-      "datetime": 1795787702,
-      "summary": "The consensus price target hints at a 46.8% upside potential for SYMBOTIC INC (SYM). While empirical research shows that this sought-after metric is hardly effective, an upward trend in earnings estimate revisions could mean that the stock will witness an upside in the near term."
-    },
-    {
-      "headline": "Symbotic: Walmart Expansion Locks In Visibility Through 2030",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=d5eddc958310af3982fd3a534a75993d60ab6a32b772d15c92ea8b53fb35d590",
-      "datetime": 1795618389,
-      "summary": "The analyst rates Symbotic Inc. a Strong Buy with a $78 target, citing nearly $7 billion in added Walmart backlog and a 25% gross margin goal for FY2028."
     }
   ],
   "filings": [
@@ -82,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-11-30",
+  "data_asof": "2026-12-03",
   "price": {
-    "last": 39.99,
-    "open": 39.27,
-    "prev_close": 38.7,
-    "move_day_pct": 3.33,
-    "move_open_close_pct": 1.83,
-    "move_week_pct": 28.59
+    "last": 40.59,
+    "open": 42.51,
+    "prev_close": 42.54,
+    "move_day_pct": -4.58,
+    "move_open_close_pct": -4.52,
+    "move_week_pct": 6.76
   },
   "indicators": {
     "rsi14": {
-      "value": 59.2,
+      "value": 57.9,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -0.384,
-      "signal": -1.138,
-      "hist": 0.754,
-      "hist_prev": 0.571,
-      "read": "Bullish \u2014 MACD above signal, momentum building"
+      "macd": 0.598,
+      "signal": -0.389,
+      "hist": 0.988,
+      "hist_prev": 1.074,
+      "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 40.43,
-      "lower": 31.71,
-      "mid": 36.07,
-      "pctb": 0.949,
+      "upper": 42.57,
+      "lower": 30.8,
+      "mid": 36.69,
+      "pctb": 0.832,
       "read": "Near the upper band"
     },
     "pct_from_52w_low": {
-      "value": 28.59,
-      "read": "29% above its 52-week low"
+      "value": 30.51,
+      "read": "31% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -53.12,
-      "read": "53% below its 52-week high"
+      "value": -44.57,
+      "read": "45% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 45.77,
-      "pct": -12.63,
-      "read": "13% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 45.57,
+      "pct": -10.93,
+      "read": "11% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 2.5,
-      "pct_of_price": 6.24,
+      "value": 2.47,
+      "pct_of_price": 6.09,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 1.25,
+      "value": 0.99,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 59.8,
+      "value": 66.3,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 31.1,
-  "high_52w": 85.3,
-  "ma50": 39.16,
-  "ma200": 45.77
+  "high_52w": 73.23,
+  "ma50": 39.0,
+  "ma200": 45.57
 }

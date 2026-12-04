@@ -2,7 +2,7 @@
   "ticker": "TER",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-11-30T16:46:03.177763-08:00",
+  "generated_at": "2026-12-03T16:53:52.598850-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,46 +17,46 @@
   ],
   "news": [
     {
+      "headline": "Teradyne (TER) Sees AI Demand And Record Backlog, Is It Still A Bargain?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=8ac5ec2d0304b4477f464ab32c8b565c6d5ae8e7b89430a1b4ce58b641bccd1d",
+      "datetime": 1796332249,
+      "summary": "AI demand and backlog set the tone Teradyne (TER) has drawn fresh attention after management highlighted sustained artificial intelligence demand, a record backlog expected by year end, and projected sequential revenue increases through 2027. The company also noted potential benefits from expanding U.S. semiconductor manufacturing and outlined plans to refresh its earnings model and medium term ou"
+    },
+    {
+      "headline": "FormFactor (FORM) Stock May Be 15% Undervalued On Record Q3 Revenue",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=07ea4013a5f958cb37b481c1ce7d1f0fe077deb746f594e9f1900e818b1b9295",
+      "datetime": 1796321373,
+      "summary": "FormFactor has ridden a powerful three year share price run, helped by strong interest in semiconductor test equipment and fresh corporate developments. The live question is whether the current US$81.24 price fairly reflects the cash it can generate. With returns already on the board, investors now have to ask if today\u2019s valuation is still grounded in the business\u2019s underlying cash flows or leanin"
+    },
+    {
+      "headline": "Robotics Stocks\u2019 Sharp Rebound Faces Earnings Test From Teradyne, Rockwell and Omnicell",
+      "source": "ChartMill",
+      "url": "https://finnhub.io/api/news?id=52ea230345b40d8bd0890e1fd4e7748c655f22d8be4666a186a22c9e3e8d16be",
+      "datetime": 1796132175,
+      "summary": "Robotics and automation stocks rebounded sharply, but weak longer-term trends make upcoming Teradyne, Rockwell and Omnicell earnings key rally tests."
+    },
+    {
+      "headline": "These 5 S&P 500 Stocks Have a History of December Gains",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=63284c186c87b5eec422e391c0449d00b69f8853ecfc902b9c7549f06669bf25",
+      "datetime": 1796126166,
+      "summary": "Wall Street's December Winners Are Taking Shape. These 5 Stocks Stand Out"
+    },
+    {
+      "headline": "Teradyne Sees Record Backlog as AI Demand Fuels Growth Into 2027",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=2a2f3257a3d19e68cfd51dcc11598afee328d70e875acede56d8ab0f56f992c9",
+      "datetime": 1796091126,
+      "summary": "Teradyne (NASDAQ:TER) expects artificial intelligence demand to continue supporting growth, with customer plans unchanged and its backlog on course to reach a record at year-end, Chief Financial Officer Michelle Turner said at a UBS investor event. \u201cNothing has changed from our perspective,\u201d Turner"
+    },
+    {
       "headline": "S&P 500 Gap Movers for November 30, 2026",
       "source": "ChartMill",
       "url": "https://finnhub.io/api/news?id=2819425bec27b491cd63db490072e4aef05fc67bd145b602d87e9e345a8bbb42",
       "datetime": 1796052996,
       "summary": "S&P 500 gap movers on November 30, 2026 included technology and storage gap-ups, while retail, consumer, and media names led gap-downs."
-    },
-    {
-      "headline": "S&P 500 Premarket Movers on Nov. 30, 2026: Chip Stocks Rise as Healthcare and Casino Names Fall",
-      "source": "ChartMill",
-      "url": "https://finnhub.io/api/news?id=e0c478051e0e3fd2a7144f85a7bdb45b1d4bbf627d595b087b10b5615cabe975",
-      "datetime": 1796045800,
-      "summary": "S&P 500 premarket movers for Nov. 30, 2026, included gains in STX, SNDK, WDC, COHR, MU and declines in RMD, NVDA, LVS, MRK and DGX."
-    },
-    {
-      "headline": "Brokers Suggest Investing in Teradyne (TER): Read This Before Placing a Bet",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=01b4d67a17005e521c8364fd5fe12bff2aa3fe4c9ac1900b3d15a618efa0b212",
-      "datetime": 1796045403,
-      "summary": "Based on the average brokerage recommendation (ABR), Teradyne (TER) should be added to one's portfolio. Wall Street analysts' overly optimistic recommendations cast doubt on the effectiveness of this highly sought-after metric. So, is the stock worth buying?"
-    },
-    {
-      "headline": "Teradyne: The Selloff Leaves Room For Upside, But SoC Has To Reaccelerate",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=65dc01ae309a78ebb13f4888a882e1f51bf6ac1d2800028593c3615876fa1f54",
-      "datetime": 1796010232,
-      "summary": "Analyst rates Teradyne a Buy with a $251 FY 2027 target implying 13% upside; a rebound hinges on SoC reacceleration and dual-vendor wins."
-    },
-    {
-      "headline": "Semiconductor Equipment Stocks Face a Valuation Reset Despite Still-Strong Growth and Returns",
-      "source": "ChartMill",
-      "url": "https://finnhub.io/api/news?id=b1500f939bfe2b59d5f76c8c49b7e27838c344659b77437ccde169c7aeea015b",
-      "datetime": 1795871149,
-      "summary": "Semiconductor equipment stocks are down sharply despite strong growth and high returns, creating a valuation-versus-technical disconnect worth watching."
-    },
-    {
-      "headline": "S&P 500 Premarket Gainers on Nov. 27 Led by Technology and Semiconductor Stocks",
-      "source": "ChartMill",
-      "url": "https://finnhub.io/api/news?id=8c142413e577dbf403b2be407b869aae5dc7acca17e61db7254bd7d2825f35dd",
-      "datetime": 1795786568,
-      "summary": "S&P 500 premarket gainers on Nov. 27 were led by technology and semiconductor stocks, including SNDK, COHR, LITE, STLD, BE, STX, WDC, LRCX, TER and MRVL."
     }
   ],
   "filings": [
@@ -82,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-11-30",
+  "data_asof": "2026-12-03",
   "price": {
-    "last": 236.6,
-    "open": 228.77,
-    "prev_close": 222.96,
-    "move_day_pct": 6.12,
-    "move_open_close_pct": 3.42,
-    "move_week_pct": 15.61
+    "last": 254.92,
+    "open": 244.2,
+    "prev_close": 241.0,
+    "move_day_pct": 5.78,
+    "move_open_close_pct": 4.39,
+    "move_week_pct": 20.16
   },
   "indicators": {
     "rsi14": {
-      "value": 43.8,
+      "value": 49.7,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -24.618,
-      "signal": -28.104,
-      "hist": 3.486,
-      "hist_prev": 1.882,
+      "macd": -16.313,
+      "signal": -23.485,
+      "hist": 7.172,
+      "hist_prev": 5.969,
       "read": "Bullish \u2014 MACD above signal, momentum building"
     },
     "bollinger_pctb": {
-      "upper": 274.42,
-      "lower": 198.82,
-      "mid": 236.62,
-      "pctb": 0.5,
+      "upper": 268.66,
+      "lower": 200.96,
+      "mid": 234.81,
+      "pctb": 0.797,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 31.95,
-      "read": "32% above its 52-week low"
+      "value": 37.89,
+      "read": "38% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -51.05,
-      "read": "51% below its 52-week high"
+      "value": -47.26,
+      "read": "47% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 346.82,
-      "pct": -31.78,
-      "read": "32% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 345.87,
+      "pct": -26.3,
+      "read": "26% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 22.33,
-      "pct_of_price": 9.44,
+      "value": 20.95,
+      "pct_of_price": 8.22,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 1.0,
+      "value": 0.84,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 44.1,
+      "value": 43.4,
       "read": "Neutral money flow"
     }
   },
-  "low_52w": 179.3,
+  "low_52w": 184.87,
   "high_52w": 483.35,
-  "ma50": 315.65,
-  "ma200": 346.82
+  "ma50": 307.17,
+  "ma200": 345.87
 }

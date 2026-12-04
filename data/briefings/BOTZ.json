@@ -2,7 +2,7 @@
   "ticker": "BOTZ",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-11-30T16:46:04.594830-08:00",
+  "generated_at": "2026-12-03T16:53:54.139315-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,6 +17,34 @@
   ],
   "news": [
     {
+      "headline": "Semiconductor Sector Navigates A Changing AI Outlook",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=a7c9870b49d010df57621f03247e40a58f868ea62a1f8ad01adfe25b99d5c033",
+      "datetime": 1796163480,
+      "summary": "Semiconductor valuations have fallen recently as investors weigh slower growth against resilient AI demand."
+    },
+    {
+      "headline": "December Gets Off To A Much Better Start",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=838a2dfef7cc9dbf18aa41d576182c7163d789ec2dfb0f90fe3614c6bfb5cc68",
+      "datetime": 1796151300,
+      "summary": "S&P 500 Index and Dow Jones Industrial Average reclaim 200-day moving average (DMA)"
+    },
+    {
+      "headline": "GLOBAL X COMPLETES CHANGES FOR FIVE ETFs",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=d0db51b76bef7bc2a952842d3e0793a4762dd8a044424cddb10beeeef4ae4a1f",
+      "datetime": 1796130000,
+      "summary": "Global X Investments Canada Inc. (\"Global X\" or the \"Manager\") announced today that it has completed its changes (the \"Changes\") for five exchange-traded fund ETFs, collectively, the Global X Robotics & Artificial Intelligence Index ETF (\"BOTZ\"), Global X Lithium & Battery Tech Index ETF (\"LITX\"), Global X Copper Miners Index ETF (\"COPX\"), Global X Uranium Index ETF (\"URA\") and Global X Equal Weig"
+    },
+    {
+      "headline": "The Zacks Analyst Blog Highlights Themes Humanoid Robotics ETF, Global X Robotics and Artificial Intelligence ETF and NVIDIA",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=4393f566f8554d5fcfcd03e315dd7f693d889c45ab19c07bb5ddea40aa15c524",
+      "datetime": 1796111400,
+      "summary": "Robotics ETFs rebound as NVIDIA leadership, Samsung's humanoid ambitions and China's policy push revive optimism, despite year-to-date losses."
+    },
+    {
       "headline": "Has The Market Selloff Gone Too Far?",
       "source": "SeekingAlpha",
       "url": "https://finnhub.io/api/news?id=422f1585f07fda0363e736039512aba785eb733a0358c8ddcdf3d73c5224ddc9",
@@ -29,97 +57,69 @@
       "url": "https://finnhub.io/api/news?id=a79dd5ab3275648e70e014896411c74bdce693c0579200bd28763e6f73b30cb0",
       "datetime": 1796044105,
       "summary": "Analyst rates Sandisk, Applied Materials and Taiwan Semiconductor a Buy, saying tight AI memory supply and 2027 spending make the chip selloff excessive."
-    },
-    {
-      "headline": "Weekly Market Pulse: Random Thoughts",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=1bb20f479f8f4708d936434af7ffe45bc403f1d360c5c2f3bd52ce0668d814d2",
-      "datetime": 1796017320,
-      "summary": "Americans are making their biggest bet ever on stocks. Equities as a percentage of household financial assets hit a record of 48.2% in the second quarter of 2026."
-    },
-    {
-      "headline": "AI Stock Swings: Has The Investment Story Changed?",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=71dfdd08cbebd1978f7b0da6aee1f7b36aee98c1b0abc5945d73c1f7683fbe0a",
-      "datetime": 1795744500,
-      "summary": "AI and tech stocks have seen some dramatic swings as investors weigh valuations, massive spending and the potential returns from AI."
-    },
-    {
-      "headline": "Navigating The Fog: Correction, Inflation, Interest Rates And AI",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=196a90ea90683eb9eeb5a28405246c1e82e02052a6a2784c8240c1084ef81680",
-      "datetime": 1795583100,
-      "summary": "The market reached an all-time high on October 6, when the S&P 500 was up 14.2%."
-    },
-    {
-      "headline": "Market Volatility Is Back - What Investors Need To Know",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=da35f567241813d114beded05080baa18204d9af0244e329c6356d87f462acac",
-      "datetime": 1795527900,
-      "summary": "Concerns around AI, valuations and interest rates are fueling market volatility. TD Asset Management's Michael Craig discusses how investors can position their portfolios for the road ahead."
     }
   ],
   "filings": [],
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-11-30",
+  "data_asof": "2026-12-03",
   "price": {
-    "last": 31.2,
-    "open": 30.77,
-    "prev_close": 30.26,
-    "move_day_pct": 3.11,
-    "move_open_close_pct": 1.4,
-    "move_week_pct": 14.12
+    "last": 31.44,
+    "open": 31.07,
+    "prev_close": 31.17,
+    "move_day_pct": 0.87,
+    "move_open_close_pct": 1.19,
+    "move_week_pct": 7.56
   },
   "indicators": {
     "rsi14": {
-      "value": 50.3,
+      "value": 51.7,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -0.935,
-      "signal": -1.095,
-      "hist": 0.16,
-      "hist_prev": 0.019,
+      "macd": -0.525,
+      "signal": -0.869,
+      "hist": 0.344,
+      "hist_prev": 0.303,
       "read": "Bullish \u2014 MACD above signal, momentum building"
     },
     "bollinger_pctb": {
-      "upper": 33.37,
-      "lower": 27.92,
-      "mid": 30.64,
-      "pctb": 0.602,
+      "upper": 32.82,
+      "lower": 28.11,
+      "mid": 30.47,
+      "pctb": 0.707,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 14.12,
+      "value": 15.0,
       "read": "Just off its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -25.02,
-      "read": "25% below its 52-week high"
+      "value": -24.44,
+      "read": "24% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 35.88,
-      "pct": -13.04,
-      "read": "13% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 35.77,
+      "pct": -12.11,
+      "read": "12% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 0.99,
-      "pct_of_price": 3.16,
+      "value": 0.86,
+      "pct_of_price": 2.75,
       "read": "Elevated volatility"
     },
     "rel_volume": {
-      "value": 3.15,
-      "read": "Heavy volume \u2014 well above average"
+      "value": 1.86,
+      "read": "Above-average volume"
     },
     "mfi14": {
-      "value": 47.0,
+      "value": 54.8,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 27.34,
   "high_52w": 41.61,
-  "ma50": 32.99,
-  "ma200": 35.88
+  "ma50": 32.72,
+  "ma200": 35.77
 }

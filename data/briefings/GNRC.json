@@ -2,7 +2,7 @@
   "ticker": "GNRC",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-11-30T16:45:56.230017-08:00",
+  "generated_at": "2026-12-03T16:53:45.520033-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,13 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "INNIO Holding GmbH Shares Open For Trade At $31/Share; IPO Priced At $27/Share On 90M Shares",
+      "source": "Benzinga",
+      "url": "https://finnhub.io/api/news?id=ff7a861ea7d329ed1a48fb37284bcc134d78e96a46f8a9832c033fd32cb802b2",
+      "datetime": 1796140111,
+      "summary": ""
+    },
     {
       "headline": "Missed Generac's Rally? Here Is What Holders Saw",
       "source": "Yahoo",
@@ -50,13 +57,6 @@
       "url": "https://finnhub.io/api/news?id=e47d9f38132f140365f44cb1e44125e4945de5cd342b6dc6cede7a4bba83dc0e",
       "datetime": 1795784764,
       "summary": "Solar stocks are weak overall, but diversified renewable names like NEE, AES and GNRC show relative strength as investors discriminate by business mix."
-    },
-    {
-      "headline": "Generac Holdings\u2019 (GNRC) Data Center Backlog Offsets Softer Home Demand",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=a5496de99c252692eae9be97d8377d98548fead26fa91ed4d6d855b965428d8f",
-      "datetime": 1795627920,
-      "summary": "SouthernSun Asset Management, LLC, an investment management firm, released its third-quarter 2026 investor letter for \u201cSouthernSun Smid Cap Strategy\u201d. The letter can be downloaded here. The Composite returned -9.34% gross (-9.50% net) in the quarter, trailing both the Russell 2500 and Russell 2500 Value; its trailing-year return (3.35% on a gross basis (2.65% net)) also [\u2026]"
     }
   ],
   "filings": [
@@ -82,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-11-30",
+  "data_asof": "2026-12-03",
   "price": {
-    "last": 219.48,
-    "open": 221.2,
-    "prev_close": 219.17,
-    "move_day_pct": 0.14,
-    "move_open_close_pct": -0.78,
-    "move_week_pct": 13.59
+    "last": 234.77,
+    "open": 232.25,
+    "prev_close": 229.94,
+    "move_day_pct": 2.1,
+    "move_open_close_pct": 1.09,
+    "move_week_pct": 15.09
   },
   "indicators": {
     "rsi14": {
-      "value": 60.6,
+      "value": 66.2,
       "read": "Firm \u2014 approaching overbought"
     },
     "macd": {
-      "macd": 3.759,
-      "signal": 0.384,
-      "hist": 3.375,
-      "hist_prev": 2.895,
+      "macd": 8.363,
+      "signal": 3.71,
+      "hist": 4.654,
+      "hist_prev": 4.447,
       "read": "Bullish \u2014 MACD above signal, momentum building"
     },
     "bollinger_pctb": {
-      "upper": 220.84,
-      "lower": 171.16,
-      "mid": 196.0,
-      "pctb": 0.973,
+      "upper": 236.03,
+      "lower": 165.44,
+      "mid": 200.73,
+      "pctb": 0.982,
       "read": "Near the upper band"
     },
     "pct_from_52w_low": {
-      "value": 60.94,
-      "read": "61% above its 52-week low"
+      "value": 72.16,
+      "read": "72% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -25.74,
-      "read": "26% below its 52-week high"
+      "value": -20.56,
+      "read": "21% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 220.43,
-      "pct": -0.43,
-      "read": "0% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 220.48,
+      "pct": 6.48,
+      "read": "6% above its 200-day average \u2014 long-term uptrend"
     },
     "atr14": {
-      "value": 12.69,
-      "pct_of_price": 5.78,
+      "value": 12.03,
+      "pct_of_price": 5.13,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.96,
-      "read": "Roughly average volume"
+      "value": 0.46,
+      "read": "Light \u2014 quiet trading"
     },
     "mfi14": {
-      "value": 65.5,
+      "value": 74.9,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 136.37,
   "high_52w": 295.54,
-  "ma50": 201.37,
-  "ma200": 220.43
+  "ma50": 203.07,
+  "ma200": 220.48
 }

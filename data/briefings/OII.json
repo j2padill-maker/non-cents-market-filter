@@ -2,7 +2,7 @@
   "ticker": "OII",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-11-30T16:46:05.338654-08:00",
+  "generated_at": "2026-12-03T16:53:54.942157-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -15,15 +15,7 @@
     "rel_volume",
     "mfi14"
   ],
-  "news": [
-    {
-      "headline": "CLB Stock Nearly Halves YTD: Buying Opportunity or Value Trap?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=47c78a8b4ff76cd97bb0453a7b959b940659346b509b935044ee131069e4b26e",
-      "datetime": 1795625220,
-      "summary": "Core Laboratories shares drop 50.2% YTD. Can a 2027 upstream recovery offset geopolitical disruptions, weak cash flow and margin pressure?"
-    }
-  ],
+  "news": [],
   "filings": [
     {
       "form": "8-K",
@@ -47,63 +39,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-11-30",
+  "data_asof": "2026-12-03",
   "price": {
-    "last": 34.4,
-    "open": 34.53,
-    "prev_close": 33.87,
-    "move_day_pct": 1.56,
-    "move_open_close_pct": -0.38,
-    "move_week_pct": 8.62
+    "last": 35.18,
+    "open": 34.8,
+    "prev_close": 35.13,
+    "move_day_pct": 0.14,
+    "move_open_close_pct": 1.09,
+    "move_week_pct": 7.16
   },
   "indicators": {
     "rsi14": {
-      "value": 42.3,
+      "value": 46.3,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -2.05,
-      "signal": -2.362,
-      "hist": 0.312,
-      "hist_prev": 0.177,
+      "macd": -1.411,
+      "signal": -1.983,
+      "hist": 0.572,
+      "hist_prev": 0.519,
       "read": "Bullish \u2014 MACD above signal, momentum building"
     },
     "bollinger_pctb": {
-      "upper": 37.84,
-      "lower": 31.1,
-      "mid": 34.47,
-      "pctb": 0.489,
+      "upper": 36.24,
+      "lower": 31.93,
+      "mid": 34.09,
+      "pctb": 0.753,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 47.58,
-      "read": "48% above its 52-week low"
+      "value": 50.92,
+      "read": "51% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -36.43,
-      "read": "36% below its 52-week high"
+      "value": -34.98,
+      "read": "35% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 40.75,
-      "pct": -15.58,
-      "read": "16% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 40.78,
+      "pct": -13.73,
+      "read": "14% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 1.55,
-      "pct_of_price": 4.5,
+      "value": 1.45,
+      "pct_of_price": 4.12,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.97,
+      "value": 0.62,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 41.4,
+      "value": 51.2,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 23.31,
   "high_52w": 54.11,
-  "ma50": 40.01,
-  "ma200": 40.75
+  "ma50": 39.35,
+  "ma200": 40.78
 }

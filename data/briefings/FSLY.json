@@ -2,7 +2,7 @@
   "ticker": "FSLY",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-11-30T16:46:09.285114-08:00",
+  "generated_at": "2026-12-03T16:53:59.765637-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,6 +17,20 @@
   ],
   "news": [
     {
+      "headline": "SailPoint shares are trading lower after the company reported worse-than-expected Q4 EPS results and issued Q1 guidance below estimates. Also, the company issued FY27 sales guidance with its midpoint below estimates.",
+      "source": "Benzinga",
+      "url": "https://finnhub.io/api/news?id=80b8dac490e50102972c1b426ba1665670363199cb2ac2e6118ed433a0daffb5",
+      "datetime": 1796280599,
+      "summary": ""
+    },
+    {
+      "headline": "Can Large-Customer Growth Sustain Cloudflare's Revenue Momentum?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=0ff2e5d3d3ac7e159d2683cd9b40b4f0da9050bdbf4dedd0106e4703fac836ad",
+      "datetime": 1796128920,
+      "summary": "NET's large-customer growth, multimillion-dollar contracts and rising enterprise spending fuel revenue momentum."
+    },
+    {
       "headline": "Buy 5 Mid-Cap AI Infrastructure Stocks for December Amid Solid Upside",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=2c8c599df049032c9504b2c8be9b88953dd626e1faa02656397f952f6c4e7248",
@@ -29,20 +43,6 @@
       "url": "https://finnhub.io/api/news?id=216b7f39f79ad8ffbab5420e92c01ffc6e0fbb8aae30c4756a5cb38be9430ac3",
       "datetime": 1796038121,
       "summary": "Cyber Monday 2026 arrives amid rising fears over AI-enabled attacks targeting retailers, government agencies, and banks. Discover three top cybersecurity stocks."
-    },
-    {
-      "headline": "Comcast (CMCSA) Stock May Be A Bargain After Gaming Network News",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=6873c1e35443b0c0c222ad1b41fccc17c30b99f41437a369aae5a92b3ae8dd8e",
-      "datetime": 1795667942,
-      "summary": "Comcast shares have climbed in the short term but are still well below where they were five years ago, which puts fresh focus on whether the current price really lines up with what the business earns. With the spotlight back on its connectivity and media assets, the core issue for you is how much of Comcast's earnings story is already baked into the US$25.73 share price. Over the past 5 years the "
-    },
-    {
-      "headline": "Fastly vs. Okta: Which Technology Stock Is a Better Buy for 2027?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=eb05425c282cf29aa0b8de46838063991cdf48837f44370e4b9f9d2363f824e8",
-      "datetime": 1795542602,
-      "summary": "Fastly sells speed, Okta sells security, and their valuations and profit profiles tell very different stories for 2027."
     }
   ],
   "filings": [
@@ -68,63 +68,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-11-30",
+  "data_asof": "2026-12-03",
   "price": {
-    "last": 17.72,
-    "open": 16.75,
-    "prev_close": 16.53,
-    "move_day_pct": 7.2,
-    "move_open_close_pct": 5.79,
-    "move_week_pct": 18.85
+    "last": 19.21,
+    "open": 18.4,
+    "prev_close": 17.68,
+    "move_day_pct": 8.65,
+    "move_open_close_pct": 4.4,
+    "move_week_pct": 22.05
   },
   "indicators": {
     "rsi14": {
-      "value": 46.9,
+      "value": 52.7,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -1.621,
-      "signal": -1.912,
-      "hist": 0.291,
-      "hist_prev": 0.145,
+      "macd": -1.001,
+      "signal": -1.563,
+      "hist": 0.562,
+      "hist_prev": 0.441,
       "read": "Bullish \u2014 MACD above signal, momentum building"
     },
     "bollinger_pctb": {
-      "upper": 20.61,
-      "lower": 13.45,
-      "mid": 17.03,
-      "pctb": 0.597,
-      "read": "Mid-band \u2014 no extreme"
+      "upper": 18.7,
+      "lower": 14.55,
+      "mid": 16.63,
+      "pctb": 1.122,
+      "read": "Above the upper band \u2014 stretched to the upside"
     },
     "pct_from_52w_low": {
-      "value": 122.61,
-      "read": "123% above its 52-week low"
+      "value": 141.33,
+      "read": "141% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -47.1,
-      "read": "47% below its 52-week high"
+      "value": -42.66,
+      "read": "43% below its 52-week high"
     },
     "price_vs_ma200": {
       "ma200": 22.22,
-      "pct": -20.25,
-      "read": "20% below its 200-day average \u2014 long-term downtrend"
+      "pct": -13.55,
+      "read": "14% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 1.78,
-      "pct_of_price": 10.05,
+      "value": 1.64,
+      "pct_of_price": 8.55,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.98,
+      "value": 0.88,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 56.8,
+      "value": 56.4,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 7.96,
   "high_52w": 33.5,
-  "ma50": 22.1,
+  "ma50": 21.53,
   "ma200": 22.22
 }

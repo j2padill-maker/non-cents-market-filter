@@ -2,7 +2,7 @@
   "ticker": "TPL",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-11-30T16:46:10.753197-08:00",
+  "generated_at": "2026-12-03T16:54:01.531669-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,13 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "ONEOK shares are trading higher after Jefferies upgraded its rating on the stock from Hold to Buy and raised its price target from $85 to $98.",
+      "source": "Benzinga",
+      "url": "https://finnhub.io/api/news?id=a58b5870c2e32f9ad63d126e3c03e095e60c27e823e997cb113b6497191ad173",
+      "datetime": 1796132699,
+      "summary": ""
+    },
     {
       "headline": "Option Candidates For Dec. 2026: Earn 10-15% Annual Income Potentially",
       "source": "SeekingAlpha",
@@ -43,20 +50,6 @@
       "url": "https://finnhub.io/api/news?id=b726f9ea335d179a306ba7cc14557a8bd9dc65c707bbdb044573ae1e7d137aca",
       "datetime": 1795738873,
       "summary": "Land and royalty company Texas Pacific Land (NYSE: TPL) has struck a deal to acquire EagleRock Land (NYSE: EROK) in an all-stock deal that has an implied equity value of around $3bn. EagleRock is a land and water company that operates in the US\u2019 prolific Permian Basin."
-    },
-    {
-      "headline": "Texas Pacific Land Corporation (TPL) M&A Call Presentation - SlideShow",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=64bdae1727a21cf259ddf1f9c17668b82bb84d488234d39d7333459b5c29f94c",
-      "datetime": 1795648074,
-      "summary": "2026-11-25. The following slide deck was published by Texas Pacific Land Corporation in conjunction with this event."
-    },
-    {
-      "headline": "S&P 500 Top Movers: November 25, 2026 Gainers and Losers",
-      "source": "ChartMill",
-      "url": "https://finnhub.io/api/news?id=fe6f2039495fc19de83cc5c1cec19294613db47628c53b7b3f8b50b2b64c502a",
-      "datetime": 1795637153,
-      "summary": "S&P 500 top movers for November 25, 2026: HPQ led gainers at 10.79%, while LRCX led decliners at -7.31%. See the session's strongest and weakest constituents."
     }
   ],
   "filings": [
@@ -82,63 +75,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-11-30",
+  "data_asof": "2026-12-03",
   "price": {
-    "last": 267.52,
-    "open": 266.61,
-    "prev_close": 263.51,
-    "move_day_pct": 1.52,
-    "move_open_close_pct": 0.34,
-    "move_week_pct": 0.03
+    "last": 273.84,
+    "open": 269.38,
+    "prev_close": 274.2,
+    "move_day_pct": -0.13,
+    "move_open_close_pct": 1.66,
+    "move_week_pct": 5.01
   },
   "indicators": {
     "rsi14": {
-      "value": 36.2,
-      "read": "Oversold"
+      "value": 41.2,
+      "read": "Neutral"
     },
     "macd": {
-      "macd": -17.281,
-      "signal": -17.345,
-      "hist": 0.064,
-      "hist_prev": -0.8,
-      "read": "Bullish \u2014 MACD above signal"
+      "macd": -13.236,
+      "signal": -15.823,
+      "hist": 2.587,
+      "hist_prev": 2.069,
+      "read": "Bullish \u2014 MACD above signal, momentum building"
     },
     "bollinger_pctb": {
-      "upper": 320.79,
-      "lower": 240.66,
-      "mid": 280.72,
-      "pctb": 0.335,
+      "upper": 295.02,
+      "lower": 252.72,
+      "mid": 273.87,
+      "pctb": 0.499,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 6.41,
+      "value": 9.17,
       "read": "Just off its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -50.28,
-      "read": "50% below its 52-week high"
+      "value": -49.0,
+      "read": "49% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 393.48,
-      "pct": -32.01,
-      "read": "32% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 390.26,
+      "pct": -29.83,
+      "read": "30% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 14.61,
-      "pct_of_price": 5.46,
+      "value": 13.29,
+      "pct_of_price": 4.85,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 1.63,
-      "read": "Above-average volume"
+      "value": 0.69,
+      "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 44.9,
+      "value": 46.6,
       "read": "Neutral money flow"
     }
   },
-  "low_52w": 251.4,
-  "high_52w": 538.1,
-  "ma50": 318.6,
-  "ma200": 393.48
+  "low_52w": 250.84,
+  "high_52w": 536.9,
+  "ma50": 313.24,
+  "ma200": 390.26
 }
