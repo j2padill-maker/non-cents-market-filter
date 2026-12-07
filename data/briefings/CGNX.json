@@ -2,7 +2,7 @@
   "ticker": "CGNX",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-03T16:53:47.905304-08:00",
+  "generated_at": "2026-12-06T16:32:40.501095-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,20 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "3 Automation Stocks Investors Are Watching As Skilled Labor Shortages Deepen",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=6f08f5439073935607fb23b7405053da306390ca18c122da0a166ab9ea90ce8f",
+      "datetime": 1796523017,
+      "summary": "Skilled trades are becoming the new bottleneck in the age of AI, with welders, electricians and factory technicians now as scarce as cutting edge chips. That crunch is pushing manufacturers and data center builders toward automation as a way to keep projects moving. For investors, that mix of labor shortage and rising wages creates a powerful story. This article explores three stocks exposed to th"
+    },
+    {
+      "headline": "Cognex (CGNX) Up 8.7% Since Last Earnings Report: Can It Continue?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=37667afab63dc687d75e900bd5d80c160be7f1255ee8f5faf724c7a3093dccce",
+      "datetime": 1796398230,
+      "summary": "Cognex (CGNX) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues."
+    },
     {
       "headline": "Cognex Completes Acquisition of RealSense",
       "source": "Yahoo",
@@ -36,13 +50,6 @@
       "url": "https://finnhub.io/api/news?id=adaa2b9891c3e2a10aa4505c66c79699a6a6f6a33083be9d8947ec2e0f7d73e5",
       "datetime": 1796054430,
       "summary": "Brown Capital Management, an investment management company, released its third-quarter 2026 investor letter for \u201cThe Brown Capital Management Small Company Strategy.\u201d The letter can be downloaded here. During the quarter, the strategy returned 8.72%, outperforming the Russell 2000\u00ae Growth Index\u2019s -9.39% return, amidst market volatility driven by opportunities and risks surrounding artificial intel"
-    },
-    {
-      "headline": "Dividend Champion, Contender, And Challenger Highlights: Week November 29",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=7f5a7e214d69d543468aa4db0db96e64820b5ebff89b1a65861a47c9e5b89edc",
-      "datetime": 1795816339,
-      "summary": "Dividend Champions, Contenders and Challengers: this week's roundup lists companies that changed payouts and upcoming ex-dividend dates and pay dates."
     }
   ],
   "filings": [
@@ -68,63 +75,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-03",
+  "data_asof": "2026-12-04",
   "price": {
-    "last": 51.63,
-    "open": 51.65,
-    "prev_close": 51.04,
-    "move_day_pct": 1.16,
-    "move_open_close_pct": -0.04,
-    "move_week_pct": 10.06
+    "last": 49.99,
+    "open": 50.13,
+    "prev_close": 51.63,
+    "move_day_pct": -3.18,
+    "move_open_close_pct": -0.28,
+    "move_week_pct": 3.26
   },
   "indicators": {
     "rsi14": {
-      "value": 51.1,
+      "value": 47.4,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -1.22,
-      "signal": -2.003,
-      "hist": 0.783,
-      "hist_prev": 0.699,
-      "read": "Bullish \u2014 MACD above signal, momentum building"
+      "macd": -1.118,
+      "signal": -1.826,
+      "hist": 0.708,
+      "hist_prev": 0.783,
+      "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 52.99,
-      "lower": 45.11,
-      "mid": 49.05,
-      "pctb": 0.828,
-      "read": "Near the upper band"
+      "upper": 53.06,
+      "lower": 45.29,
+      "mid": 49.18,
+      "pctb": 0.605,
+      "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 49.26,
-      "read": "49% above its 52-week low"
+      "value": 44.52,
+      "read": "45% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -28.48,
-      "read": "28% below its 52-week high"
+      "value": -30.75,
+      "read": "31% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 58.44,
-      "pct": -11.65,
-      "read": "12% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 58.41,
+      "pct": -14.42,
+      "read": "14% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 2.63,
-      "pct_of_price": 5.09,
+      "value": 2.59,
+      "pct_of_price": 5.17,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 1.02,
+      "value": 0.72,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 38.1,
+      "value": 37.8,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 34.59,
   "high_52w": 72.19,
-  "ma50": 54.8,
-  "ma200": 58.44
+  "ma50": 54.65,
+  "ma200": 58.41
 }

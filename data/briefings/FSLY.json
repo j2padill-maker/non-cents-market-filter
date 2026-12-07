@@ -2,7 +2,7 @@
   "ticker": "FSLY",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-03T16:53:59.765637-08:00",
+  "generated_at": "2026-12-06T16:32:54.868146-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,32 +17,46 @@
   ],
   "news": [
     {
-      "headline": "SailPoint shares are trading lower after the company reported worse-than-expected Q4 EPS results and issued Q1 guidance below estimates. Also, the company issued FY27 sales guidance with its midpoint below estimates.",
+      "headline": "Fastly Sees Security and AI Fueling Growth as Top Customers Expand Spending 46%",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=b3a80a54b691bd2d176c4abcad539c553522a0a9a87a99655c78d0b7f0bd07b3",
+      "datetime": 1796422335,
+      "summary": "Fastly (NASDAQ:FSLY) executives said a broader security portfolio, stronger customer commitments and improved network pricing have supported growth, while investments in international sales and customer acquisition could have a greater impact next year. Speaking at a UBS fireside chat, CEO Kip Comp"
+    },
+    {
+      "headline": "Why Fastly (FSLY) Might be Well Poised for a Surge",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=148b4e1a1d8f28576dbc5a8f98ddbdaebc22436627f3f349dd29c29670c8ba17",
+      "datetime": 1796401203,
+      "summary": "Fastly (FSLY) shares have started gaining and might continue moving higher in the near term, as indicated by solid earnings estimate revisions."
+    },
+    {
+      "headline": "Fastly (FSLY) Up 24.9% Since Last Earnings Report: Can It Continue?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=a3fcbc8f0d92458886c8c2d5b41136e56d33cd80d28a08a7ceaf44a1e717fd7e",
+      "datetime": 1796398233,
+      "summary": "Fastly (FSLY) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues."
+    },
+    {
+      "headline": "Does Fastly (FSLY) Have the Potential to Rally 30.56% as Wall Street Analysts Expect?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=79475d775366b3a8f7c82766155a29a71436dd80f12a200bd942bfbc63d9b38a",
+      "datetime": 1796392502,
+      "summary": "The average of price targets set by Wall Street analysts indicates a potential upside of 30.6% in Fastly (FSLY). While the effectiveness of this highly sought-after metric is questionable, the positive trend in earnings estimate revisions might translate into an upside in the stock."
+    },
+    {
+      "headline": "Fastly (FSLY) Stock Could Be 39% Overvalued On Cash Flow Outlook",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=6f55a3d63982b9c528aebcee9b71ad17715aff7915183f86a63120cd932c0e4f",
+      "datetime": 1796371893,
+      "summary": "Fastly has had a sharp run this year, and the stock's swings are prompting investors to ask whether the current share price can be supported by the cash flows the business is expected to generate. With the market clearly willing to pay more for the story than it did at the start of the year, the question is how that lines up with the cash coming in and out of the company. The share price is up 88."
+    },
+    {
+      "headline": "Bell Cyber And Radware Announced The Expansion Of Their Partnership With An Enhanced Ai-driven, Cloud\u2011delivered Security Service Designed To Help Organizations Defend Against Increasingly Automated And Sophisticated Cyberattacks",
       "source": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=80b8dac490e50102972c1b426ba1665670363199cb2ac2e6118ed433a0daffb5",
+      "url": "https://finnhub.io/api/news?id=c9749e22bdbc424443970f71eb4ba539330e63f89459faf3e519bb5c2b5d034a",
       "datetime": 1796280599,
       "summary": ""
-    },
-    {
-      "headline": "Can Large-Customer Growth Sustain Cloudflare's Revenue Momentum?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=0ff2e5d3d3ac7e159d2683cd9b40b4f0da9050bdbf4dedd0106e4703fac836ad",
-      "datetime": 1796128920,
-      "summary": "NET's large-customer growth, multimillion-dollar contracts and rising enterprise spending fuel revenue momentum."
-    },
-    {
-      "headline": "Buy 5 Mid-Cap AI Infrastructure Stocks for December Amid Solid Upside",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=2c8c599df049032c9504b2c8be9b88953dd626e1faa02656397f952f6c4e7248",
-      "datetime": 1796040360,
-      "summary": "VIAV, FORM, FSLY, UCTT and AVT are five mid-cap AI infra stocks with AI-driven demand, improving earnings estimates and massive broker price upside."
-    },
-    {
-      "headline": "3 Top Cybersecurity Stocks Amid AI-Powered Hacking Fears",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=216b7f39f79ad8ffbab5420e92c01ffc6e0fbb8aae30c4756a5cb38be9430ac3",
-      "datetime": 1796038121,
-      "summary": "Cyber Monday 2026 arrives amid rising fears over AI-enabled attacks targeting retailers, government agencies, and banks. Discover three top cybersecurity stocks."
     }
   ],
   "filings": [
@@ -68,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-03",
+  "data_asof": "2026-12-04",
   "price": {
-    "last": 19.21,
-    "open": 18.4,
-    "prev_close": 17.68,
-    "move_day_pct": 8.65,
-    "move_open_close_pct": 4.4,
-    "move_week_pct": 22.05
+    "last": 19.85,
+    "open": 18.89,
+    "prev_close": 19.21,
+    "move_day_pct": 3.33,
+    "move_open_close_pct": 5.08,
+    "move_week_pct": 20.08
   },
   "indicators": {
     "rsi14": {
-      "value": 52.7,
+      "value": 55.0,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -1.001,
-      "signal": -1.563,
-      "hist": 0.562,
-      "hist_prev": 0.441,
+      "macd": -0.734,
+      "signal": -1.397,
+      "hist": 0.664,
+      "hist_prev": 0.562,
       "read": "Bullish \u2014 MACD above signal, momentum building"
     },
     "bollinger_pctb": {
-      "upper": 18.7,
-      "lower": 14.55,
-      "mid": 16.63,
-      "pctb": 1.122,
+      "upper": 19.28,
+      "lower": 14.43,
+      "mid": 16.85,
+      "pctb": 1.119,
       "read": "Above the upper band \u2014 stretched to the upside"
     },
     "pct_from_52w_low": {
-      "value": 141.33,
-      "read": "141% above its 52-week low"
+      "value": 149.37,
+      "read": "149% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -42.66,
-      "read": "43% below its 52-week high"
+      "value": -40.75,
+      "read": "41% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 22.22,
-      "pct": -13.55,
-      "read": "14% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 22.23,
+      "pct": -10.71,
+      "read": "11% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 1.64,
-      "pct_of_price": 8.55,
+      "value": 1.63,
+      "pct_of_price": 8.2,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.88,
+      "value": 0.67,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 56.4,
+      "value": 61.6,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 7.96,
   "high_52w": 33.5,
-  "ma50": 21.53,
-  "ma200": 22.22
+  "ma50": 21.4,
+  "ma200": 22.23
 }

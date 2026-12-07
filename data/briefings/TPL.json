@@ -2,7 +2,7 @@
   "ticker": "TPL",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-03T16:54:01.531669-08:00",
+  "generated_at": "2026-12-06T16:32:56.727925-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,39 +17,25 @@
   ],
   "news": [
     {
+      "headline": "Top 3 Energy Stocks To Watch In December 2026",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=5fccce2cf11f6f2a22e98d4a2ebaff1b9e8584a283ab592aab6e05d909f618a0",
+      "datetime": 1796476399,
+      "summary": "Energy security is back in the spotlight after the Iran war disrupted key shipping routes and Qatar\u2019s energy minister described 2026 as a year of \u201cbillions and billions\u201d in lost opportunities. When supply routes look fragile, companies that find, move, and refine oil and gas often grab investor attention. This article walks through three large producers from the global oil and gas space that may w"
+    },
+    {
+      "headline": "Why Is Texas Pacific (TPL) Up 0.6% Since Last Earnings Report?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=55c4c0eee7e3fca8f57da6bd259ff86035b365347e7e03d2551e36d24394cc50",
+      "datetime": 1796398227,
+      "summary": "Texas Pacific (TPL) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues."
+    },
+    {
       "headline": "ONEOK shares are trading higher after Jefferies upgraded its rating on the stock from Hold to Buy and raised its price target from $85 to $98.",
       "source": "Benzinga",
       "url": "https://finnhub.io/api/news?id=a58b5870c2e32f9ad63d126e3c03e095e60c27e823e997cb113b6497191ad173",
       "datetime": 1796132699,
       "summary": ""
-    },
-    {
-      "headline": "Option Candidates For Dec. 2026: Earn 10-15% Annual Income Potentially",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=fb2208cf6907bde31604ec34f255f70fffd06077bbeb19af64feb75840c21ed0",
-      "datetime": 1795940400,
-      "summary": "The analyst sees options selling as a potential 12%-15% annual income strategy that requires discipline, risk management, and due diligence."
-    },
-    {
-      "headline": "Dividend Champion, Contender, And Challenger Highlights: Week November 29",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=7f5a7e214d69d543468aa4db0db96e64820b5ebff89b1a65861a47c9e5b89edc",
-      "datetime": 1795816339,
-      "summary": "Dividend Champions, Contenders and Challengers: this week's roundup lists companies that changed payouts and upcoming ex-dividend dates and pay dates."
-    },
-    {
-      "headline": "Texas Pacific Land (TPL) Stock Looks Expensive On Its 107% Five Year Run",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=932c2a07946bf543ff996778c420afc2dd8fa2c497a93f973e6347259f78cbcb",
-      "datetime": 1795763300,
-      "summary": "Texas Pacific Land has seen its share price slide in recent months after a strong multi year run, which puts a fresh spotlight on whether the current valuation is still supported by its earnings power. With the stock reacting to both market swings and company specific developments, the question is how much of its profit profile is already reflected in today\u2019s price. Over the past 5 years, Texas Pa"
-    },
-    {
-      "headline": "Texas Pacific Land to acquire EagleRock in $3bn transaction",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=b726f9ea335d179a306ba7cc14557a8bd9dc65c707bbdb044573ae1e7d137aca",
-      "datetime": 1795738873,
-      "summary": "Land and royalty company Texas Pacific Land (NYSE: TPL) has struck a deal to acquire EagleRock Land (NYSE: EROK) in an all-stock deal that has an implied equity value of around $3bn. EagleRock is a land and water company that operates in the US\u2019 prolific Permian Basin."
     }
   ],
   "filings": [
@@ -75,63 +61,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-03",
+  "data_asof": "2026-12-04",
   "price": {
-    "last": 273.84,
-    "open": 269.38,
-    "prev_close": 274.2,
-    "move_day_pct": -0.13,
-    "move_open_close_pct": 1.66,
-    "move_week_pct": 5.01
+    "last": 279.7,
+    "open": 273.35,
+    "prev_close": 273.84,
+    "move_day_pct": 2.14,
+    "move_open_close_pct": 2.32,
+    "move_week_pct": 6.38
   },
   "indicators": {
     "rsi14": {
-      "value": 41.2,
+      "value": 45.5,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -13.236,
-      "signal": -15.823,
-      "hist": 2.587,
-      "hist_prev": 2.069,
+      "macd": -11.705,
+      "signal": -15.0,
+      "hist": 3.295,
+      "hist_prev": 2.587,
       "read": "Bullish \u2014 MACD above signal, momentum building"
     },
     "bollinger_pctb": {
-      "upper": 295.02,
-      "lower": 252.72,
-      "mid": 273.87,
-      "pctb": 0.499,
+      "upper": 295.55,
+      "lower": 253.01,
+      "mid": 274.28,
+      "pctb": 0.627,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 9.17,
+      "value": 11.51,
       "read": "Just off its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -49.0,
-      "read": "49% below its 52-week high"
+      "value": -47.9,
+      "read": "48% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 390.26,
-      "pct": -29.83,
-      "read": "30% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 389.24,
+      "pct": -28.14,
+      "read": "28% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 13.29,
-      "pct_of_price": 4.85,
+      "value": 13.13,
+      "pct_of_price": 4.69,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.69,
+      "value": 0.96,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 46.6,
+      "value": 47.1,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 250.84,
   "high_52w": 536.9,
-  "ma50": 313.24,
-  "ma200": 390.26
+  "ma50": 312.09,
+  "ma200": 389.24
 }

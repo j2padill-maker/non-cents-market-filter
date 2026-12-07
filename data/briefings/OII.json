@@ -2,7 +2,7 @@
   "ticker": "OII",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-03T16:53:54.942157-08:00",
+  "generated_at": "2026-12-06T16:32:49.028054-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -15,7 +15,15 @@
     "rel_volume",
     "mfi14"
   ],
-  "news": [],
+  "news": [
+    {
+      "headline": "Oceaneering International (OII) Stock Could Be 28% Undervalued As Cash Flow Recovers",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=e04037427f483f6624ac2bbacb956428eb1eafa7b69f371c453831837b4e2135",
+      "datetime": 1796530218,
+      "summary": "Oceaneering International has seen its share price climb in recent years, which naturally raises the question of whether the current US$34.63 level lines up with the cash the business is expected to generate. With a Discounted Cash Flow (DCF) framework available, the focus turns to how that cash flow picture stacks up against the recent share price run. Over the past 5 years the stock has returned"
+    }
+  ],
   "filings": [
     {
       "form": "8-K",
@@ -39,50 +47,50 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-03",
+  "data_asof": "2026-12-04",
   "price": {
-    "last": 35.18,
-    "open": 34.8,
-    "prev_close": 35.13,
-    "move_day_pct": 0.14,
-    "move_open_close_pct": 1.09,
-    "move_week_pct": 7.16
+    "last": 34.63,
+    "open": 34.52,
+    "prev_close": 35.18,
+    "move_day_pct": -1.56,
+    "move_open_close_pct": 0.32,
+    "move_week_pct": 2.24
   },
   "indicators": {
     "rsi14": {
-      "value": 46.3,
+      "value": 43.8,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -1.411,
-      "signal": -1.983,
-      "hist": 0.572,
-      "hist_prev": 0.519,
-      "read": "Bullish \u2014 MACD above signal, momentum building"
+      "macd": -1.285,
+      "signal": -1.843,
+      "hist": 0.559,
+      "hist_prev": 0.572,
+      "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 36.24,
-      "lower": 31.93,
-      "mid": 34.09,
-      "pctb": 0.753,
+      "upper": 36.29,
+      "lower": 31.95,
+      "mid": 34.12,
+      "pctb": 0.618,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 50.92,
-      "read": "51% above its 52-week low"
+      "value": 48.56,
+      "read": "49% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -34.98,
-      "read": "35% below its 52-week high"
+      "value": -36.0,
+      "read": "36% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 40.78,
-      "pct": -13.73,
-      "read": "14% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 40.77,
+      "pct": -15.06,
+      "read": "15% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 1.45,
-      "pct_of_price": 4.12,
+      "value": 1.4,
+      "pct_of_price": 4.06,
       "read": "High daily volatility"
     },
     "rel_volume": {
@@ -90,12 +98,12 @@
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 51.2,
+      "value": 43.5,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 23.31,
   "high_52w": 54.11,
-  "ma50": 39.35,
-  "ma200": 40.78
+  "ma50": 39.11,
+  "ma200": 40.77
 }

@@ -2,7 +2,7 @@
   "ticker": "TER",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-03T16:53:52.598850-08:00",
+  "generated_at": "2026-12-06T16:32:46.057985-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,46 +17,46 @@
   ],
   "news": [
     {
-      "headline": "Teradyne (TER) Sees AI Demand And Record Backlog, Is It Still A Bargain?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=8ac5ec2d0304b4477f464ab32c8b565c6d5ae8e7b89430a1b4ce58b641bccd1d",
-      "datetime": 1796332249,
-      "summary": "AI demand and backlog set the tone Teradyne (TER) has drawn fresh attention after management highlighted sustained artificial intelligence demand, a record backlog expected by year end, and projected sequential revenue increases through 2027. The company also noted potential benefits from expanding U.S. semiconductor manufacturing and outlined plans to refresh its earnings model and medium term ou"
-    },
-    {
-      "headline": "FormFactor (FORM) Stock May Be 15% Undervalued On Record Q3 Revenue",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=07ea4013a5f958cb37b481c1ce7d1f0fe077deb746f594e9f1900e818b1b9295",
-      "datetime": 1796321373,
-      "summary": "FormFactor has ridden a powerful three year share price run, helped by strong interest in semiconductor test equipment and fresh corporate developments. The live question is whether the current US$81.24 price fairly reflects the cash it can generate. With returns already on the board, investors now have to ask if today\u2019s valuation is still grounded in the business\u2019s underlying cash flows or leanin"
-    },
-    {
-      "headline": "Robotics Stocks\u2019 Sharp Rebound Faces Earnings Test From Teradyne, Rockwell and Omnicell",
+      "headline": "S&P 500 Gap Movers: Gap-Up and Gap-Down Stocks for Dec. 4, 2026",
       "source": "ChartMill",
-      "url": "https://finnhub.io/api/news?id=52ea230345b40d8bd0890e1fd4e7748c655f22d8be4666a186a22c9e3e8d16be",
-      "datetime": 1796132175,
-      "summary": "Robotics and automation stocks rebounded sharply, but weak longer-term trends make upcoming Teradyne, Rockwell and Omnicell earnings key rally tests."
+      "url": "https://finnhub.io/api/news?id=d481716c03fdb22e69c4a1c962570bc52bf89405166166951c431ab96ea7ed33",
+      "datetime": 1796398555,
+      "summary": "S&P 500 gap movers for Dec. 4, 2026: IT and BRO led gap-ups, while COHR, STX and AMD topped the gap-down list, with session moves and prices."
     },
     {
-      "headline": "These 5 S&P 500 Stocks Have a History of December Gains",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=63284c186c87b5eec422e391c0449d00b69f8853ecfc902b9c7549f06669bf25",
-      "datetime": 1796126166,
-      "summary": "Wall Street's December Winners Are Taking Shape. These 5 Stocks Stand Out"
+      "headline": "Blaize And Datacomm Sign MOU Targeting Indonesia's AI Inference Market In Public Safety, Surveillance And Industrial AI",
+      "source": "Benzinga",
+      "url": "https://finnhub.io/api/news?id=eb1a1e2d22d4a6c4f4ac055d1cf932dd229e85ff65f00f4504199ec6f48851e4",
+      "datetime": 1796395799,
+      "summary": ""
     },
     {
-      "headline": "Teradyne Sees Record Backlog as AI Demand Fuels Growth Into 2027",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=2a2f3257a3d19e68cfd51dcc11598afee328d70e875acede56d8ab0f56f992c9",
-      "datetime": 1796091126,
-      "summary": "Teradyne (NASDAQ:TER) expects artificial intelligence demand to continue supporting growth, with customer plans unchanged and its backlog on course to reach a record at year-end, Chief Financial Officer Michelle Turner said at a UBS investor event. \u201cNothing has changed from our perspective,\u201d Turner"
-    },
-    {
-      "headline": "S&P 500 Gap Movers for November 30, 2026",
+      "headline": "S&P 500 Premarket Movers: Gainers and Losers",
       "source": "ChartMill",
-      "url": "https://finnhub.io/api/news?id=2819425bec27b491cd63db490072e4aef05fc67bd145b602d87e9e345a8bbb42",
-      "datetime": 1796052996,
-      "summary": "S&P 500 gap movers on November 30, 2026 included technology and storage gap-ups, while retail, consumer, and media names led gap-downs."
+      "url": "https://finnhub.io/api/news?id=d0000d23e5443bb6bc59f2bca8d51c39d0f753211c897963a188c4d3748da64a",
+      "datetime": 1796391373,
+      "summary": "S&P 500 premarket movers included gainers CPRT, ULTA, CME and MKC, while VEEV, COHR, LITE and ORCL were among the decliners."
+    },
+    {
+      "headline": "Teradyne is Overvalued at 21.34X P/E: Should You Still Buy the Stock?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=121c8441a978f7ebe46febb97bb7acd204ea6ade5d3f4e92bc80503fefae59f9",
+      "datetime": 1796390640,
+      "summary": "TER trades at a premium with a 21.34X forward P/E, but surging AI infrastructure demand and strong earnings growth could make its valuation worth a look."
+    },
+    {
+      "headline": "Here's How Much a $1000 Investment in Teradyne Made 10 Years Ago Would Be Worth Today",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=a52bdb50f916ad31f066015c7db0447206fa4450583f1081f4ecffb98bf6620f",
+      "datetime": 1796387404,
+      "summary": "Investing in certain stocks can pay off in the long run, especially if you hold on for a decade or more."
+    },
+    {
+      "headline": "KLA Short Interest Rises As Bets Remain Below August Peak",
+      "source": "Benzinga",
+      "url": "https://finnhub.io/api/news?id=5aa5764e0ab5d308f746c9429b67333c391e2186fa0b3d24402f7555e87927a1",
+      "datetime": 1796382027,
+      "summary": "KLA Corp. (NASDAQ:KLAC) short sellers added to their positions.Short interest rose 8.34% to 23.34 million shares as of the Nov. 13 settlement date, from 21.54 million at the Oct. 30 report. That is 1.79% of the float,"
     }
   ],
   "filings": [
@@ -82,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-03",
+  "data_asof": "2026-12-04",
   "price": {
-    "last": 254.92,
-    "open": 244.2,
-    "prev_close": 241.0,
-    "move_day_pct": 5.78,
-    "move_open_close_pct": 4.39,
-    "move_week_pct": 20.16
+    "last": 235.6,
+    "open": 240.01,
+    "prev_close": 254.92,
+    "move_day_pct": -7.58,
+    "move_open_close_pct": -1.84,
+    "move_week_pct": 5.67
   },
   "indicators": {
     "rsi14": {
-      "value": 49.7,
+      "value": 44.5,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -16.313,
-      "signal": -23.485,
-      "hist": 7.172,
-      "hist_prev": 5.969,
-      "read": "Bullish \u2014 MACD above signal, momentum building"
+      "macd": -15.321,
+      "signal": -21.852,
+      "hist": 6.531,
+      "hist_prev": 7.172,
+      "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 268.66,
-      "lower": 200.96,
-      "mid": 234.81,
-      "pctb": 0.797,
+      "upper": 268.24,
+      "lower": 203.68,
+      "mid": 235.96,
+      "pctb": 0.494,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 37.89,
-      "read": "38% above its 52-week low"
+      "value": 27.44,
+      "read": "27% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -47.26,
-      "read": "47% below its 52-week high"
+      "value": -51.26,
+      "read": "51% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 345.87,
-      "pct": -26.3,
-      "read": "26% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 345.47,
+      "pct": -31.8,
+      "read": "32% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 20.95,
-      "pct_of_price": 8.22,
+      "value": 21.11,
+      "pct_of_price": 8.96,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.84,
+      "value": 0.81,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 43.4,
+      "value": 43.3,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 184.87,
   "high_52w": 483.35,
-  "ma50": 307.17,
-  "ma200": 345.87
+  "ma50": 304.13,
+  "ma200": 345.47
 }

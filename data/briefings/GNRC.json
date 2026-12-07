@@ -2,7 +2,7 @@
   "ticker": "GNRC",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-03T16:53:45.520033-08:00",
+  "generated_at": "2026-12-06T16:32:37.764130-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,46 +17,25 @@
   ],
   "news": [
     {
+      "headline": "\u2018Water or power might be next\u2019: Doomsday preppers finalize plans as outages worsen \u2014 Generac CEO warns \u2018plan ahead\u2019",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=c34d2f0c5ecab02eeca4c00a7a254b0e472aa6438249d7ec90dd123f2d9e3219",
+      "datetime": 1796382900,
+      "summary": "Recent tech failures have a lot of Americans wondering what could happen next."
+    },
+    {
+      "headline": "Trump Just Threatened a \"Tremendous Tax\" on Data Centers Built Overseas. 2 Industrial Stocks That Win if They All Come Home.",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=0798e9bdc6040d407402b01af2e8a51a4f2d5a584bf0a9468c30d6837066356f",
+      "datetime": 1796372702,
+      "summary": "Generac and Eaton Corporation are crucial players in the U.S. data center build-out."
+    },
+    {
       "headline": "INNIO Holding GmbH Shares Open For Trade At $31/Share; IPO Priced At $27/Share On 90M Shares",
       "source": "Benzinga",
       "url": "https://finnhub.io/api/news?id=ff7a861ea7d329ed1a48fb37284bcc134d78e96a46f8a9832c033fd32cb802b2",
       "datetime": 1796140111,
       "summary": ""
-    },
-    {
-      "headline": "Missed Generac's Rally? Here Is What Holders Saw",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=27a8d40a049dca55eee3678ef9bd5f675831dcb42d5fd948c515beafeb00f23b",
-      "datetime": 1795954165,
-      "summary": "If Generac was on your watchlist rather than in your portfolio, the outcome over the past year may feel like a missed shot. Holding Generac over the past year would have returned 44.5%, including dividends. That result invites a harder question. Back on 27 November 2025, when analysts were arguing over whether diesel exposure and grid upgrades would cap long term potential, what clues in Generac\u2019s"
-    },
-    {
-      "headline": "S&P 500 Top Movers: Gainers and Decliners in Today's US Session",
-      "source": "ChartMill",
-      "url": "https://finnhub.io/api/news?id=e788036fed1f195b48e92257128877a7b601d4c64fb3df5ee55d94afb3b7e490",
-      "datetime": 1795809975,
-      "summary": "S&P 500 top movers for today's US session: SNDK led gainers at 15.96%, while VRTX led decliners at -5.24% after an FDA PDUFA date extension."
-    },
-    {
-      "headline": "Generac Holdings (GNRC) Up 0.3% Since Last Earnings Report: Can It Continue?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=89ff1d179bd20bc24f42333859709fd3dc98711dc09feade8058a7f001adf833",
-      "datetime": 1795793426,
-      "summary": "Generac Holdings (GNRC) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues."
-    },
-    {
-      "headline": "Can Generac's Data Center Push Unlock a Multi-Year Growth Cycle?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=32965817869667ec6309ab3bc0b7eb5f4bfb3f4e9b4e6e0e0d6f03677c579778",
-      "datetime": 1795786920,
-      "summary": "GNRC's $4.5 billion data center backlog, Amazon supply deal and aggressive capacity expansion plans could pave the way for a multi-year growth cycle."
-    },
-    {
-      "headline": "Solar Stocks Diverge as Resilient Renewable Infrastructure Names Buck the Selloff",
-      "source": "ChartMill",
-      "url": "https://finnhub.io/api/news?id=e47d9f38132f140365f44cb1e44125e4945de5cd342b6dc6cede7a4bba83dc0e",
-      "datetime": 1795784764,
-      "summary": "Solar stocks are weak overall, but diversified renewable names like NEE, AES and GNRC show relative strength as investors discriminate by business mix."
     }
   ],
   "filings": [
@@ -82,63 +61,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-03",
+  "data_asof": "2026-12-04",
   "price": {
-    "last": 234.77,
-    "open": 232.25,
-    "prev_close": 229.94,
-    "move_day_pct": 2.1,
-    "move_open_close_pct": 1.09,
-    "move_week_pct": 15.09
+    "last": 227.56,
+    "open": 229.8,
+    "prev_close": 234.77,
+    "move_day_pct": -3.07,
+    "move_open_close_pct": -0.97,
+    "move_week_pct": 3.83
   },
   "indicators": {
     "rsi14": {
-      "value": 66.2,
+      "value": 61.2,
       "read": "Firm \u2014 approaching overbought"
     },
     "macd": {
-      "macd": 8.363,
-      "signal": 3.71,
-      "hist": 4.654,
-      "hist_prev": 4.447,
-      "read": "Bullish \u2014 MACD above signal, momentum building"
+      "macd": 8.766,
+      "signal": 4.721,
+      "hist": 4.045,
+      "hist_prev": 4.654,
+      "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 236.03,
-      "lower": 165.44,
-      "mid": 200.73,
-      "pctb": 0.982,
+      "upper": 238.1,
+      "lower": 168.89,
+      "mid": 203.49,
+      "pctb": 0.848,
       "read": "Near the upper band"
     },
     "pct_from_52w_low": {
-      "value": 72.16,
-      "read": "72% above its 52-week low"
+      "value": 66.87,
+      "read": "67% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -20.56,
-      "read": "21% below its 52-week high"
+      "value": -23.0,
+      "read": "23% below its 52-week high"
     },
     "price_vs_ma200": {
       "ma200": 220.48,
-      "pct": 6.48,
-      "read": "6% above its 200-day average \u2014 long-term uptrend"
+      "pct": 3.21,
+      "read": "3% above its 200-day average \u2014 long-term uptrend"
     },
     "atr14": {
-      "value": 12.03,
-      "pct_of_price": 5.13,
+      "value": 11.94,
+      "pct_of_price": 5.25,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.46,
-      "read": "Light \u2014 quiet trading"
+      "value": 0.7,
+      "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 74.9,
+      "value": 73.5,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 136.37,
   "high_52w": 295.54,
-  "ma50": 203.07,
+  "ma50": 203.66,
   "ma200": 220.48
 }
