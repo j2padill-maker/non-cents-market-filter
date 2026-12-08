@@ -2,7 +2,7 @@
   "ticker": "NET",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-06T16:32:35.808245-08:00",
+  "generated_at": "2026-12-07T16:52:56.214231-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,46 +17,46 @@
   ],
   "news": [
     {
-      "headline": "Apple, Google and Microsoft issue a rare warning on encryption",
+      "headline": "Cybersecurity vs quantum computing: which sector offers better value",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=238fc1b238cf6ae048f4307d3a6f3a96c36facd125fd09bc72cf2a1a02890ce9",
-      "datetime": 1796522580,
-      "summary": "Eight tech giants, rivals on almost everything, just backed an urgent U.S. push to replace the encryption that guards your bank logins."
+      "url": "https://finnhub.io/api/news?id=f9429991a8df8cae23e00046162ad4f16c46700d8c940139340ab2b0e2821fd5",
+      "datetime": 1796678696,
+      "summary": "Investing.com -- Cybersecurity offers better value. Neither sector is cheap, though. Cyber has real earnings and cash flow behind its multiples. Quantum is priced on promise. Fair-value models flag most names here as overvalued, so this is \"less stretched\", not \"bargain\"."
     },
     {
-      "headline": "Cathie Wood sends critical message on quantum 'red alert'",
+      "headline": "Rubrik Sinks 10%, SailPoint Down 10% as Pricey Cybersecurity Stocks Show \u201cTheir Own Vulnerabilities\u201d",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=e8adbf9b496e1074b1f7a9ccd33e2932631669364bbbe796c264105acf84248d",
-      "datetime": 1796512697,
-      "summary": "Cathie Wood addresses the potential of quantum and AI risks to Bitcoin."
+      "url": "https://finnhub.io/api/news?id=7483a0412e68895cd6761521a33cfb128a1c89763757abcbf7ba33b589f34dd0",
+      "datetime": 1796678229,
+      "summary": "Key TakeawaysRubrik shares fell 10% today, its second double-digit drop in a week, as SailPoint, Fortinet and Cloudflare sold off with tech. With no news of its own, Rubrik fell on the sector\u2019s high valuations."
     },
     {
-      "headline": "Why Is Cloudflare (NET) Taking A Bigger Role In US Cyber Defense?",
+      "headline": "Cathie Wood Is Selling Cloudflare, Amazon and Shopify and Buying Coinbase",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=1283a4875806a40e44bf179b04637b1594070b63e54f45fffa75c23c458fdc34",
-      "datetime": 1796508612,
-      "summary": "Cloudflare (NYSE: NET) joined the federal Resilient SI program to help shield US critical infrastructure from AI-driven cyber attacks. The company is working alongside US cyber authorities and major tech groups on an urgent push for post quantum cryptography adoption. Cloudflare is part of a coalition pressing for immediate encryption upgrades to address combined quantum and AI security risks acro"
+      "url": "https://finnhub.io/api/news?id=b926d722df5dd724883b7b94309849787b718959e9643ab96c098bcec8717b73",
+      "datetime": 1796668942,
+      "summary": "Cloudflare hit a record close while ARK kept unloading shares into the rally, and one price level could decide whether that selling looks brilliant or premature. The Fed meeting next week may settle it."
     },
     {
-      "headline": "Anthropic, OpenAI Fast-Track Shift to Quantum-Safe Encryption After AI Tests Uncover Flaws",
-      "source": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=0f20416923743afacb500823c04a34bf62aad8e61a4390df6882cf3c87dced3e",
-      "datetime": 1796507830,
-      "summary": "OpenAI and Anthropic are accelerating encryption upgrades, moving critical systems to stronger security standards by the first half of 2027."
+      "headline": "3 Growth Stocks To Watch With At Least 21% Earnings Growth",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=8465149fd316a261ef7a92788ea785c6cb07f28d53118960d24c111231731504",
+      "datetime": 1796667089,
+      "summary": "The Fed is expected to keep lifting interest rates into 2027, so money is getting more expensive and careless growth stories have less room to hide. That puts a spotlight on businesses where analysts see solid earnings expansion ahead and balance sheets that pass basic health checks. This article walks through three stocks from this high potential growth screen that aim to pair faster profit growt"
     },
     {
-      "headline": "Bitcoin Briefly Falls Below $41,000, Down About 50% in a Month on AI Encryption Fears",
+      "headline": "Bitcoin's security is becoming a market risk, Deutsche Bank warns",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=b337604081176b0f140289a2daa5bb238d501c3b98cc8b875d265201aec1e3b2",
-      "datetime": 1796494560,
-      "summary": "Bitcoin (CRYPTO: $BTC) fell as low as $40,906.74 early Saturday, before recovering to trade back above $42,000. The..."
+      "url": "https://finnhub.io/api/news?id=1336c10e478e53fbeed138306793b4b3c3ffbb51e6b49af034e024226fa082dd",
+      "datetime": 1796657400,
+      "summary": "Bitcoin's decline has exposed a new vulnerability, with Deutsche Bank warning that advances in quantum computing could threaten the cryptography underpinning the cryptocurrency. The digital asset fell to around US$41,000 on 5 December, its lowest level since January 2024, before recovering to..."
     },
     {
-      "headline": "Palo Alto Jumped 14% as Cybersecurity Stocks Rallied. Fundamentals Don\u2019t Fully Justify the Rally.",
+      "headline": "Cybersecurity Stocks Fall Amid Questions Over Encryption Budget Boost",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=298b325c8a63838e58a8c3a4daab1e7b17eb59fc104b069e41dbc4632f2e9281",
-      "datetime": 1796490002,
-      "summary": "PANW jumped 14% on Dec. 3 as cybersecurity stocks rallied on encryption fears and a U.S. government push to overhaul standards amid AI threats."
+      "url": "https://finnhub.io/api/news?id=7cca31bc9f3a567c78b791de9c8d2a671e734f26993b4e3dc078c03d2c26f256",
+      "datetime": 1796657297,
+      "summary": "Cybersecurity stocks fell amid worries that improving AI has put encryption methods at risk and corporate spending questions."
     }
   ],
   "filings": [
@@ -82,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-04",
+  "data_asof": "2026-12-07",
   "price": {
-    "last": 384.01,
-    "open": 368.75,
-    "prev_close": 373.65,
-    "move_day_pct": 2.77,
-    "move_open_close_pct": 4.14,
-    "move_week_pct": 29.39
+    "last": 362.3,
+    "open": 376.0,
+    "prev_close": 384.01,
+    "move_day_pct": -5.65,
+    "move_open_close_pct": -3.64,
+    "move_week_pct": 9.21
   },
   "indicators": {
     "rsi14": {
-      "value": 69.2,
+      "value": 61.7,
       "read": "Firm \u2014 approaching overbought"
     },
     "macd": {
-      "macd": 12.935,
-      "signal": 2.303,
-      "hist": 10.632,
-      "hist_prev": 8.615,
-      "read": "Bullish \u2014 MACD above signal, momentum building"
+      "macd": 14.719,
+      "signal": 4.786,
+      "hist": 9.933,
+      "hist_prev": 10.632,
+      "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 367.09,
-      "lower": 250.5,
-      "mid": 308.8,
-      "pctb": 1.145,
-      "read": "Above the upper band \u2014 stretched to the upside"
+      "upper": 373.16,
+      "lower": 253.79,
+      "mid": 313.47,
+      "pctb": 0.909,
+      "read": "Near the upper band"
     },
     "pct_from_52w_low": {
-      "value": 139.72,
-      "read": "140% above its 52-week low"
+      "value": 126.17,
+      "read": "126% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": 0.0,
-      "read": "At or near its 52-week high"
+      "value": -5.65,
+      "read": "Modestly below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 262.44,
-      "pct": 46.32,
-      "read": "46% above its 200-day average \u2014 long-term uptrend"
+      "ma200": 263.36,
+      "pct": 37.57,
+      "read": "38% above its 200-day average \u2014 long-term uptrend"
     },
     "atr14": {
-      "value": 23.72,
-      "pct_of_price": 6.18,
+      "value": 23.71,
+      "pct_of_price": 6.54,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 1.43,
-      "read": "Above-average volume"
+      "value": 0.99,
+      "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 71.4,
+      "value": 69.2,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 160.19,
   "high_52w": 384.01,
-  "ma50": 316.39,
-  "ma200": 262.44
+  "ma50": 316.65,
+  "ma200": 263.36
 }

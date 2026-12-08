@@ -2,7 +2,7 @@
   "ticker": "TOELF",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-06T16:32:32.728288-08:00",
+  "generated_at": "2026-12-07T16:52:53.837335-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,13 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "These Undervalued Chip Equipment Makers Are a Buy, Analyst Says",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=a4548936b0530707de8383a3bd102f2b64ff7056887e83517cef50d64c6cca67",
+      "datetime": 1796678820,
+      "summary": "The market for wafer fabrication equipment is expected to more than double by 2029."
+    },
     {
       "headline": "Semiconductor Surface Heat Treatment Equipment Market - Global Forecast 2026-2032: Growth from $1.32 Billion (2026) to $2.31 Billion by 2032, Profiling Applied Materials, Tokyo Electron, ASM & Other Key Players",
       "source": "Yahoo",
@@ -43,20 +50,6 @@
       "url": "https://finnhub.io/api/news?id=eacc6bd78a64bd3bffe9671bd9474e2dfb9304bebde6494d3b452ae986e1a9aa",
       "datetime": 1796152140,
       "summary": "President Trump and Xi Jinping are expected to find a way to extend a truce that expires Jan. 10. But as Congress grills Nvidia\u2019s Jensen Huang, there\u2019s still a risk to the market."
-    },
-    {
-      "headline": "SoftBank Group Stocks Rise 3.50% as Chip Rally Lifts Nikkei Above 60,000",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=36f92066b704452fef6236c75179e08d730bbaa7565b1a8dd58b465460d39817",
-      "datetime": 1796063399,
-      "summary": "SoftBank, Advantest and Tokyo Electron supplied about half of the Nikkei's 1,360-point gain on Monday."
-    },
-    {
-      "headline": "Applied Materials Stocks Climb 3.49% as Chip-Equipment Makers Rally From Tokyo to Wall Street",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=414e5fc1a1a4f41be55b4cba4d1492ca17093f42a0510a2de24282c2d58ed458",
-      "datetime": 1796063073,
-      "summary": "Tool makers join the AI rebound after Tokyo Electron and Advantest each gained about 6% in Tokyo."
     }
   ],
   "filings": [],

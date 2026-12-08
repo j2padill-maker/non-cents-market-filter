@@ -2,7 +2,7 @@
   "ticker": "CGNX",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-06T16:32:40.501095-08:00",
+  "generated_at": "2026-12-07T16:52:59.952506-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -43,13 +43,6 @@
       "url": "https://finnhub.io/api/news?id=15fc0fd832cf2e0231a8b2915958e16ac737e6a1ea1ac1b1f919232a6776e743",
       "datetime": 1796094665,
       "summary": "If you had backed Cognex at the very start of 2026, the headline number now looks simple. Holding Cognex from the start of the year would have returned 35.8%, including dividends. The hard part is rewinding to that January choice and remembering what you actually knew as Q1 expectations, deglobalization worries, and early AI-vision optimism were colliding. If you were deciding then, how much weigh"
-    },
-    {
-      "headline": "Cognex Corporation (CGNX) Declined after the Revenue Fell Short of Investor Expectations",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=adaa2b9891c3e2a10aa4505c66c79699a6a6f6a33083be9d8947ec2e0f7d73e5",
-      "datetime": 1796054430,
-      "summary": "Brown Capital Management, an investment management company, released its third-quarter 2026 investor letter for \u201cThe Brown Capital Management Small Company Strategy.\u201d The letter can be downloaded here. During the quarter, the strategy returned 8.72%, outperforming the Russell 2000\u00ae Growth Index\u2019s -9.39% return, amidst market volatility driven by opportunities and risks surrounding artificial intel"
     }
   ],
   "filings": [
@@ -75,63 +68,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-04",
+  "data_asof": "2026-12-07",
   "price": {
-    "last": 49.99,
-    "open": 50.13,
-    "prev_close": 51.63,
-    "move_day_pct": -3.18,
-    "move_open_close_pct": -0.28,
-    "move_week_pct": 3.26
+    "last": 48.86,
+    "open": 48.85,
+    "prev_close": 49.99,
+    "move_day_pct": -2.26,
+    "move_open_close_pct": 0.02,
+    "move_week_pct": -1.95
   },
   "indicators": {
     "rsi14": {
-      "value": 47.4,
+      "value": 44.9,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -1.118,
-      "signal": -1.826,
-      "hist": 0.708,
-      "hist_prev": 0.783,
+      "macd": -1.116,
+      "signal": -1.684,
+      "hist": 0.568,
+      "hist_prev": 0.708,
       "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 53.06,
-      "lower": 45.29,
-      "mid": 49.18,
-      "pctb": 0.605,
+      "upper": 53.07,
+      "lower": 45.4,
+      "mid": 49.23,
+      "pctb": 0.451,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 44.52,
-      "read": "45% above its 52-week low"
+      "value": 41.26,
+      "read": "41% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -30.75,
-      "read": "31% below its 52-week high"
+      "value": -32.31,
+      "read": "32% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 58.41,
-      "pct": -14.42,
-      "read": "14% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 58.37,
+      "pct": -16.29,
+      "read": "16% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 2.59,
-      "pct_of_price": 5.17,
+      "value": 2.51,
+      "pct_of_price": 5.14,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.72,
+      "value": 0.77,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 37.8,
+      "value": 37.9,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 34.59,
   "high_52w": 72.19,
-  "ma50": 54.65,
-  "ma200": 58.41
+  "ma50": 54.45,
+  "ma200": 58.37
 }

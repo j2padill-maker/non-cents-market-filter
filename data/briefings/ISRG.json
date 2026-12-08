@@ -2,7 +2,7 @@
   "ticker": "ISRG",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-06T16:32:42.459116-08:00",
+  "generated_at": "2026-12-07T16:53:01.445417-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,20 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "LivaNova Advances Neuromodulation With Two FDA PMA Submissions",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=1b81c60b72fb64f8093ad2a0c594ea2bb45422eac9bc8ed1d1dd6aa08b288f07",
+      "datetime": 1796661120,
+      "summary": "LIVN advances its neuromodulation portfolio with two FDA submissions targeting sleep apnea and epilepsy, unlocking potential avenues for future growth."
+    },
+    {
+      "headline": "Beta Bionics Wins FDA Clearance for Next-Generation Insulin Algorithm",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=f32ec47c4026b2bad7c9baf6582bdaaed9369591e70bc252d340737f8e41ee1a",
+      "datetime": 1796659620,
+      "summary": "BBNX secures FDA clearance for its next-generation insulin dosing algorithm, paving the way for upcoming product launches and personalized diabetes care."
+    },
     {
       "headline": "The Best 3 Healthcare Stocks to Buy for 2027",
       "source": "Yahoo",
@@ -43,20 +57,6 @@
       "url": "https://finnhub.io/api/news?id=99ae4e365f9041700b44147735f48f459fa1ec34bf16c5d31d72628c9a2248d2",
       "datetime": 1796399280,
       "summary": "PHG unveils BlueSeal XE Ultra, a helium-free MRI system offering advanced imaging, AI-powered workflows and up to 35% lower scanning power consumption."
-    },
-    {
-      "headline": "Reasons to Add HealthEquity Stock to Your Portfolio for Now",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=673d2a56af90750c6f1de5c3af7427e5eae2727632c5ce92ac615cadff080e52",
-      "datetime": 1796398020,
-      "summary": "HQY's strong fiscal Q3 results, expanding HSA assets and AI-driven operational efficiencies fuel growth prospects despite cybersecurity concerns."
-    },
-    {
-      "headline": "Veeva Systems Stock Down Despite Q3 Earnings and Revenues Top Estimates",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=b3cc31f9e7cd1523ae5e6de0327c506a308671fe1b662e47b41e419c35adc0ee",
-      "datetime": 1796397900,
-      "summary": "VEEV's Q3 earnings and revenues beat, raises fiscal 2027 guidance and builds momentum through strong Vault CRM adoption and continued AI innovation."
     }
   ],
   "filings": [
@@ -82,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-04",
+  "data_asof": "2026-12-07",
   "price": {
-    "last": 421.63,
-    "open": 420.98,
-    "prev_close": 419.0,
-    "move_day_pct": 0.63,
-    "move_open_close_pct": 0.15,
-    "move_week_pct": -1.99
+    "last": 419.33,
+    "open": 420.26,
+    "prev_close": 421.63,
+    "move_day_pct": -0.55,
+    "move_open_close_pct": -0.22,
+    "move_week_pct": -2.22
   },
   "indicators": {
     "rsi14": {
-      "value": 46.8,
+      "value": 45.8,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -3.639,
-      "signal": -2.17,
-      "hist": -1.469,
-      "hist_prev": -1.85,
+      "macd": -3.769,
+      "signal": -2.49,
+      "hist": -1.279,
+      "hist_prev": -1.469,
       "read": "Bearish \u2014 MACD below signal"
     },
     "bollinger_pctb": {
-      "upper": 461.36,
-      "lower": 399.28,
-      "mid": 430.32,
-      "pctb": 0.36,
+      "upper": 458.24,
+      "lower": 399.06,
+      "mid": 428.65,
+      "pctb": 0.343,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 26.99,
-      "read": "27% above its 52-week low"
+      "value": 26.3,
+      "read": "26% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -28.88,
+      "value": -29.27,
       "read": "29% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 424.61,
-      "pct": -0.7,
+      "ma200": 424.18,
+      "pct": -1.14,
       "read": "1% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 13.99,
-      "pct_of_price": 3.32,
+      "value": 13.65,
+      "pct_of_price": 3.25,
       "read": "Elevated volatility"
     },
     "rel_volume": {
-      "value": 0.64,
+      "value": 0.66,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 34.5,
+      "value": 34.9,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 332.02,
   "high_52w": 592.85,
-  "ma50": 429.48,
-  "ma200": 424.61
+  "ma50": 429.77,
+  "ma200": 424.18
 }

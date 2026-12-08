@@ -2,7 +2,7 @@
   "ticker": "TER",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-06T16:32:46.057985-08:00",
+  "generated_at": "2026-12-07T16:53:04.045132-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,13 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "3 Reasons Why Growth Investors Shouldn't Overlook Teradyne (TER)",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=d8388e6f04f77d5100da029f4fcae67b6800586f5f08d5b8f7f4a7f4c6563fa6",
+      "datetime": 1796661902,
+      "summary": "Teradyne (TER) possesses solid growth attributes, which could help it handily outperform the market."
+    },
     {
       "headline": "S&P 500 Gap Movers: Gap-Up and Gap-Down Stocks for Dec. 4, 2026",
       "source": "ChartMill",
@@ -50,13 +57,6 @@
       "url": "https://finnhub.io/api/news?id=a52bdb50f916ad31f066015c7db0447206fa4450583f1081f4ecffb98bf6620f",
       "datetime": 1796387404,
       "summary": "Investing in certain stocks can pay off in the long run, especially if you hold on for a decade or more."
-    },
-    {
-      "headline": "KLA Short Interest Rises As Bets Remain Below August Peak",
-      "source": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=5aa5764e0ab5d308f746c9429b67333c391e2186fa0b3d24402f7555e87927a1",
-      "datetime": 1796382027,
-      "summary": "KLA Corp. (NASDAQ:KLAC) short sellers added to their positions.Short interest rose 8.34% to 23.34 million shares as of the Nov. 13 settlement date, from 21.54 million at the Oct. 30 report. That is 1.79% of the float,"
     }
   ],
   "filings": [
@@ -82,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-04",
+  "data_asof": "2026-12-07",
   "price": {
-    "last": 235.6,
-    "open": 240.01,
-    "prev_close": 254.92,
-    "move_day_pct": -7.58,
-    "move_open_close_pct": -1.84,
-    "move_week_pct": 5.67
+    "last": 221.81,
+    "open": 225.76,
+    "prev_close": 235.6,
+    "move_day_pct": -5.85,
+    "move_open_close_pct": -1.75,
+    "move_week_pct": -6.25
   },
   "indicators": {
     "rsi14": {
-      "value": 44.5,
+      "value": 41.2,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -15.321,
-      "signal": -21.852,
-      "hist": 6.531,
-      "hist_prev": 7.172,
+      "macd": -15.469,
+      "signal": -20.576,
+      "hist": 5.107,
+      "hist_prev": 6.531,
       "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 268.24,
-      "lower": 203.68,
-      "mid": 235.96,
-      "pctb": 0.494,
+      "upper": 268.05,
+      "lower": 204.24,
+      "mid": 236.14,
+      "pctb": 0.275,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 27.44,
-      "read": "27% above its 52-week low"
+      "value": 19.98,
+      "read": "20% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -51.26,
-      "read": "51% below its 52-week high"
+      "value": -54.11,
+      "read": "54% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 345.47,
-      "pct": -31.8,
-      "read": "32% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 344.96,
+      "pct": -35.7,
+      "read": "36% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 21.11,
-      "pct_of_price": 8.96,
+      "value": 20.68,
+      "pct_of_price": 9.33,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.81,
+      "value": 0.77,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 43.3,
+      "value": 43.4,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 184.87,
   "high_52w": 483.35,
-  "ma50": 304.13,
-  "ma200": 345.47
+  "ma50": 300.61,
+  "ma200": 344.96
 }

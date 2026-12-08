@@ -2,7 +2,7 @@
   "ticker": "FSLY",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-06T16:32:54.868146-08:00",
+  "generated_at": "2026-12-07T16:53:10.773231-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -82,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-04",
+  "data_asof": "2026-12-07",
   "price": {
-    "last": 19.85,
-    "open": 18.89,
-    "prev_close": 19.21,
-    "move_day_pct": 3.33,
-    "move_open_close_pct": 5.08,
-    "move_week_pct": 20.08
+    "last": 18.91,
+    "open": 19.51,
+    "prev_close": 19.85,
+    "move_day_pct": -4.74,
+    "move_open_close_pct": -3.08,
+    "move_week_pct": 6.72
   },
   "indicators": {
     "rsi14": {
-      "value": 55.0,
+      "value": 51.1,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -0.734,
-      "signal": -1.397,
-      "hist": 0.664,
-      "hist_prev": 0.562,
-      "read": "Bullish \u2014 MACD above signal, momentum building"
+      "macd": -0.591,
+      "signal": -1.236,
+      "hist": 0.645,
+      "hist_prev": 0.664,
+      "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 19.28,
-      "lower": 14.43,
-      "mid": 16.85,
-      "pctb": 1.119,
-      "read": "Above the upper band \u2014 stretched to the upside"
+      "upper": 19.54,
+      "lower": 14.47,
+      "mid": 17.01,
+      "pctb": 0.876,
+      "read": "Near the upper band"
     },
     "pct_from_52w_low": {
-      "value": 149.37,
-      "read": "149% above its 52-week low"
+      "value": 137.56,
+      "read": "138% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -40.75,
-      "read": "41% below its 52-week high"
+      "value": -43.55,
+      "read": "44% below its 52-week high"
     },
     "price_vs_ma200": {
       "ma200": 22.23,
-      "pct": -10.71,
-      "read": "11% below its 200-day average \u2014 long-term downtrend"
+      "pct": -14.93,
+      "read": "15% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 1.63,
-      "pct_of_price": 8.2,
+      "value": 1.61,
+      "pct_of_price": 8.49,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.67,
+      "value": 0.52,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 61.6,
+      "value": 62.0,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 7.96,
   "high_52w": 33.5,
-  "ma50": 21.4,
+  "ma50": 21.28,
   "ma200": 22.23
 }

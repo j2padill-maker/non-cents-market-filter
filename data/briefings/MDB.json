@@ -2,7 +2,7 @@
   "ticker": "MDB",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-06T16:32:20.316202-08:00",
+  "generated_at": "2026-12-07T16:52:50.384936-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,6 +17,34 @@
   ],
   "news": [
     {
+      "headline": "Snowflake Is Jumping After Earnings and Up 30% This Year. Can the Rally Keep Going?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=8e111bf0b983d83e89581d7907fc61a48ae066e175e5e9f54f964e74921a4df3",
+      "datetime": 1796645834,
+      "summary": "Snowflake's revenue growth is speeding up and Microsoft and Oracle are lining up behind it, yet an earnings miss, thinner margins, and a history of post-report fades keep the bears circling. Which side has the stronger case?"
+    },
+    {
+      "headline": "MongoDB Bets on Enterprise Growth and AI as Atlas Hits $2.5 Billion Scale",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=035cd425de77ba7b704a4bc5a75f38a9a7017153185ee6cbe30dfbae434589ec",
+      "datetime": 1796645578,
+      "summary": "MongoDB (NASDAQ:MDB) is relying on enterprise customers to sustain growth in its Atlas cloud database business, while investing in artificial intelligence tools, application modernization and analytics, executives said at a company news event. Atlas grew 29% in the third quarter, matching its secon"
+    },
+    {
+      "headline": "AI Database Hype Met Reality This Week as MongoDB Dropped 19%",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=21b193780619c49078c6d2901a75fd7b69894112b545a7a14f956015ab69847d",
+      "datetime": 1796635618,
+      "summary": "Investing.com and Yahoo Finance LLC may earn commission or revenue on some items through the links below."
+    },
+    {
+      "headline": "The Zacks Analyst Blog Highlights CrowdStrike, MongoDB, Quanta, Vertiv, Celestica and Zscaler",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=ffb9cd37a8c733ad2343f4fc91c29c8b24008e0361d9af1ee1cca5de54e72fb8",
+      "datetime": 1796630220,
+      "summary": "CrowdStrike, MongoDB, Quanta, Vertiv, Celestica and Zscaler are included in this Analyst Blog."
+    },
+    {
       "headline": "Our Pick Of The Best Growth Stocks In December 2026",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=00c4d21915bf2e6e017d08d89a66622f441125630f7555718227fe1590030db9",
@@ -29,34 +57,6 @@
       "url": "https://finnhub.io/api/news?id=48042f9308c80c155bff6edaf436cd6dcd26f82ce452b82bc2d44b4740b093bf",
       "datetime": 1796403840,
       "summary": "BILL expands its Travel platform with free booking, dynamic flight price limits, delegate reservations and real-time spending controls for SMBs."
-    },
-    {
-      "headline": "Reddit Stock And 2 More Growth Stocks To Watch",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=aa7719b8fabe7186ff0652ca46f40545409f04ae2bfd7c03360edfec5e73ec7f",
-      "datetime": 1796400775,
-      "summary": "Fresh interest rate hikes flagged by the Federal Reserve are putting extra pressure on weaker balance sheets, which pushes investors toward businesses that already look financially sound. That creates a window to focus on companies where analysts see strong earnings growth potential alongside healthier finances. This article breaks down three such high growth contenders from the screener and expla"
-    },
-    {
-      "headline": "Snowflake Dropped More Than 7% Over 3 Months: This Wall Street Pro Says 60% Returns In Order After Post-Earnings Reconciliation",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=9d93bdf66891f1bcfe80a2db7ca6a467ae011edd7b9f6c47ccf2f614744b3840",
-      "datetime": 1796399156,
-      "summary": "Snowflake just snapped a six-quarter beat streak, lost its CFO, and warned about thinner AI margins, yet analysts keep piling on. What makes Wall Street so confident, and which single number could prove them right or wrong?"
-    },
-    {
-      "headline": "What Should MongoDB Stock Holders Take From This Quarter?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=d52db4471fdedcc4d6f20111dc41397f203781921b51504ed6be62e95851a68c",
-      "datetime": 1796397046,
-      "summary": "MongoDB beat estimates when it reported after the close on Tuesday, Dec 1, yet its stock fell about 19% the next day while the S&P 500 barely moved. If you own it or are weighing it, what the report changed is the outlook. The company expects sales growth of 17% to 18% in the quarter ending in January, down from 24% in the quarter it just reported. The next report should show whether that is a one"
-    },
-    {
-      "headline": "Snowflake CEO: \u201cThe Agentic Enterprise Is Here.\u201d Its Consumption Model Wins Where Salesforce\u2019s Seats Don\u2019t",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=62c050aad531fb7fbc204e8db0094e0727e8c1f065e1e5a8ebc1a85ca75805c7",
-      "datetime": 1796393157,
-      "summary": "Key TakeawaysSnowflake\u2019s product revenue grew 45% in the quarter to Oct. 31, and it expanded its Azure deal with Microsoft."
     }
   ],
   "filings": [
@@ -82,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-04",
+  "data_asof": "2026-12-07",
   "price": {
-    "last": 260.09,
-    "open": 258.84,
-    "prev_close": 260.02,
-    "move_day_pct": 0.03,
-    "move_open_close_pct": 0.48,
-    "move_week_pct": -18.75
+    "last": 257.13,
+    "open": 257.54,
+    "prev_close": 260.09,
+    "move_day_pct": -1.14,
+    "move_open_close_pct": -0.16,
+    "move_week_pct": -21.58
   },
   "indicators": {
     "rsi14": {
-      "value": 33.8,
+      "value": 33.2,
       "read": "Oversold"
     },
     "macd": {
-      "macd": -18.059,
-      "signal": -14.422,
-      "hist": -3.638,
-      "hist_prev": -2.17,
+      "macd": -19.952,
+      "signal": -15.528,
+      "hist": -4.424,
+      "hist_prev": -3.638,
       "read": "Bearish \u2014 MACD below signal, momentum building to the downside"
     },
     "bollinger_pctb": {
-      "upper": 358.19,
-      "lower": 261.72,
-      "mid": 309.96,
-      "pctb": -0.017,
-      "read": "Below the lower band \u2014 stretched to the downside"
+      "upper": 360.58,
+      "lower": 253.77,
+      "mid": 307.17,
+      "pctb": 0.031,
+      "read": "Near the lower band"
     },
     "pct_from_52w_low": {
-      "value": 15.11,
-      "read": "15% above its 52-week low"
+      "value": 13.8,
+      "read": "Just off its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -44.93,
-      "read": "45% below its 52-week high"
+      "value": -45.56,
+      "read": "46% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 330.38,
-      "pct": -21.28,
-      "read": "21% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 329.94,
+      "pct": -22.07,
+      "read": "22% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 22.11,
-      "pct_of_price": 8.5,
+      "value": 21.18,
+      "pct_of_price": 8.24,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 1.89,
+      "value": 1.42,
       "read": "Above-average volume"
     },
     "mfi14": {
-      "value": 29.1,
+      "value": 28.2,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 225.95,
   "high_52w": 472.29,
-  "ma50": 340.86,
-  "ma200": 330.38
+  "ma50": 337.79,
+  "ma200": 329.94
 }

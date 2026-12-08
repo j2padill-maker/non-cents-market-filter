@@ -2,7 +2,7 @@
   "ticker": "GNRC",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-06T16:32:37.764130-08:00",
+  "generated_at": "2026-12-07T16:52:57.700027-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,13 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "Tesla Says a New Tesla Plus Powerwall Gives \u201c2+ days of home backup.\u201d That Ties Car Sales to Tesla Energy",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=2a69a68db82dba39dbb39c1bd6ad26d2db6a2e0a3ee2f44baf38b92a48e064cd",
+      "datetime": 1796633453,
+      "summary": "Key TakeawaysTesla said in a Dec. 3 post on X that new Teslas paired with a Powerwall give more than two days of home backup through Powershare."
+    },
     {
       "headline": "\u2018Water or power might be next\u2019: Doomsday preppers finalize plans as outages worsen \u2014 Generac CEO warns \u2018plan ahead\u2019",
       "source": "Yahoo",
@@ -61,63 +68,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-04",
+  "data_asof": "2026-12-07",
   "price": {
-    "last": 227.56,
-    "open": 229.8,
-    "prev_close": 234.77,
-    "move_day_pct": -3.07,
-    "move_open_close_pct": -0.97,
-    "move_week_pct": 3.83
+    "last": 214.94,
+    "open": 220.0,
+    "prev_close": 227.56,
+    "move_day_pct": -5.55,
+    "move_open_close_pct": -2.3,
+    "move_week_pct": -2.07
   },
   "indicators": {
     "rsi14": {
-      "value": 61.2,
-      "read": "Firm \u2014 approaching overbought"
+      "value": 53.6,
+      "read": "Neutral"
     },
     "macd": {
-      "macd": 8.766,
-      "signal": 4.721,
-      "hist": 4.045,
-      "hist_prev": 4.654,
+      "macd": 7.975,
+      "signal": 5.372,
+      "hist": 2.603,
+      "hist_prev": 4.045,
       "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 238.1,
-      "lower": 168.89,
-      "mid": 203.49,
-      "pctb": 0.848,
-      "read": "Near the upper band"
+      "upper": 238.06,
+      "lower": 172.74,
+      "mid": 205.4,
+      "pctb": 0.646,
+      "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 66.87,
-      "read": "67% above its 52-week low"
+      "value": 57.62,
+      "read": "58% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -23.0,
-      "read": "23% below its 52-week high"
+      "value": -27.27,
+      "read": "27% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 220.48,
-      "pct": 3.21,
-      "read": "3% above its 200-day average \u2014 long-term uptrend"
+      "ma200": 220.41,
+      "pct": -2.48,
+      "read": "2% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 11.94,
-      "pct_of_price": 5.25,
+      "value": 12.19,
+      "pct_of_price": 5.67,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.7,
+      "value": 0.86,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 73.5,
+      "value": 71.5,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 136.37,
   "high_52w": 295.54,
-  "ma50": 203.66,
-  "ma200": 220.48
+  "ma50": 203.8,
+  "ma200": 220.41
 }
