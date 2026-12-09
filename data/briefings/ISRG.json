@@ -2,7 +2,7 @@
   "ticker": "ISRG",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-08T18:07:37.237085-08:00",
+  "generated_at": "2026-12-09T10:29:12.364511-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,6 +17,34 @@
   ],
   "news": [
     {
+      "headline": "AI in Operating Room Market Forecast to Grow from $1.9 Billion (2025) to $8.89 Billion by 2031, Profiling Intuitive Surgical, Medtronic, Stryker & 22 Other Key Players",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=f8a081430561ee622cc38d2f4c3c61cff2938e26b79c92ef8d7c83cc32a26cdb",
+      "datetime": 1796832240,
+      "summary": "Robotic-assisted surgery and real-time decision support drive demand, with hardware holding 45.25% of revenue in 2025 and Asia-Pacific set to grow fastest at a 34.50% CAGR.Dublin, Dec. 09, 2026 (GLOBE NEWSWIRE) -- \"AI In Operating Room - Market Share Analysis, Industry Trends & Statistics, Growth Forecasts (2026-2031)\" has been added to ResearchAndMarkets.com's offering. AI in Operating Room Marke"
+    },
+    {
+      "headline": "ISRG's Instrument Price Cuts: Margin Risk or Growth Catalyst?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=4b02272fb0bc5aba51ae110875b5a56810d9c4bd550852c24a595eac6c4fee4a",
+      "datetime": 1796826840,
+      "summary": "ISRG's planned instrument price cuts could lower revenue per procedure but expand robotic-surgery adoption. Can procedure growth offset the pricing pressure?"
+    },
+    {
+      "headline": "Beta Bionics Initiates Pivotal Study of Fully Closed-Loop iLet System",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=94732245db8e947bb5b0d70b650e598f533c08c5f6ce67101b377d850302390d",
+      "datetime": 1796826480,
+      "summary": "BBNX launches a pivotal study of its fully closed-loop iLet system, aiming to simplify diabetes management and expand commercial opportunities."
+    },
+    {
+      "headline": "Where Could Intuitive Surgical Stock Be In A Year?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=7cee435674c4cc23e710959eab9cda3e8f5bdb6c86eb6ac04062d1b9c20fe8df",
+      "datetime": 1796818936,
+      "summary": "Intuitive Surgical, the maker of the da Vinci surgical robot, plans to lower what hospitals pay for some of its instruments starting in the first half of 2027. Instruments bring in most of the company's sales, so cutting their price makes the coming year harder to call for the stock. So how far could Intuitive Surgical shares move on you between now and the end of 2027."
+    },
+    {
       "headline": "Should You Buy This Robotics and Automation Stocks Popular Among Hedge Funds Heading into 2027?",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=d5aa3551a26d3856206e979ba7394677f224d64e61e252c2b6a114073b767982",
@@ -29,34 +57,6 @@
       "url": "https://finnhub.io/api/news?id=d325e0a8a09c9715847c930216af51796304b9b276cbbed8a2796c537d32ce6a",
       "datetime": 1796761260,
       "summary": "Johnson & Johnson targets $100 billion in pharmaceutical sales by 2032, while deal dilution and talc settlement costs weigh on its near-term profit outlook."
-    },
-    {
-      "headline": "5 Stocks Billionaires Are Dumping",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=3474b8bebf8f0a46de959df0eb9fe160cf295c0bd62820b6260c27db08650554",
-      "datetime": 1796757063,
-      "summary": "As 2027 approaches, billionaire investors are making notable portfolio changes. The restructuring drive reflects an uncertain economic environment, rising stock valuations, and shifting interest rate expectations. Concerns about slowing growth are also prompting some of the world\u2019s wealthiest investors to reassess their equity exposure. After several years of strong market performance, valuations "
-    },
-    {
-      "headline": "CareDx Stock Soars 341.8% YTD: What's Fueling the Massive Rally?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=8222cc732c7d86fc01bd033e7b83cde478bbdb58b0e1b1bf0eb8e584608454b7",
-      "datetime": 1796752740,
-      "summary": "CDNA's shares surge 341.8% year to date, fueled by strong transplant testing demand, oncology expansion and pipeline advances. Can the rally continue?"
-    },
-    {
-      "headline": "Transformed J&J Outlines an Ambitious Next Chapter. It Now Needs a Skeptical Wall Street on Board.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=3c7492cbc2783d83e271abee6f77cd44d1005f07bcb23c0503bfab90507497a8",
-      "datetime": 1796750580,
-      "summary": "Johnson & Johnson targets $100 billion in pharmaceutical sales by 2032, while deal dilution and talc settlement costs weigh on its near-term profit outlook."
-    },
-    {
-      "headline": "Smith+Nephew Advances Spatial Surgery With First U.S. Procedures",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=37ee94ee07a9b2b6b3e0034d12bc76321d8101b00f62573e6675d9fc3e530d5e",
-      "datetime": 1796739660,
-      "summary": "SNN advances spatial surgery with TESSA's first U.S. procedures, unlocking potential growth opportunities through AI-powered surgical guidance."
     }
   ],
   "filings": [
@@ -82,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-08",
+  "data_asof": "2026-12-09",
   "price": {
-    "last": 423.17,
-    "open": 419.04,
-    "prev_close": 419.33,
-    "move_day_pct": 0.92,
-    "move_open_close_pct": 0.99,
-    "move_week_pct": 1.6
+    "last": 421.82,
+    "open": 424.06,
+    "prev_close": 423.17,
+    "move_day_pct": -0.32,
+    "move_open_close_pct": -0.53,
+    "move_week_pct": 0.32
   },
   "indicators": {
     "rsi14": {
-      "value": 47.9,
+      "value": 47.2,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -3.522,
-      "signal": -2.696,
-      "hist": -0.826,
-      "hist_prev": -1.279,
+      "macd": -3.396,
+      "signal": -2.836,
+      "hist": -0.56,
+      "hist_prev": -0.826,
       "read": "Bearish \u2014 MACD below signal"
     },
     "bollinger_pctb": {
-      "upper": 452.54,
-      "lower": 401.01,
-      "mid": 426.78,
-      "pctb": 0.43,
+      "upper": 448.87,
+      "lower": 401.86,
+      "mid": 425.37,
+      "pctb": 0.425,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 27.45,
+      "value": 27.05,
       "read": "27% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -28.62,
+      "value": -28.85,
       "read": "29% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 423.84,
-      "pct": -0.16,
+      "ma200": 423.48,
+      "pct": -0.39,
       "read": "0% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 13.26,
-      "pct_of_price": 3.13,
+      "value": 13.0,
+      "pct_of_price": 3.08,
       "read": "Elevated volatility"
     },
     "rel_volume": {
-      "value": 0.56,
-      "read": "Roughly average volume"
+      "value": 0.23,
+      "read": "Light \u2014 quiet trading"
     },
     "mfi14": {
-      "value": 40.9,
+      "value": 43.5,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 332.02,
   "high_52w": 592.85,
-  "ma50": 429.93,
-  "ma200": 423.84
+  "ma50": 430.13,
+  "ma200": 423.48
 }

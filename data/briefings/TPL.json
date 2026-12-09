@@ -2,7 +2,7 @@
   "ticker": "TPL",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-08T18:07:51.272558-08:00",
+  "generated_at": "2026-12-09T10:29:38.642967-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,13 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "S&P 500 Premarket Decliners: LULU, TPL, OKTA Among Losers",
+      "source": "ChartMill",
+      "url": "https://finnhub.io/api/news?id=2c5fd93743819f3af3f0b96b67f39e29a2f6854548064bbc8c2d671d6d41e81e",
+      "datetime": 1796823360,
+      "summary": "S&P 500 premarket decliners include Lululemon Athletica, Texas Pacific Land, Okta, Microsoft and other stocks trading lower ahead of the opening bell."
+    },
     {
       "headline": "S&P 500 Gap-Down Stocks in Today's Session",
       "source": "ChartMill",
@@ -68,63 +75,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-08",
+  "data_asof": "2026-12-09",
   "price": {
-    "last": 268.13,
-    "open": 274.11,
-    "prev_close": 273.29,
-    "move_day_pct": -1.89,
-    "move_open_close_pct": -2.18,
-    "move_week_pct": -2.49
+    "last": 276.39,
+    "open": 268.88,
+    "prev_close": 268.13,
+    "move_day_pct": 3.08,
+    "move_open_close_pct": 2.79,
+    "move_week_pct": 0.8
   },
   "indicators": {
     "rsi14": {
-      "value": 39.2,
-      "read": "Oversold"
+      "value": 45.2,
+      "read": "Neutral"
     },
     "macd": {
-      "macd": -10.528,
-      "signal": -13.447,
-      "hist": 2.919,
-      "hist_prev": 3.293,
-      "read": "Bullish \u2014 MACD above signal"
+      "macd": -9.47,
+      "signal": -12.651,
+      "hist": 3.182,
+      "hist_prev": 2.919,
+      "read": "Bullish \u2014 MACD above signal, momentum building"
     },
     "bollinger_pctb": {
-      "upper": 295.23,
-      "lower": 252.53,
-      "mid": 273.88,
-      "pctb": 0.365,
+      "upper": 295.38,
+      "lower": 252.62,
+      "mid": 274.0,
+      "pctb": 0.556,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 6.89,
+      "value": 10.19,
       "read": "Just off its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -50.06,
-      "read": "50% below its 52-week high"
+      "value": -48.52,
+      "read": "49% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 386.97,
-      "pct": -30.71,
-      "read": "31% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 385.71,
+      "pct": -28.34,
+      "read": "28% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 13.48,
-      "pct_of_price": 5.03,
+      "value": 13.4,
+      "pct_of_price": 4.85,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.94,
-      "read": "Roughly average volume"
+      "value": 0.43,
+      "read": "Light \u2014 quiet trading"
     },
     "mfi14": {
-      "value": 40.5,
+      "value": 43.7,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 250.84,
   "high_52w": 536.9,
-  "ma50": 309.36,
-  "ma200": 386.97
+  "ma50": 308.33,
+  "ma200": 385.71
 }

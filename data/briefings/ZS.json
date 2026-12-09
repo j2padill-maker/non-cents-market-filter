@@ -2,7 +2,7 @@
   "ticker": "ZS",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-08T18:07:45.527395-08:00",
+  "generated_at": "2026-12-09T10:29:27.536513-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,6 +17,34 @@
   ],
   "news": [
     {
+      "headline": "Fortinet: My Top 2027 Long Idea, For Many Reasons",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=791c281ad895899c724f71e6c306f0cd516b561bdb315e2bb1449b4ca59577ab",
+      "datetime": 1796804146,
+      "summary": "The bull case for Fortinet, Inc.: pricing and firewall upgrades could sustain growth; shares trade at 47.3x 2027 non-GAAP earnings, 32% below peer median."
+    },
+    {
+      "headline": "Zscaler Unveils New Innovations to Secure the Agentic Enterprise",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=df9e5f9d3ed149db80b9d59808a71305beed85158366db3713b6b29fc2934321",
+      "datetime": 1796803260,
+      "summary": "New innovations help organizations discover AI agents, understand their activity, control their actions, and protect sensitive data across the enterpriseSANTA CLARA, Calif., Dec. 09, 2026 (GLOBE NEWSWIRE) -- Zscaler, Inc. (Nasdaq: ZS), the cybersecurity platform for the AI era, today launched new AI security innovations designed for organizations to securely adopt AI agents more broadly than ever "
+    },
+    {
+      "headline": "Zscaler Launches New AI Security Innovations To Help Enterprises Securely Adopt And Control AI Agents",
+      "source": "Benzinga",
+      "url": "https://finnhub.io/api/news?id=857b4a9e384bbdf07b8709fa21a1f44acd264be68631766db3e7d966a2d438dc",
+      "datetime": 1796788909,
+      "summary": "SANTA CLARA, Calif., Dec. 09, 2026 (GLOBE NEWSWIRE) -- Zscaler, Inc. (NASDAQ:ZS), the cybersecurity platform for the AI era, today launched new AI security innovations designed for organizations to securely adopt AI"
+    },
+    {
+      "headline": "Zscaler (ZS) Stock Sees Fair Value Lift As CrowdStrike Deal Reshapes Analyst Views",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=b25e84f17ac98d258b6a22e18a2aed8877d05a79b25c4a251a33f2eef0ba9836",
+      "datetime": 1796782052,
+      "summary": "The updated Zscaler model now reflects a Fair Value move from US$239.84 to US$259.09, an increase of about 8% that aligns closely with price targets near the implied all stock consideration level. This shift fits with recent analyst commentary that ties Zscaler more tightly to the pending CrowdStrike deal, long term ARR frameworks and a sector view that cybersecurity demand remains resilient, whil"
+    },
+    {
       "headline": "Zscaler Is Up 75% in 3 Months. Mizuho Sees More Upside",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=c1e7b30f7bd2f3932ae146e49168861745bc69fa6ed6897ecf35bd77de572b0e",
@@ -29,34 +57,6 @@
       "url": "https://finnhub.io/api/news?id=879d05bde6229f5f4b5c0e0f29aa2e12304dfbf599fea1fd7fc85607e5133169",
       "datetime": 1796764380,
       "summary": "Palo Alto Networks (PANW) stock remains worth buying at record highs, as rising demand for cybersecurity gives the end-to-end cybersecurity platform another growth avenue. PANW shares have gained roughly 138% over the past 12 months. A recent wave of cyberattacks, followed by the National Security Agency (NSA) warning about encryption standards, has given the sector even more momentum. On December"
-    },
-    {
-      "headline": "SailPoint Jumps 11% After Hitting Its AI Revenue Target Early, and BUG Holders Own a Piece of It",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=a7fd92c48f1a59d159c95ea53692d56f3b3dcbfec92c1d69d1f044314fe16074",
-      "datetime": 1796751800,
-      "summary": "One identity security stock is just a part of a sector-wide rally, and a concentrated cybersecurity ETF caught the lift. The same structure that rewards holders on good days can punish them just as fast, and your other funds may be doubling the bet."
-    },
-    {
-      "headline": "Okta Soars 11% as SailPoint Results Show Identity Security Is \u201cA Key Pillar of AI Security\u201d",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=20c7e56f57a17b3f5ad6a834915705f5bb56988147dac65c36e77498151ff66b",
-      "datetime": 1796751578,
-      "summary": "Key TakeawaysOkta jumped 11% today after its closest identity-security rival reported more than $120 million of recurring revenue from AI products. That\u2019s proof companies are paying to secure AI agents, good news for Okta, though its own AI agent products are still early."
-    },
-    {
-      "headline": "SailPoint stock jumps after earnings, lifting cybersecurity stocks as valuations come under fire",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=2b65a98304b5cd816e8e5f6324273841e9270be44ecc6c69cd6cb77bf6918575",
-      "datetime": 1796742991,
-      "summary": "SailPoint matched earnings, but investors cared more about what AI agents mean for security."
-    },
-    {
-      "headline": "Jim Cramer\u2019s Club Just Took Profits on CrowdStrike Stock for a 186% Gain",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=c05311a4ee72bd93373f915fa7fda30800dde75917963bf52f66eb9573b03611",
-      "datetime": 1796738010,
-      "summary": "Jim Cramer's Club still calls CrowdStrike one of the two best companies in its industry, yet it just sold into a brutal slide. Why would a believer trim a winner, and what warning about earnings sits behind the move?"
     }
   ],
   "filings": [
@@ -82,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-07",
+  "data_asof": "2026-12-09",
   "price": {
-    "last": 273.85,
-    "open": 298.26,
-    "prev_close": 296.94,
-    "move_day_pct": -7.78,
-    "move_open_close_pct": -8.18,
-    "move_week_pct": 5.14
+    "last": 276.99,
+    "open": 276.8,
+    "prev_close": 287.36,
+    "move_day_pct": -3.61,
+    "move_open_close_pct": 0.07,
+    "move_week_pct": 4.55
   },
   "indicators": {
     "rsi14": {
-      "value": 63.2,
+      "value": 62.0,
       "read": "Firm \u2014 approaching overbought"
     },
     "macd": {
-      "macd": 18.381,
-      "signal": 10.016,
-      "hist": 8.365,
-      "hist_prev": 10.117,
+      "macd": 19.354,
+      "signal": 13.404,
+      "hist": 5.951,
+      "hist_prev": 7.599,
       "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 300.52,
-      "lower": 153.07,
-      "mid": 226.79,
-      "pctb": 0.819,
-      "read": "Near the upper band"
+      "upper": 312.94,
+      "lower": 157.69,
+      "mid": 235.31,
+      "pctb": 0.768,
+      "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 131.98,
-      "read": "132% above its 52-week low"
+      "value": 134.64,
+      "read": "135% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -9.55,
+      "value": -8.51,
       "read": "Modestly below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 171.14,
-      "pct": 60.02,
-      "read": "60% above its 200-day average \u2014 long-term uptrend"
+      "ma200": 172.5,
+      "pct": 60.57,
+      "read": "61% above its 200-day average \u2014 long-term uptrend"
     },
     "atr14": {
-      "value": 18.11,
-      "pct_of_price": 6.61,
+      "value": 17.85,
+      "pct_of_price": 6.44,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.77,
-      "read": "Roughly average volume"
+      "value": 0.27,
+      "read": "Light \u2014 quiet trading"
     },
     "mfi14": {
-      "value": 77.7,
+      "value": 78.8,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 118.05,
   "high_52w": 302.75,
-  "ma50": 223.96,
-  "ma200": 171.14
+  "ma50": 227.29,
+  "ma200": 172.5
 }

@@ -2,7 +2,7 @@
   "ticker": "TER",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-08T18:07:40.710603-08:00",
+  "generated_at": "2026-12-09T10:29:18.187687-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -82,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-08",
+  "data_asof": "2026-12-09",
   "price": {
-    "last": 221.44,
-    "open": 225.75,
-    "prev_close": 221.81,
-    "move_day_pct": -0.17,
-    "move_open_close_pct": -1.91,
-    "move_week_pct": -10.95
+    "last": 223.23,
+    "open": 219.49,
+    "prev_close": 221.44,
+    "move_day_pct": 0.81,
+    "move_open_close_pct": 1.71,
+    "move_week_pct": -7.37
   },
   "indicators": {
     "rsi14": {
-      "value": 41.1,
+      "value": 41.8,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -15.438,
-      "signal": -19.548,
-      "hist": 4.11,
-      "hist_prev": 5.107,
+      "macd": -15.095,
+      "signal": -18.658,
+      "hist": 3.562,
+      "hist_prev": 4.11,
       "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 267.12,
-      "lower": 202.73,
-      "mid": 234.92,
-      "pctb": 0.291,
+      "upper": 266.04,
+      "lower": 201.61,
+      "mid": 233.82,
+      "pctb": 0.336,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 19.78,
-      "read": "20% above its 52-week low"
+      "value": 20.75,
+      "read": "21% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -54.19,
+      "value": -53.82,
       "read": "54% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 344.48,
-      "pct": -35.72,
-      "read": "36% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 343.95,
+      "pct": -35.1,
+      "read": "35% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 19.86,
-      "pct_of_price": 8.97,
+      "value": 19.04,
+      "pct_of_price": 8.53,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.52,
-      "read": "Roughly average volume"
+      "value": 0.19,
+      "read": "Light \u2014 quiet trading"
     },
     "mfi14": {
-      "value": 44.2,
+      "value": 42.7,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 184.87,
   "high_52w": 483.35,
-  "ma50": 297.01,
-  "ma200": 344.48
+  "ma50": 293.42,
+  "ma200": 343.95
 }

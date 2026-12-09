@@ -2,7 +2,7 @@
   "ticker": "GOOG",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-08T18:07:55.280264-08:00",
+  "generated_at": "2026-12-09T10:29:44.510553-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,46 +17,46 @@
   ],
   "news": [
     {
-      "headline": "Satya Nadella Says \u201cAI Safety Can\u2019t Wait.\u201d Microsoft Can Afford Rules That Slow OpenAI and Anthropic",
+      "headline": "Stock Market Today: Nasdaq Leads Charge As Fed Decision, Warsh Comments Loom; AI Stock Surges (Live Coverage)",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=c4b800c6c734228ad77f09b8f4be253de6b87a8d13820895460ae8a36efdc64d",
-      "datetime": 1796769326,
-      "summary": "Key TakeawaysOn Dec. 8, Microsoft called for AI safety rules, including government tests of frontier models and customer checks by cloud providers, and its stock rose 4%."
+      "url": "https://finnhub.io/api/news?id=b032fd067dcdbb0c6544f600b9d2a7e935f746dd69ad9ef737650d1b9736991a",
+      "datetime": 1796838602,
+      "summary": "The Dow Jones index wavers Wednesday ahead of the Fed's rate decision and Warsh's comments. Nvidia's 10-Q report is due today."
     },
     {
-      "headline": "Anthropic Limits Claude's Ability to Crack Cryptography",
+      "headline": "Veteran Economist Drops Surprising Verdict on Nvidia Stock",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=2b64e22752c5451863f87c9fae45459e414c45f5c03f6c56e38f883fe4ec93d6",
-      "datetime": 1796768280,
-      "summary": "Anthropic (NASDAQ: $ANT) has updated its usage policy to prohibit customers from using its Claude AI models to deve..."
+      "url": "https://finnhub.io/api/news?id=5d41c97eae9c8aab396f2316a07c02a65bddd1060d6accf9a65e7a190afc8a5d",
+      "datetime": 1796836700,
+      "summary": "Wall Street could be overlooking an important competitive shift."
     },
     {
-      "headline": "\u201cDo You Really Need an iPhone Anymore?\u201d Asks M.G. Siegler. Apple Is Weighing an App Store for AI Agents",
+      "headline": "Google's Quantum Computing Bet Just Took a Commercial Turn",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=f7d096809b49ce94152fca5cc55865199631e97734fd30ab99ab16e3880f63dd",
-      "datetime": 1796763937,
-      "summary": "Key TakeawaysBloomberg\u2019s Mark Gurman reported that Apple has discussed an app store for AI agents to protect an App Store business that brings in more than $20 billion a year. M."
+      "url": "https://finnhub.io/api/news?id=8af83f199d79c6d613d45a93dfb77a2150d83e67c1af8fc844b35041bd991c47",
+      "datetime": 1796836638,
+      "summary": "A costly technology bet is finally showing commercial promise."
     },
     {
-      "headline": "Intellicheck Appoints Former Google Privacy and Data Protection Executive Rob Leathern to Board of Directors",
+      "headline": "The AI Boom Could Face a Fed Problem",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=3fb15d0a502468f3af6aa1a1a63d1238b87247eb680bbc754d6127ba7ec7bc5b",
-      "datetime": 1796763900,
-      "summary": "MELVILLE, N.Y., December 08, 2026--Intellicheck, Inc. (Nasdaq: IDN) (\"Intellicheck\" or the \"Company\"), an industry-leading identity company delivering proprietary on-demand digital and physical identification verification solutions, today announced the appointment of Rob Leathern to its Board of Directors, effective today."
+      "url": "https://finnhub.io/api/news?id=7b9694e6763ef98f54aed9e4078b63edd4c15b291b30cd2f446e8be6dc3632bd",
+      "datetime": 1796836370,
+      "summary": "Higher rates spell trouble for Big Tech."
     },
     {
-      "headline": "Optical Character Recognition (OCR) Market Forecast to Grow from $16.8 Billion (2025) to $56.8 Billion by 2032, Profiling ABBYY, Adobe, Google, IBM, Microsoft & Other Key Players",
+      "headline": "Google Quantum Computing Push Advances With MIT Deal. IBM On Deck.",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=71571a0dc616bb859e517b091e6b83f0d037843129832b452ec11579e0e9bb76",
-      "datetime": 1796763660,
-      "summary": "AI-enabled document automation across banking, healthcare, government and logistics, together with cloud deployment and API integration, is driving growth, with software reaching $41.3 billion by 2032.Dublin, Dec. 08, 2026 (GLOBE NEWSWIRE) -- \"Optical Character Recognition - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. Global Optical Character Recogni"
+      "url": "https://finnhub.io/api/news?id=32d5921a118237b7158d1d6f8ac54a3db5c02f735065ff46c252b2b41e0eb8e8",
+      "datetime": 1796836198,
+      "summary": "MIT will install a Google quantum computer in a lab next year. Quantum computing has been viewed as a catalyst for Google stock."
     },
     {
-      "headline": "Machine Translation Market Forecast to Grow from $1.1 Billion (2025) to $2.5 Billion by 2032, Profiling Google, Microsoft, AWS, DeepL & Other Key Players",
+      "headline": "Google\u2019s 21-second Bitcoin hack warning comes with a catch",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=159cc6e50a40402acff9663dc2ddf74c25da2d0651e752b047a2d18f7c0c688b",
-      "datetime": 1796763600,
-      "summary": "Business globalization, growing volumes of multilingual digital content and advances in neural machine translation and real-time speech translation are driving adoption across e-commerce, customer service and media.Dublin, Dec. 08, 2026 (GLOBE NEWSWIRE) -- \"Machine Translation - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. Global Machine Translation M"
+      "url": "https://finnhub.io/api/news?id=8ec93acd3449fd6aa4ca2778a52d32a4b06507348f5b547be728730953fd0156",
+      "datetime": 1796835691,
+      "summary": "Google\u2019s latest findings add urgency to Bitcoin\u2019s post-quantum transition."
     }
   ],
   "filings": [
@@ -82,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-07",
+  "data_asof": "2026-12-09",
   "price": {
-    "last": 283.98,
-    "open": 286.35,
-    "prev_close": 281.53,
-    "move_day_pct": 0.87,
-    "move_open_close_pct": -0.83,
-    "move_week_pct": -2.6
+    "last": 277.88,
+    "open": 280.18,
+    "prev_close": 280.06,
+    "move_day_pct": -0.78,
+    "move_open_close_pct": -0.82,
+    "move_week_pct": -3.6
   },
   "indicators": {
     "rsi14": {
-      "value": 46.4,
+      "value": 42.9,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -5.112,
-      "signal": -7.8,
-      "hist": 2.689,
-      "hist_prev": 2.926,
+      "macd": -5.074,
+      "signal": -6.811,
+      "hist": 1.737,
+      "hist_prev": 2.22,
       "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 299.66,
-      "lower": 265.16,
-      "mid": 282.41,
-      "pctb": 0.546,
+      "upper": 299.04,
+      "lower": 264.53,
+      "mid": 281.78,
+      "pctb": 0.387,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 7.65,
+      "value": 5.34,
       "read": "Just off its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -28.69,
-      "read": "29% below its 52-week high"
+      "value": -30.22,
+      "read": "30% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 332.9,
-      "pct": -14.7,
-      "read": "15% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 332.58,
+      "pct": -16.45,
+      "read": "16% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 10.47,
-      "pct_of_price": 3.69,
+      "value": 9.8,
+      "pct_of_price": 3.53,
       "read": "Elevated volatility"
     },
     "rel_volume": {
-      "value": 0.64,
-      "read": "Roughly average volume"
+      "value": 0.35,
+      "read": "Light \u2014 quiet trading"
     },
     "mfi14": {
-      "value": 45.7,
+      "value": 41.2,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 263.79,
   "high_52w": 398.23,
-  "ma50": 307.08,
-  "ma200": 332.9
+  "ma50": 304.72,
+  "ma200": 332.58
 }

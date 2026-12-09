@@ -2,7 +2,7 @@
   "ticker": "FSLY",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-08T18:07:49.307739-08:00",
+  "generated_at": "2026-12-09T10:29:35.524272-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,13 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "Fastly (FSLY) Climbs Rebounds 9.3%. Here\u2019s Why",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=f513fcf6ecaf1d0e284aa46e2371761d4630aef4cf988e02e62a81b81f48fd97",
+      "datetime": 1796794440,
+      "summary": "Fastly Inc. (NASDAQ:FSLY) is one of the 10 Stocks Racking Up Massive Gains Despite Market Jitters. Fastly bounced back by 9.31 percent on Tuesday to close at $20.67, mirroring a rally in cybersecurity stocks, while investors digested key business highlights, including its efforts on post-quantum cryptography (PQC). The stock rallied alongside its counterparts, Palo Alto [\u2026]"
+    },
     {
       "headline": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI\u2019s fundamental cybersecurity problem",
       "source": "Yahoo",
@@ -31,32 +38,25 @@
       "summary": "Here is how Fastly (FSLY) and Ciena (CIEN) have performed compared to their sector so far this year."
     },
     {
+      "headline": "Myseum.AI shares are trading higher after the company announced it has been accepted into the AMD AI Developer Program.",
+      "source": "Benzinga",
+      "url": "https://finnhub.io/api/news?id=c707a3026156bf6866f761320a7689e0775b3b2f1b2865fdf327a6d4ce6aac25",
+      "datetime": 1796733400,
+      "summary": ""
+    },
+    {
+      "headline": "Yext, Sailpoint, Comcast And Other Big Stocks Moving Higher On Tuesday",
+      "source": "Benzinga",
+      "url": "https://finnhub.io/api/news?id=347a8a91e65330e0f4660a1a84df32dc52f80d59272d275f8eff4aa2fc1575a1",
+      "datetime": 1796728274,
+      "summary": "U.S. stocks rose Tuesday, led by Yext&#39;s 15.8% jump after an EPS beat. FOIL, HNRG, DDOG and other tech stocks also posted strong gains."
+    },
+    {
       "headline": "Fastly Sees Security and AI Fueling Growth as Top Customers Expand Spending 46%",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=b3a80a54b691bd2d176c4abcad539c553522a0a9a87a99655c78d0b7f0bd07b3",
       "datetime": 1796422335,
       "summary": "Fastly (NASDAQ:FSLY) executives said a broader security portfolio, stronger customer commitments and improved network pricing have supported growth, while investments in international sales and customer acquisition could have a greater impact next year. Speaking at a UBS fireside chat, CEO Kip Comp"
-    },
-    {
-      "headline": "Why Fastly (FSLY) Might be Well Poised for a Surge",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=148b4e1a1d8f28576dbc5a8f98ddbdaebc22436627f3f349dd29c29670c8ba17",
-      "datetime": 1796401203,
-      "summary": "Fastly (FSLY) shares have started gaining and might continue moving higher in the near term, as indicated by solid earnings estimate revisions."
-    },
-    {
-      "headline": "Fastly (FSLY) Up 24.9% Since Last Earnings Report: Can It Continue?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=a3fcbc8f0d92458886c8c2d5b41136e56d33cd80d28a08a7ceaf44a1e717fd7e",
-      "datetime": 1796398233,
-      "summary": "Fastly (FSLY) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues."
-    },
-    {
-      "headline": "Does Fastly (FSLY) Have the Potential to Rally 30.56% as Wall Street Analysts Expect?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=79475d775366b3a8f7c82766155a29a71436dd80f12a200bd942bfbc63d9b38a",
-      "datetime": 1796392502,
-      "summary": "The average of price targets set by Wall Street analysts indicates a potential upside of 30.6% in Fastly (FSLY). While the effectiveness of this highly sought-after metric is questionable, the positive trend in earnings estimate revisions might translate into an upside in the stock."
     }
   ],
   "filings": [
@@ -82,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-07",
+  "data_asof": "2026-12-09",
   "price": {
-    "last": 18.91,
-    "open": 19.51,
-    "prev_close": 19.85,
-    "move_day_pct": -4.74,
-    "move_open_close_pct": -3.08,
-    "move_week_pct": 6.72
+    "last": 19.14,
+    "open": 20.19,
+    "prev_close": 20.67,
+    "move_day_pct": -7.4,
+    "move_open_close_pct": -5.2,
+    "move_week_pct": 8.26
   },
   "indicators": {
     "rsi14": {
-      "value": 51.1,
+      "value": 51.2,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -0.591,
-      "signal": -1.236,
-      "hist": 0.645,
-      "hist_prev": 0.664,
+      "macd": -0.247,
+      "signal": -0.894,
+      "hist": 0.646,
+      "hist_prev": 0.723,
       "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 19.54,
-      "lower": 14.47,
-      "mid": 17.01,
-      "pctb": 0.876,
-      "read": "Near the upper band"
+      "upper": 20.4,
+      "lower": 14.37,
+      "mid": 17.39,
+      "pctb": 0.791,
+      "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 137.56,
-      "read": "138% above its 52-week low"
+      "value": 140.45,
+      "read": "140% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -43.55,
-      "read": "44% below its 52-week high"
+      "value": -42.87,
+      "read": "43% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 22.23,
-      "pct": -14.93,
-      "read": "15% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 22.26,
+      "pct": -14.02,
+      "read": "14% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 1.61,
-      "pct_of_price": 8.49,
+      "value": 1.63,
+      "pct_of_price": 8.53,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.52,
-      "read": "Roughly average volume"
+      "value": 0.32,
+      "read": "Light \u2014 quiet trading"
     },
     "mfi14": {
-      "value": 62.0,
+      "value": 62.2,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 7.96,
   "high_52w": 33.5,
-  "ma50": 21.28,
-  "ma200": 22.23
+  "ma50": 21.06,
+  "ma200": 22.26
 }

@@ -2,7 +2,7 @@
   "ticker": "CAT",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-08T18:07:53.294085-08:00",
+  "generated_at": "2026-12-09T10:29:41.648523-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,20 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "Investors Heavily Search Caterpillar Inc. (CAT): Here is What You Need to Know",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=c5517d4ea3f16023c19b8f142d88b05bf385b13e86c7db986ee55ecc65cd59a2",
+      "datetime": 1796821207,
+      "summary": "Caterpillar (CAT) has received quite a bit of attention from Zacks.com users lately. Therefore, it is wise to be aware of the facts that can impact the stock's prospects."
+    },
+    {
+      "headline": "Warning for GE Vernova: Power Orders Could \u201cStart to Decline in 2027,\u201d per Julian Mitchell",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=a01557a84100f09242e656712a9138732593b7c1d7704ec729e96885d610ecf0",
+      "datetime": 1796788807,
+      "summary": "Key TakeawaysJPMorgan\u2019s Julian Mitchell downgraded GE Vernova, warning that gas turbine orders could start to fall in 2027. The equipment backlog underpins revenue through 2028, so peaking orders mostly threaten cash flow and the multiple."
+    },
     {
       "headline": "Caterpillar (CAT) Could Be 31% Undervalued After Recent Selloff",
       "source": "Yahoo",
@@ -43,20 +57,6 @@
       "url": "https://finnhub.io/api/news?id=947a4d6654dfb1269ee965937a80debd9fcc93efa815f1cf951404fb2947d2b5",
       "datetime": 1796740534,
       "summary": "Key TakeawaysGE Vernova stock is up 18% over the past year but sits 39% below its July high after Rothschild & Co Redburn and JPMorgan downgraded it in two trading days. The business kept delivering: three raises lifted 2026 free cash flow guidance to $16-$17 billion, and the stock\u2019s biggest drops came on AI-spending worries from outside the company."
-    },
-    {
-      "headline": "Would You Love To Own Caterpillar Stock At A Discount?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=5d82226cd521a0be6c841cc6ac839e44ee82a959c068e2659233f90f945ffbd2",
-      "datetime": 1796737882,
-      "summary": "For questions about this article or underlying research, email help@trefis.com."
-    },
-    {
-      "headline": "Stock Market: Will S&P 500 Open Up or Down Today?",
-      "source": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=7fdc7539d0a7db3d2989716fe55be7b72f750b239f537b265532721c4bf4ac86",
-      "datetime": 1796695286,
-      "summary": "Will the S&amp;P 500 open higher? Polymarket odds hit 67% as chip stocks rebound in 23/5 trading, oil eases, and the FOMC meeting begins"
     }
   ],
   "filings": [
@@ -82,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-08",
+  "data_asof": "2026-12-09",
   "price": {
-    "last": 563.4,
-    "open": 568.91,
-    "prev_close": 563.69,
-    "move_day_pct": -0.05,
-    "move_open_close_pct": -0.97,
-    "move_week_pct": -4.51
+    "last": 567.61,
+    "open": 561.41,
+    "prev_close": 563.4,
+    "move_day_pct": 0.75,
+    "move_open_close_pct": 1.1,
+    "move_week_pct": -3.16
   },
   "indicators": {
     "rsi14": {
-      "value": 41.3,
+      "value": 42.6,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -21.062,
-      "signal": -29.516,
-      "hist": 8.455,
-      "hist_prev": 9.835,
+      "macd": -19.911,
+      "signal": -27.595,
+      "hist": 7.684,
+      "hist_prev": 8.455,
       "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 618.43,
-      "lower": 520.64,
-      "mid": 569.54,
-      "pctb": 0.437,
+      "upper": 617.1,
+      "lower": 520.28,
+      "mid": 568.69,
+      "pctb": 0.489,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 10.37,
+      "value": 11.2,
       "read": "Just off its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -46.87,
-      "read": "47% below its 52-week high"
+      "value": -46.47,
+      "read": "46% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 791.06,
-      "pct": -28.78,
-      "read": "29% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 790.08,
+      "pct": -28.16,
+      "read": "28% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 25.25,
-      "pct_of_price": 4.48,
+      "value": 24.14,
+      "pct_of_price": 4.25,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.66,
-      "read": "Roughly average volume"
+      "value": 0.21,
+      "read": "Light \u2014 quiet trading"
     },
     "mfi14": {
-      "value": 44.2,
+      "value": 48.5,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 510.45,
   "high_52w": 1060.41,
-  "ma50": 661.71,
-  "ma200": 791.06
+  "ma50": 656.57,
+  "ma200": 790.08
 }

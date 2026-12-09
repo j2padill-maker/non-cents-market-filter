@@ -2,7 +2,7 @@
   "ticker": "BOTZ",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-08T18:07:42.525772-08:00",
+  "generated_at": "2026-12-09T10:29:21.121697-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,27 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "Walls Of Worry: Headlines Don't Tell The Full Market Story",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=455888ae5412c9ffbede681adb59b465afe37c83b8631d646c3440fba36dc6f1",
+      "datetime": 1796815800,
+      "summary": "Walls of worry aren't necessarily bad things for markets. They prevent expectations and valuations from getting too far ahead of themselves. And recent headlines don't tell the whole story."
+    },
+    {
+      "headline": "Agentic AI To Drive Hybrid AI Adoption",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=5e139e649656e622332cf4796142a24c0f0a362b60f3123b76d3665d4e67fdd1",
+      "datetime": 1796814300,
+      "summary": ""
+    },
+    {
+      "headline": "Making Sense Of The AI Sell-Off",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=d2b8071c22b71663f6f92befd4ded144297a668f2f32565ac79aa972135b209b",
+      "datetime": 1796814000,
+      "summary": "Demand for AI and AI infrastructure remains strong even as limitations on building new data centers increase."
+    },
     {
       "headline": "Why Portfolio Resilience Matters As The AI Trade Evolves",
       "source": "SeekingAlpha",
@@ -36,90 +57,69 @@
       "url": "https://finnhub.io/api/news?id=1d3eaaf65a6c8458afa4e257ea56f16d4e426fa318fc29e6469a3c0b1a9f1838",
       "datetime": 1796662380,
       "summary": "AI's enormous capital needs are pushing companies toward new sources of financing, where higher yields could reward investors willing to navigate the risks."
-    },
-    {
-      "headline": "2027 Outlook: A Consequential Juncture",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=7fffebf54debee4330cbd0548c4715fd5c733c497ce40269eb239f465381894a",
-      "datetime": 1796662200,
-      "summary": "Our 2027 Outlook argues that markets are at a consequential juncture. Much of the regime we've described for 6 yrs is now priced in. This makes markets two-sided. Yet the regime is evolving."
-    },
-    {
-      "headline": "Week Ahead: Fed Decision And CPI Lead A Big Macro Week",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=e49d031476e08435b20bd96f68f601a3b63469d52d653b70cddd7a65e55d0348",
-      "datetime": 1796653620,
-      "summary": "The Fed's decision and its 2027 rate projections could reset the rate path, and the November CPI tests that guidance the next day."
-    },
-    {
-      "headline": "I'm Buying AI While Payrolls Fall By 6,000",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=ad4e626fdb499d1fb251f30ea2a002641e762a835d37b8cf43e2b996753cb145",
-      "datetime": 1796652115,
-      "summary": "The bull case for QQQ: its 13.9% pullback from the October 6 high creates value for growth, with AI revenue doubts and 2027 Fed hikes as risks."
     }
   ],
   "filings": [],
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-07",
+  "data_asof": "2026-12-09",
   "price": {
-    "last": 29.77,
-    "open": 30.07,
-    "prev_close": 30.39,
-    "move_day_pct": -2.04,
-    "move_open_close_pct": -0.98,
-    "move_week_pct": -4.58
+    "last": 30.26,
+    "open": 30.19,
+    "prev_close": 30.18,
+    "move_day_pct": 0.28,
+    "move_open_close_pct": 0.25,
+    "move_week_pct": -2.9
   },
   "indicators": {
     "rsi14": {
-      "value": 42.1,
+      "value": 45.5,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -0.53,
-      "signal": -0.743,
-      "hist": 0.213,
-      "hist_prev": 0.293,
+      "macd": -0.486,
+      "signal": -0.655,
+      "hist": 0.169,
+      "hist_prev": 0.184,
       "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 32.74,
-      "lower": 28.04,
-      "mid": 30.39,
-      "pctb": 0.368,
+      "upper": 32.42,
+      "lower": 28.06,
+      "mid": 30.24,
+      "pctb": 0.506,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 8.89,
+      "value": 10.7,
       "read": "Just off its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -28.45,
-      "read": "28% below its 52-week high"
+      "value": -27.26,
+      "read": "27% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 35.69,
-      "pct": -16.59,
-      "read": "17% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 35.6,
+      "pct": -14.99,
+      "read": "15% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 0.87,
-      "pct_of_price": 2.92,
+      "value": 0.8,
+      "pct_of_price": 2.65,
       "read": "Elevated volatility"
     },
     "rel_volume": {
-      "value": 0.62,
+      "value": 0.61,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 54.5,
+      "value": 61.1,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 27.34,
   "high_52w": 41.61,
-  "ma50": 32.51,
-  "ma200": 35.69
+  "ma50": 32.31,
+  "ma200": 35.6
 }

@@ -2,7 +2,7 @@
   "ticker": "TOELF",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-08T18:07:28.199390-08:00",
+  "generated_at": "2026-12-09T10:28:55.314322-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -66,10 +66,10 @@
   "data_asof": "2026-12-08",
   "price": {
     "last": 53.2,
-    "open": 53.2,
+    "open": 53.06,
     "prev_close": 51.37,
     "move_day_pct": 3.56,
-    "move_open_close_pct": 0.0,
+    "move_open_close_pct": 0.26,
     "move_week_pct": -4.69
   },
   "indicators": {
@@ -105,16 +105,16 @@
       "read": "17% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 3.65,
-      "pct_of_price": 6.86,
+      "value": 3.71,
+      "pct_of_price": 6.96,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.01,
-      "read": "Light \u2014 quiet trading"
+      "value": 0.9,
+      "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 57.0,
+      "value": 60.4,
       "read": "Neutral money flow"
     }
   },

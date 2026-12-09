@@ -2,7 +2,7 @@
   "ticker": "SYM",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-08T18:07:39.008281-08:00",
+  "generated_at": "2026-12-09T10:29:15.599392-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,13 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "UBS Upgrades Symbotic to Neutral, Announces $45 Price Target",
+      "source": "Benzinga",
+      "url": "https://finnhub.io/api/news?id=a350cc77f17515bc27ac9db0eca3f955386d4efc52c7b88081c68f9ad22bc18d",
+      "datetime": 1796806547,
+      "summary": "UBS  analyst Damian Karas   upgrades Symbotic (NASDAQ:SYM) from Sell to Neutral and announces $45 price target."
+    },
     {
       "headline": "COHR or SYM: Which Technology Services Stock Is a Better Buy Now?",
       "source": "Yahoo",
@@ -68,63 +75,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-07",
+  "data_asof": "2026-12-09",
   "price": {
-    "last": 36.95,
-    "open": 38.33,
-    "prev_close": 39.3,
-    "move_day_pct": -5.98,
-    "move_open_close_pct": -3.6,
-    "move_week_pct": -7.6
+    "last": 35.93,
+    "open": 37.19,
+    "prev_close": 36.55,
+    "move_day_pct": -1.7,
+    "move_open_close_pct": -3.39,
+    "move_week_pct": -15.54
   },
   "indicators": {
     "rsi14": {
-      "value": 47.1,
+      "value": 44.4,
       "read": "Neutral"
     },
     "macd": {
-      "macd": 0.432,
-      "signal": -0.064,
-      "hist": 0.496,
-      "hist_prev": 0.803,
+      "macd": 0.059,
+      "signal": 0.011,
+      "hist": 0.048,
+      "hist_prev": 0.253,
       "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 42.85,
-      "lower": 30.96,
-      "mid": 36.9,
-      "pctb": 0.504,
+      "upper": 42.69,
+      "lower": 30.82,
+      "mid": 36.76,
+      "pctb": 0.43,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 18.81,
-      "read": "19% above its 52-week low"
+      "value": 15.53,
+      "read": "16% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -49.54,
-      "read": "50% below its 52-week high"
+      "value": -50.94,
+      "read": "51% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 45.4,
-      "pct": -18.61,
-      "read": "19% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 45.21,
+      "pct": -20.53,
+      "read": "21% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 2.42,
-      "pct_of_price": 6.54,
+      "value": 2.33,
+      "pct_of_price": 6.49,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.84,
-      "read": "Roughly average volume"
+      "value": 0.3,
+      "read": "Light \u2014 quiet trading"
     },
     "mfi14": {
-      "value": 66.1,
+      "value": 64.4,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 31.1,
   "high_52w": 73.23,
-  "ma50": 38.77,
-  "ma200": 45.4
+  "ma50": 38.55,
+  "ma200": 45.21
 }
