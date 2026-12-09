@@ -2,7 +2,7 @@
   "ticker": "FSLY",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-07T16:53:10.773231-08:00",
+  "generated_at": "2026-12-08T18:07:49.307739-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,20 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI\u2019s fundamental cybersecurity problem",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=cef286a6155341c7e7c5264d640291862d59a9354f57e967dcd4b7e43b0d7e6b",
+      "datetime": 1796748060,
+      "summary": "Formal, founded by Mokhtar Bacha, has wowed investors by clamping down on what AI agents are allowed to do at the network layer and rapidly signing big-name customers."
+    },
+    {
+      "headline": "Is Fastly (FSLY) Outperforming Other Computer and Technology Stocks This Year?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=a24e27db599f9d233c4043366c62c6affebdbc309251fd9c72701e6145e5debf",
+      "datetime": 1796737203,
+      "summary": "Here is how Fastly (FSLY) and Ciena (CIEN) have performed compared to their sector so far this year."
+    },
     {
       "headline": "Fastly Sees Security and AI Fueling Growth as Top Customers Expand Spending 46%",
       "source": "Yahoo",
@@ -43,20 +57,6 @@
       "url": "https://finnhub.io/api/news?id=79475d775366b3a8f7c82766155a29a71436dd80f12a200bd942bfbc63d9b38a",
       "datetime": 1796392502,
       "summary": "The average of price targets set by Wall Street analysts indicates a potential upside of 30.6% in Fastly (FSLY). While the effectiveness of this highly sought-after metric is questionable, the positive trend in earnings estimate revisions might translate into an upside in the stock."
-    },
-    {
-      "headline": "Fastly (FSLY) Stock Could Be 39% Overvalued On Cash Flow Outlook",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=6f55a3d63982b9c528aebcee9b71ad17715aff7915183f86a63120cd932c0e4f",
-      "datetime": 1796371893,
-      "summary": "Fastly has had a sharp run this year, and the stock's swings are prompting investors to ask whether the current share price can be supported by the cash flows the business is expected to generate. With the market clearly willing to pay more for the story than it did at the start of the year, the question is how that lines up with the cash coming in and out of the company. The share price is up 88."
-    },
-    {
-      "headline": "Bell Cyber And Radware Announced The Expansion Of Their Partnership With An Enhanced Ai-driven, Cloud\u2011delivered Security Service Designed To Help Organizations Defend Against Increasingly Automated And Sophisticated Cyberattacks",
-      "source": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=c9749e22bdbc424443970f71eb4ba539330e63f89459faf3e519bb5c2b5d034a",
-      "datetime": 1796280599,
-      "summary": ""
     }
   ],
   "filings": [

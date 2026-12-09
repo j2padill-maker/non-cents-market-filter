@@ -2,7 +2,7 @@
   "ticker": "SYM",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-07T16:53:02.763890-08:00",
+  "generated_at": "2026-12-08T18:07:39.008281-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -43,16 +43,15 @@
       "url": "https://finnhub.io/api/news?id=610cae4afbbc851a58bd5afd186571457744a5f95d9d7a307a28c2661883b846",
       "datetime": 1796215860,
       "summary": "SERV expands into Chicago's 6th Ward, reaching more than 48,000 residents and securing approval for six more wards, extending its autonomous delivery footprint."
-    },
-    {
-      "headline": "Will SYMBOTIC INC (SYM) Gain on Rising Earnings Estimates?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=2df57137fba0e5fb36ef796ecf2102e5db2ecf32ca521adecd56958a57e294dc",
-      "datetime": 1796142002,
-      "summary": "Symbotic Inc. (SYM) shares have started gaining and might continue moving higher in the near term, as indicated by solid earnings estimate revisions."
     }
   ],
   "filings": [
+    {
+      "form": "8-K",
+      "title": "Material event (8-K)",
+      "date": "2026-12-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1837240/000183724026000053/sym-20261203.htm"
+    },
     {
       "form": "10-K",
       "title": "Annual report (10-K)",
@@ -64,12 +63,6 @@
       "title": "Material event (8-K)",
       "date": "2026-11-23",
       "url": "https://www.sec.gov/Archives/edgar/data/1837240/000183724026000047/sym-20261123.htm"
-    },
-    {
-      "form": "8-K",
-      "title": "Material event (8-K)",
-      "date": "2026-10-29",
-      "url": "https://www.sec.gov/Archives/edgar/data/1837240/000119312526437874/d182210d8k.htm"
     }
   ],
   "script_text": null,

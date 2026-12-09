@@ -2,7 +2,7 @@
   "ticker": "TER",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-07T16:53:04.045132-08:00",
+  "generated_at": "2026-12-08T18:07:40.710603-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,46 +17,46 @@
   ],
   "news": [
     {
+      "headline": "Teradyne (TER) Stock Slides as Market Rises: Facts to Know Before You Trade",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=29bf0602ca3add73a1a9eeffb61e8b8afceb7f45a7f6a883aa1b1b7ebc9b1176",
+      "datetime": 1796767201,
+      "summary": "In the most recent trading session, Teradyne (TER) closed at $221.44, indicating a -6.01% shift from the previous trading day."
+    },
+    {
+      "headline": "Wall Street Highlights 3 Chip Stocks Despite AI Fears",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=fa6fd3b85ecfc366549aa22b18a978f57c5b2899ba024193441b906bf6645b32",
+      "datetime": 1796760357,
+      "summary": "The semiconductor boom could enter a considerably different phase."
+    },
+    {
+      "headline": "3 Strong AI Stocks to Buy for 2027 as Investors Look Beyond NVIDIA",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=b9d9a6e8981f3e0f3ee3a10df5395eac7a7897d78a70ca31f3abf8e7ca53e36d",
+      "datetime": 1796756400,
+      "summary": "AI investment opportunities are expanding beyond chipmakers, with Flex, Teradyne and CrowdStrike positioned to benefit from rising infrastructure, testing and cybersecurity demand."
+    },
+    {
+      "headline": "Teradyne: Strong Demand, Tough Competition, And Overoptimistic Expectations",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=bb0742fdb5a39f376178c56fef6b3398d9353433e0de90df54e0c750227c6b58",
+      "datetime": 1796720425,
+      "summary": "The bear case on Teradyne: Advantest's expansion may limit SoC tester share, while $2.25 billion in component commitments leave free cash flow exposed."
+    },
+    {
+      "headline": "Why Is KLA Corp Stock Gaining Today Despite Weak Chart Signals?",
+      "source": "Benzinga",
+      "url": "https://finnhub.io/api/news?id=f764cd031bd1acf5b03e02e935793c6ae8a807c2a49684755619e99c0ceffe40",
+      "datetime": 1796715970,
+      "summary": "KLA (KLAC) stock rose nearly 3% in premarket trading on strong AI chip equipment forecasts and an earnings beat. See Wall Street price targets and technical trends."
+    },
+    {
       "headline": "3 Reasons Why Growth Investors Shouldn't Overlook Teradyne (TER)",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=d8388e6f04f77d5100da029f4fcae67b6800586f5f08d5b8f7f4a7f4c6563fa6",
       "datetime": 1796661902,
       "summary": "Teradyne (TER) possesses solid growth attributes, which could help it handily outperform the market."
-    },
-    {
-      "headline": "S&P 500 Gap Movers: Gap-Up and Gap-Down Stocks for Dec. 4, 2026",
-      "source": "ChartMill",
-      "url": "https://finnhub.io/api/news?id=d481716c03fdb22e69c4a1c962570bc52bf89405166166951c431ab96ea7ed33",
-      "datetime": 1796398555,
-      "summary": "S&P 500 gap movers for Dec. 4, 2026: IT and BRO led gap-ups, while COHR, STX and AMD topped the gap-down list, with session moves and prices."
-    },
-    {
-      "headline": "Blaize And Datacomm Sign MOU Targeting Indonesia's AI Inference Market In Public Safety, Surveillance And Industrial AI",
-      "source": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=eb1a1e2d22d4a6c4f4ac055d1cf932dd229e85ff65f00f4504199ec6f48851e4",
-      "datetime": 1796395799,
-      "summary": ""
-    },
-    {
-      "headline": "S&P 500 Premarket Movers: Gainers and Losers",
-      "source": "ChartMill",
-      "url": "https://finnhub.io/api/news?id=d0000d23e5443bb6bc59f2bca8d51c39d0f753211c897963a188c4d3748da64a",
-      "datetime": 1796391373,
-      "summary": "S&P 500 premarket movers included gainers CPRT, ULTA, CME and MKC, while VEEV, COHR, LITE and ORCL were among the decliners."
-    },
-    {
-      "headline": "Teradyne is Overvalued at 21.34X P/E: Should You Still Buy the Stock?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=121c8441a978f7ebe46febb97bb7acd204ea6ade5d3f4e92bc80503fefae59f9",
-      "datetime": 1796390640,
-      "summary": "TER trades at a premium with a 21.34X forward P/E, but surging AI infrastructure demand and strong earnings growth could make its valuation worth a look."
-    },
-    {
-      "headline": "Here's How Much a $1000 Investment in Teradyne Made 10 Years Ago Would Be Worth Today",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=a52bdb50f916ad31f066015c7db0447206fa4450583f1081f4ecffb98bf6620f",
-      "datetime": 1796387404,
-      "summary": "Investing in certain stocks can pay off in the long run, especially if you hold on for a decade or more."
     }
   ],
   "filings": [
@@ -82,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-07",
+  "data_asof": "2026-12-08",
   "price": {
-    "last": 221.81,
-    "open": 225.76,
-    "prev_close": 235.6,
-    "move_day_pct": -5.85,
-    "move_open_close_pct": -1.75,
-    "move_week_pct": -6.25
+    "last": 221.44,
+    "open": 225.75,
+    "prev_close": 221.81,
+    "move_day_pct": -0.17,
+    "move_open_close_pct": -1.91,
+    "move_week_pct": -10.95
   },
   "indicators": {
     "rsi14": {
-      "value": 41.2,
+      "value": 41.1,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -15.469,
-      "signal": -20.576,
-      "hist": 5.107,
-      "hist_prev": 6.531,
+      "macd": -15.438,
+      "signal": -19.548,
+      "hist": 4.11,
+      "hist_prev": 5.107,
       "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 268.05,
-      "lower": 204.24,
-      "mid": 236.14,
-      "pctb": 0.275,
+      "upper": 267.12,
+      "lower": 202.73,
+      "mid": 234.92,
+      "pctb": 0.291,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 19.98,
+      "value": 19.78,
       "read": "20% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -54.11,
+      "value": -54.19,
       "read": "54% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 344.96,
-      "pct": -35.7,
+      "ma200": 344.48,
+      "pct": -35.72,
       "read": "36% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 20.68,
-      "pct_of_price": 9.33,
+      "value": 19.86,
+      "pct_of_price": 8.97,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.77,
+      "value": 0.52,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 43.4,
+      "value": 44.2,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 184.87,
   "high_52w": 483.35,
-  "ma50": 300.61,
-  "ma200": 344.96
+  "ma50": 297.01,
+  "ma200": 344.48
 }

@@ -2,7 +2,7 @@
   "ticker": "CGNX",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-07T16:52:59.952506-08:00",
+  "generated_at": "2026-12-08T18:07:35.763466-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,13 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "Cognex Corporation (CGNX) Presents at 55th Annual Nasdaq Investor Conference Transcript",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=966c227cdd827323cc353001ebef898d9f649867e067dcf99656966d7eccb54c",
+      "datetime": 1796732121,
+      "summary": ""
+    },
     {
       "headline": "3 Automation Stocks Investors Are Watching As Skilled Labor Shortages Deepen",
       "source": "Yahoo",
@@ -36,13 +43,6 @@
       "url": "https://finnhub.io/api/news?id=f520a653b28fbc16a93a81cb9a931d9db052ef1e0357c32031dfa9f5785fa276",
       "datetime": 1796216400,
       "summary": "Cognex Corporation (NASDAQ: CGNX), the global technology leader in industrial machine vision, today announced that it has completed its previously announced acquisition of RealSense\u2122, the market leader in depth-sensing cameras and vision technology for robotic perception."
-    },
-    {
-      "headline": "What Cognex Buyers Were Betting On",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=15fc0fd832cf2e0231a8b2915958e16ac737e6a1ea1ac1b1f919232a6776e743",
-      "datetime": 1796094665,
-      "summary": "If you had backed Cognex at the very start of 2026, the headline number now looks simple. Holding Cognex from the start of the year would have returned 35.8%, including dividends. The hard part is rewinding to that January choice and remembering what you actually knew as Q1 expectations, deglobalization worries, and early AI-vision optimism were colliding. If you were deciding then, how much weigh"
     }
   ],
   "filings": [
@@ -68,50 +68,50 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-07",
+  "data_asof": "2026-12-08",
   "price": {
-    "last": 48.86,
-    "open": 48.85,
-    "prev_close": 49.99,
-    "move_day_pct": -2.26,
-    "move_open_close_pct": 0.02,
-    "move_week_pct": -1.95
+    "last": 49.09,
+    "open": 49.77,
+    "prev_close": 48.86,
+    "move_day_pct": 0.47,
+    "move_open_close_pct": -1.37,
+    "move_week_pct": -6.14
   },
   "indicators": {
     "rsi14": {
-      "value": 44.9,
+      "value": 45.5,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -1.116,
-      "signal": -1.684,
-      "hist": 0.568,
-      "hist_prev": 0.708,
+      "macd": -1.083,
+      "signal": -1.564,
+      "hist": 0.481,
+      "hist_prev": 0.568,
       "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 53.07,
-      "lower": 45.4,
-      "mid": 49.23,
-      "pctb": 0.451,
+      "upper": 52.98,
+      "lower": 45.37,
+      "mid": 49.18,
+      "pctb": 0.489,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 41.26,
-      "read": "41% above its 52-week low"
+      "value": 41.92,
+      "read": "42% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -32.31,
+      "value": -32.0,
       "read": "32% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 58.37,
-      "pct": -16.29,
+      "ma200": 58.34,
+      "pct": -15.86,
       "read": "16% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 2.51,
-      "pct_of_price": 5.14,
+      "value": 2.44,
+      "pct_of_price": 4.98,
       "read": "High daily volatility"
     },
     "rel_volume": {
@@ -119,12 +119,12 @@
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 37.9,
+      "value": 43.2,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 34.59,
   "high_52w": 72.19,
-  "ma50": 54.45,
-  "ma200": 58.37
+  "ma50": 54.26,
+  "ma200": 58.34
 }

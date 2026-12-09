@@ -2,7 +2,7 @@
   "ticker": "TPL",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-07T16:53:12.145724-08:00",
+  "generated_at": "2026-12-08T18:07:51.272558-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,6 +17,20 @@
   ],
   "news": [
     {
+      "headline": "S&P 500 Gap-Down Stocks in Today's Session",
+      "source": "ChartMill",
+      "url": "https://finnhub.io/api/news?id=b462ea9f1e8ddbfbdb585e84c7f4b740b264f78e53e60856731af68e4d6442fe",
+      "datetime": 1796744162,
+      "summary": "S&P 500 gap-down stocks in today's session include International Paper, DoorDash, Bloom Energy, Albemarle and other names."
+    },
+    {
+      "headline": "Energy Is My Biggest Bet For 2027",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=490e2d2065dce517c0a488ae6868a555369e15277b9bc7e5e4e1d44bdd8e6925",
+      "datetime": 1796715000,
+      "summary": "The bull case for XLE: dwindling prime shale inventory and producer discipline constrain supply, supporting outperformance of the S&P 500 next year."
+    },
+    {
       "headline": "Top 3 Energy Stocks To Watch In December 2026",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=5fccce2cf11f6f2a22e98d4a2ebaff1b9e8584a283ab592aab6e05d909f618a0",
@@ -29,13 +43,6 @@
       "url": "https://finnhub.io/api/news?id=55c4c0eee7e3fca8f57da6bd259ff86035b365347e7e03d2551e36d24394cc50",
       "datetime": 1796398227,
       "summary": "Texas Pacific (TPL) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues."
-    },
-    {
-      "headline": "ONEOK shares are trading higher after Jefferies upgraded its rating on the stock from Hold to Buy and raised its price target from $85 to $98.",
-      "source": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=a58b5870c2e32f9ad63d126e3c03e095e60c27e823e997cb113b6497191ad173",
-      "datetime": 1796132699,
-      "summary": ""
     }
   ],
   "filings": [
@@ -61,63 +68,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-07",
+  "data_asof": "2026-12-08",
   "price": {
-    "last": 273.29,
-    "open": 276.97,
-    "prev_close": 279.7,
-    "move_day_pct": -2.29,
-    "move_open_close_pct": -1.33,
-    "move_week_pct": 2.39
+    "last": 268.13,
+    "open": 274.11,
+    "prev_close": 273.29,
+    "move_day_pct": -1.89,
+    "move_open_close_pct": -2.18,
+    "move_week_pct": -2.49
   },
   "indicators": {
     "rsi14": {
-      "value": 41.9,
-      "read": "Neutral"
+      "value": 39.2,
+      "read": "Oversold"
     },
     "macd": {
-      "macd": -10.884,
-      "signal": -14.177,
-      "hist": 3.293,
-      "hist_prev": 3.295,
+      "macd": -10.528,
+      "signal": -13.447,
+      "hist": 2.919,
+      "hist_prev": 3.293,
       "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 295.6,
-      "lower": 253.11,
-      "mid": 274.36,
-      "pctb": 0.475,
+      "upper": 295.23,
+      "lower": 252.53,
+      "mid": 273.88,
+      "pctb": 0.365,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 8.95,
+      "value": 6.89,
       "read": "Just off its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -49.1,
-      "read": "49% below its 52-week high"
+      "value": -50.06,
+      "read": "50% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 388.13,
-      "pct": -29.59,
-      "read": "30% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 386.97,
+      "pct": -30.71,
+      "read": "31% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 13.19,
-      "pct_of_price": 4.83,
+      "value": 13.48,
+      "pct_of_price": 5.03,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 1.01,
+      "value": 0.94,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 41.4,
+      "value": 40.5,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 250.84,
   "high_52w": 536.9,
-  "ma50": 310.75,
-  "ma200": 388.13
+  "ma50": 309.36,
+  "ma200": 386.97
 }

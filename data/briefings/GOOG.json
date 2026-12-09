@@ -2,7 +2,7 @@
   "ticker": "GOOG",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-07T16:53:15.077615-08:00",
+  "generated_at": "2026-12-08T18:07:55.280264-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,46 +17,46 @@
   ],
   "news": [
     {
-      "headline": "Tesla\u2019s $29,990 Cybercab \u201cOnly Moves With a $299-a-Month Subscription,\u201d per Electrek. Problem for Consumers, Recurring Revenue for Tesla",
+      "headline": "Satya Nadella Says \u201cAI Safety Can\u2019t Wait.\u201d Microsoft Can Afford Rules That Slow OpenAI and Anthropic",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=b4cadb3c3b3836f762348af08d784c7af13441c88f2ac800d9774db31ed1e3d4",
-      "datetime": 1796686791,
-      "summary": "Key TakeawaysTesla is selling its first Cybercabs to invited buyers at $29,990, and every one needs a $299-a-month autonomy subscription to move. For buyers, that\u2019s a tough deal: the two-seater only drives inside Tesla\u2019s service areas and can\u2019t earn money as a robotaxi yet."
+      "url": "https://finnhub.io/api/news?id=c4b800c6c734228ad77f09b8f4be253de6b87a8d13820895460ae8a36efdc64d",
+      "datetime": 1796769326,
+      "summary": "Key TakeawaysOn Dec. 8, Microsoft called for AI safety rules, including government tests of frontier models and customer checks by cloud providers, and its stock rose 4%."
     },
     {
-      "headline": "Waymo\u2019s Sensor Stack Is \u201can Albatross,\u201d Says Top VC Steve Jurvetson. That\u2019s a Warning for Alphabet",
+      "headline": "Anthropic Limits Claude's Ability to Crack Cryptography",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=803a279f48b8e012b75d6f59bdf523de9a68e05cd85ae099866303e8fb4285a8",
-      "datetime": 1796683387,
-      "summary": "Key TakeawaysFuture Ventures co-founder Steve Jurvetson said on 20VC that Waymo\u2019s sensor stack is \u201can albatross,\u201d as Waymo reportedly weighs a share sale at about $140 billion. If he\u2019s right, Alphabet pays for that cost through Waymo\u2019s losses as the fleet grows."
+      "url": "https://finnhub.io/api/news?id=2b64e22752c5451863f87c9fae45459e414c45f5c03f6c56e38f883fe4ec93d6",
+      "datetime": 1796768280,
+      "summary": "Anthropic (NASDAQ: $ANT) has updated its usage policy to prohibit customers from using its Claude AI models to deve..."
     },
     {
-      "headline": "Wall Street is sorting the AI trade by who can pay for it",
+      "headline": "\u201cDo You Really Need an iPhone Anymore?\u201d Asks M.G. Siegler. Apple Is Weighing an App Store for AI Agents",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=dc972c25a0afcb8b2b022e73f5f9838a37dca66eb2214c8ec9e37aadcc68c022",
-      "datetime": 1796682130,
-      "summary": "Microsoft, Amazon, Google and Meta held up today while CoreWeave, Oracle, Nebius and IREN sold off. Deirdre Bosa explains why that split is about to get wider. With the Fed set to hike again this week, the neoclouds that borrow billions to buy Nvidia chips before they have customers are getting squeezed: Bloomberg Intelligence just cut its 2027-2030 neocloud spending forecast by 40%, CoreWeave's b"
+      "url": "https://finnhub.io/api/news?id=f7d096809b49ce94152fca5cc55865199631e97734fd30ab99ab16e3880f63dd",
+      "datetime": 1796763937,
+      "summary": "Key TakeawaysBloomberg\u2019s Mark Gurman reported that Apple has discussed an app store for AI agents to protect an App Store business that brings in more than $20 billion a year. M."
     },
     {
-      "headline": "Why Cisco isn't worried about AI infrastructure spending: CEO explains",
+      "headline": "Intellicheck Appoints Former Google Privacy and Data Protection Executive Rob Leathern to Board of Directors",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=ab769bf3cf5a761e533123fbd5c4050a15b75c974b925fef9af8c97581671b6a",
-      "datetime": 1796681922,
-      "summary": "Cisco (CSCO) CEO Chuck Robbins sits down with Deirdre Bosa to share his thoughts on the neoclouds and whether capital is a worrisome bottleneck for the AI industry."
+      "url": "https://finnhub.io/api/news?id=3fb15d0a502468f3af6aa1a1a63d1238b87247eb680bbc754d6127ba7ec7bc5b",
+      "datetime": 1796763900,
+      "summary": "MELVILLE, N.Y., December 08, 2026--Intellicheck, Inc. (Nasdaq: IDN) (\"Intellicheck\" or the \"Company\"), an industry-leading identity company delivering proprietary on-demand digital and physical identification verification solutions, today announced the appointment of Rob Leathern to its Board of Directors, effective today."
     },
     {
-      "headline": "Chamath Palihapitiya\u2019s Biggest Lesson From Warren Buffett: Find Your Edge and Never Deviate",
+      "headline": "Optical Character Recognition (OCR) Market Forecast to Grow from $16.8 Billion (2025) to $56.8 Billion by 2032, Profiling ABBYY, Adobe, Google, IBM, Microsoft & Other Key Players",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=cbcbb2da7ba7ba2fa329081f1d7599ddd16e8cd80ac1108d9fae21e7dd64674c",
-      "datetime": 1796681278,
-      "summary": "A private lunch with Warren Buffett left Chamath Palihapitiya with one rule he still can't shake. It explains why Berkshire sat on a record cash pile, and why copying other investors may cost you more than you think."
+      "url": "https://finnhub.io/api/news?id=71571a0dc616bb859e517b091e6b83f0d037843129832b452ec11579e0e9bb76",
+      "datetime": 1796763660,
+      "summary": "AI-enabled document automation across banking, healthcare, government and logistics, together with cloud deployment and API integration, is driving growth, with software reaching $41.3 billion by 2032.Dublin, Dec. 08, 2026 (GLOBE NEWSWIRE) -- \"Optical Character Recognition - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. Global Optical Character Recogni"
     },
     {
-      "headline": "What Vance's call for stronger export controls could mean for open source AI",
+      "headline": "Machine Translation Market Forecast to Grow from $1.1 Billion (2025) to $2.5 Billion by 2032, Profiling Google, Microsoft, AWS, DeepL & Other Key Players",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=721a816a15ffb2de8c2d2099d21dbf1ada676c21ead22c7e608085a31541c1f2",
-      "datetime": 1796679654,
-      "summary": "US Vice President JD Vance has called on Congress to establish stronger export controls around AI semiconductor chips in response to Nvidia (NVDA) CEO Jensen Huang's series of testimonies last week. In the Loop Host Ejaaz Ahamadeen sits down with Deirdre Bosa to discuss what this signals about possible shifting tides in how the government views AI development."
+      "url": "https://finnhub.io/api/news?id=159cc6e50a40402acff9663dc2ddf74c25da2d0651e752b047a2d18f7c0c688b",
+      "datetime": 1796763600,
+      "summary": "Business globalization, growing volumes of multilingual digital content and advances in neural machine translation and real-time speech translation are driving adoption across e-commerce, customer service and media.Dublin, Dec. 08, 2026 (GLOBE NEWSWIRE) -- \"Machine Translation - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. Global Machine Translation M"
     }
   ],
   "filings": [
@@ -86,59 +86,59 @@
   "price": {
     "last": 283.98,
     "open": 286.35,
-    "prev_close": 281.75,
-    "move_day_pct": 0.79,
+    "prev_close": 281.53,
+    "move_day_pct": 0.87,
     "move_open_close_pct": -0.83,
-    "move_week_pct": -2.67
+    "move_week_pct": -2.6
   },
   "indicators": {
     "rsi14": {
-      "value": 46.3,
+      "value": 46.4,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -5.133,
-      "signal": -7.81,
-      "hist": 2.677,
-      "hist_prev": 2.928,
+      "macd": -5.112,
+      "signal": -7.8,
+      "hist": 2.689,
+      "hist_prev": 2.926,
       "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 299.87,
-      "lower": 265.36,
-      "mid": 282.62,
-      "pctb": 0.539,
+      "upper": 299.66,
+      "lower": 265.16,
+      "mid": 282.41,
+      "pctb": 0.546,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 7.57,
+      "value": 7.65,
       "read": "Just off its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -28.75,
+      "value": -28.69,
       "read": "29% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 333.16,
-      "pct": -14.76,
+      "ma200": 332.9,
+      "pct": -14.7,
       "read": "15% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 10.46,
-      "pct_of_price": 3.68,
+      "value": 10.47,
+      "pct_of_price": 3.69,
       "read": "Elevated volatility"
     },
     "rel_volume": {
-      "value": 0.6,
+      "value": 0.64,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 45.5,
+      "value": 45.7,
       "read": "Neutral money flow"
     }
   },
-  "low_52w": 264.0,
-  "high_52w": 398.54,
-  "ma50": 307.31,
-  "ma200": 333.16
+  "low_52w": 263.79,
+  "high_52w": 398.23,
+  "ma50": 307.08,
+  "ma200": 332.9
 }

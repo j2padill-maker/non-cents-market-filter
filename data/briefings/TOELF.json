@@ -2,7 +2,7 @@
   "ticker": "TOELF",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-07T16:52:53.837335-08:00",
+  "generated_at": "2026-12-08T18:07:28.199390-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,27 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "SoftBank Group Stocks Jump 7.52% as Tokyo's AI Trade Snaps Back",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=9dd00a730a1fd71fa76d92c5cb8f37c6010efa5c489bf000cb5f9ec760af19d4",
+      "datetime": 1796755549,
+      "summary": "SoftBank led the Nikkei back above 60,000 after an early slide, with its OpenAI stake now the dominant driver of the share price."
+    },
+    {
+      "headline": "Applied Materials Stocks Fall 2.97% as Export Bills Target China Equipment Sales",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=9b8c9a1e1d0da1f2079e19594934f08d985d7ae7e2d5e81cd5f7c7e60f321738",
+      "datetime": 1796754559,
+      "summary": "Lawmakers are pushing chip export-control measures into the defence package, with deposition and etch suppliers named among those exposed."
+    },
+    {
+      "headline": "Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=27627e554a36b93c20026ddc445b147f6f4e9015475f1e21f84ac6f068cfaf10",
+      "datetime": 1796706609,
+      "summary": "HONG KONG (AP) \u2014 Asian shares were mostly higher Tuesday after stocks fell on Wall Street as Nvidia and other artificial intelligence stocks dragged benchmarks lower. futures climbed and oil prices fell."
+    },
     {
       "headline": "These Undervalued Chip Equipment Makers Are a Buy, Analyst Says",
       "source": "Yahoo",
@@ -36,83 +57,69 @@
       "url": "https://finnhub.io/api/news?id=535223b16e929acddd7bc04e4d65265d2e23c7ba47a282b85c1005fab6708c38",
       "datetime": 1796275536,
       "summary": "HONG KONG (AP) \u2014 Asian shares were mostly higher Thursday, helped by buying of artificial intelligence -related stocks, after Wall Street closed mixed as the U. OpenAI investor SoftBank Group surged 9."
-    },
-    {
-      "headline": "Asian stocks mostly rise after a tech-led rebound on Wall Street",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=5a0488d552d90e8e37b2eb7a175368f651960bedeaa274282bbf2b818adace83",
-      "datetime": 1796185997,
-      "summary": "HONG KONG (AP) \u2014 Asian stocks were mostly higher Wednesday following a recovery for tech and AI stocks on Wall Street. futures were mixed and oil prices edged higher."
-    },
-    {
-      "headline": "Nvidia Fallout Raises China Retaliation Risk. Here\u2019s What to Monitor.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=eacc6bd78a64bd3bffe9671bd9474e2dfb9304bebde6494d3b452ae986e1a9aa",
-      "datetime": 1796152140,
-      "summary": "President Trump and Xi Jinping are expected to find a way to extend a truce that expires Jan. 10. But as Congress grills Nvidia\u2019s Jensen Huang, there\u2019s still a risk to the market."
     }
   ],
   "filings": [],
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-04",
+  "data_asof": "2026-12-08",
   "price": {
-    "last": 52.65,
-    "open": 52.33,
-    "prev_close": 57.93,
-    "move_day_pct": -9.11,
-    "move_open_close_pct": 0.61,
-    "move_week_pct": 3.24
+    "last": 53.2,
+    "open": 53.2,
+    "prev_close": 51.37,
+    "move_day_pct": 3.56,
+    "move_open_close_pct": 0.0,
+    "move_week_pct": -4.69
   },
   "indicators": {
     "rsi14": {
-      "value": 44.6,
+      "value": 46.0,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -2.064,
-      "signal": -2.786,
-      "hist": 0.722,
-      "hist_prev": 0.903,
+      "macd": -2.036,
+      "signal": -2.533,
+      "hist": 0.497,
+      "hist_prev": 0.514,
       "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 60.45,
-      "lower": 48.4,
-      "mid": 54.42,
-      "pctb": 0.353,
+      "upper": 60.03,
+      "lower": 48.14,
+      "mid": 54.09,
+      "pctb": 0.426,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 39.87,
-      "read": "40% above its 52-week low"
+      "value": 41.33,
+      "read": "41% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -45.05,
-      "read": "45% below its 52-week high"
+      "value": -44.48,
+      "read": "44% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 64.48,
-      "pct": -18.35,
-      "read": "18% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 64.45,
+      "pct": -17.46,
+      "read": "17% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 3.93,
-      "pct_of_price": 7.46,
+      "value": 3.65,
+      "pct_of_price": 6.86,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 1.41,
-      "read": "Above-average volume"
+      "value": 0.01,
+      "read": "Light \u2014 quiet trading"
     },
     "mfi14": {
-      "value": 56.2,
+      "value": 57.0,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 37.64,
   "high_52w": 95.82,
-  "ma50": 62.95,
-  "ma200": 64.48
+  "ma50": 62.23,
+  "ma200": 64.45
 }

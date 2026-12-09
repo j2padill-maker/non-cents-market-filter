@@ -2,7 +2,7 @@
   "ticker": "MDB",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-07T16:52:50.384936-08:00",
+  "generated_at": "2026-12-08T18:07:16.359801-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,27 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "MongoDB, Inc. (MDB) Presents at 55th Annual Nasdaq Investor Conference Transcript",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=b39a24b9c4a34d3fcd26e78e8973c736c176be43e3f12df714805bc854d2919a",
+      "datetime": 1796725514,
+      "summary": "MongoDB, Inc. (MDB) 55th Annual Nasdaq Investor Conference December 8, 2026 8:00 AM ESTCompany ParticipantsMichael Berry - CFO & Principal Financial..."
+    },
+    {
+      "headline": "The Zacks Analyst Blog Highlights CrowdStrike, Similarweb, Cellebrite, monday.com and MongoDB",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=66c96970edd8cc33708d3a30f4932e1b0d1d33eec4602b4552b2b570614644d4",
+      "datetime": 1796713980,
+      "summary": "CrowdStrike, Similarweb, Cellebrite, monday.com and MongoDB stand out as 2027 AI stock picks, backed by monetization potential and positive free cash flow."
+    },
+    {
+      "headline": "5 AI Stocks to Buy for 2027 as Investors Look for Real Profit Growth",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=60fc37e822362049f0c73bfb0576d7b676ede83f1841221176fa26436f618374",
+      "datetime": 1796663700,
+      "summary": "AI investing is shifting toward measurable financial returns. These five stocks offer promising monetization opportunities and sustainable profit growth potential."
+    },
     {
       "headline": "Snowflake Is Jumping After Earnings and Up 30% This Year. Can the Rally Keep Going?",
       "source": "Yahoo",
@@ -36,27 +57,6 @@
       "url": "https://finnhub.io/api/news?id=21b193780619c49078c6d2901a75fd7b69894112b545a7a14f956015ab69847d",
       "datetime": 1796635618,
       "summary": "Investing.com and Yahoo Finance LLC may earn commission or revenue on some items through the links below."
-    },
-    {
-      "headline": "The Zacks Analyst Blog Highlights CrowdStrike, MongoDB, Quanta, Vertiv, Celestica and Zscaler",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=ffb9cd37a8c733ad2343f4fc91c29c8b24008e0361d9af1ee1cca5de54e72fb8",
-      "datetime": 1796630220,
-      "summary": "CrowdStrike, MongoDB, Quanta, Vertiv, Celestica and Zscaler are included in this Analyst Blog."
-    },
-    {
-      "headline": "Our Pick Of The Best Growth Stocks In December 2026",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=00c4d21915bf2e6e017d08d89a66622f441125630f7555718227fe1590030db9",
-      "datetime": 1796479967,
-      "summary": "Central banks now warn that even a single day without functioning payment systems could threaten financial stability, and most still lack a solid backup plan. That vulnerability puts a premium on businesses that can grow earnings quickly while keeping their finances in decent shape. This article walks through three stocks from a high potential growth screener that fit that bill and explains why ea"
-    },
-    {
-      "headline": "BILL Expands BILL Travel With New Booking & Spending Control Features",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=48042f9308c80c155bff6edaf436cd6dcd26f82ce452b82bc2d44b4740b093bf",
-      "datetime": 1796403840,
-      "summary": "BILL expands its Travel platform with free booking, dynamic flight price limits, delegate reservations and real-time spending controls for SMBs."
     }
   ],
   "filings": [
@@ -85,10 +85,10 @@
   "data_asof": "2026-12-07",
   "price": {
     "last": 257.13,
-    "open": 257.54,
+    "open": 257.57,
     "prev_close": 260.09,
     "move_day_pct": -1.14,
-    "move_open_close_pct": -0.16,
+    "move_open_close_pct": -0.17,
     "move_week_pct": -21.58
   },
   "indicators": {

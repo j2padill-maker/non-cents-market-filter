@@ -2,7 +2,7 @@
   "ticker": "GNRC",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-07T16:52:57.700027-08:00",
+  "generated_at": "2026-12-08T18:07:33.287233-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,20 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "Home Energy Management Systems Market Forecast to Grow from $5.58 Billion (2026) to $19.62 Billion by 2036, Profiling Google, Resideo, Generac (ecobee), Schneider Electric & 11 Other Key Players",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=f83d6f8889c458b9f8167c1ce95428fe5fa185a341f0d5a982813724ca938b5c",
+      "datetime": 1796740920,
+      "summary": "Dynamic tariffs, home EV charging and virtual power plant programs drive demand, with smart electrical panels and software platforms set to grow fastest and Asia-Pacific leading regional growth.Dublin, Dec. 08, 2026 (GLOBE NEWSWIRE) -- \"Home Energy Management Systems Market - Global Forecast (2026-2036)\" has been added to ResearchAndMarkets.com's offering. Global Home Energy Management Systems Mar"
+    },
+    {
+      "headline": "Allient shares are trading higher after the company reported better-than-expected Q4 financial results.",
+      "source": "Benzinga",
+      "url": "https://finnhub.io/api/news?id=dd2675a89cb5fe1607650bee6114f8a14e3623cf4ea852fd6d065aac5f1807e1",
+      "datetime": 1796653946,
+      "summary": ""
+    },
     {
       "headline": "Tesla Says a New Tesla Plus Powerwall Gives \u201c2+ days of home backup.\u201d That Ties Car Sales to Tesla Energy",
       "source": "Yahoo",
@@ -36,13 +50,6 @@
       "url": "https://finnhub.io/api/news?id=0798e9bdc6040d407402b01af2e8a51a4f2d5a584bf0a9468c30d6837066356f",
       "datetime": 1796372702,
       "summary": "Generac and Eaton Corporation are crucial players in the U.S. data center build-out."
-    },
-    {
-      "headline": "INNIO Holding GmbH Shares Open For Trade At $31/Share; IPO Priced At $27/Share On 90M Shares",
-      "source": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=ff7a861ea7d329ed1a48fb37284bcc134d78e96a46f8a9832c033fd32cb802b2",
-      "datetime": 1796140111,
-      "summary": ""
     }
   ],
   "filings": [
@@ -68,63 +75,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-07",
+  "data_asof": "2026-12-08",
   "price": {
-    "last": 214.94,
-    "open": 220.0,
-    "prev_close": 227.56,
-    "move_day_pct": -5.55,
-    "move_open_close_pct": -2.3,
-    "move_week_pct": -2.07
+    "last": 212.68,
+    "open": 217.67,
+    "prev_close": 214.94,
+    "move_day_pct": -1.05,
+    "move_open_close_pct": -2.29,
+    "move_week_pct": -7.75
   },
   "indicators": {
     "rsi14": {
-      "value": 53.6,
+      "value": 52.3,
       "read": "Neutral"
     },
     "macd": {
-      "macd": 7.975,
-      "signal": 5.372,
-      "hist": 2.603,
-      "hist_prev": 4.045,
+      "macd": 7.084,
+      "signal": 5.714,
+      "hist": 1.37,
+      "hist_prev": 2.603,
       "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 238.06,
-      "lower": 172.74,
-      "mid": 205.4,
-      "pctb": 0.646,
+      "upper": 238.47,
+      "lower": 174.73,
+      "mid": 206.6,
+      "pctb": 0.595,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 57.62,
-      "read": "58% above its 52-week low"
+      "value": 55.96,
+      "read": "56% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -27.27,
-      "read": "27% below its 52-week high"
+      "value": -28.04,
+      "read": "28% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 220.41,
-      "pct": -2.48,
-      "read": "2% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 220.33,
+      "pct": -3.47,
+      "read": "3% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 12.19,
-      "pct_of_price": 5.67,
+      "value": 11.96,
+      "pct_of_price": 5.63,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.86,
+      "value": 0.57,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 71.5,
+      "value": 67.1,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 136.37,
   "high_52w": 295.54,
-  "ma50": 203.8,
-  "ma200": 220.41
+  "ma50": 203.94,
+  "ma200": 220.33
 }

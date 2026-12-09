@@ -2,7 +2,7 @@
   "ticker": "BOTZ",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-07T16:53:05.433786-08:00",
+  "generated_at": "2026-12-08T18:07:42.525772-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,20 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "Why Portfolio Resilience Matters As The AI Trade Evolves",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=b348585977b5508759538a09495d499b15cad99cc878f93702f24491149c67c2",
+      "datetime": 1796736000,
+      "summary": "Tighter liquidity, slowing earnings growth and uncertainty around end-user demand are putting pressure on the AI-driven market rally. TD Asset Management's Kevin Hebner discusses."
+    },
+    {
+      "headline": "2027 Investment Outlook: How AI, Bonds And Market Risks Are Changing Portfolios",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=a6feb6c162058ec4297de4d999ef910cddd87f182767de5b2044987513beb56e",
+      "datetime": 1796710380,
+      "summary": "We'll explore the forces shaping markets in the year ahead, how the investment story around AI is evolving, and what it all means for investors."
+    },
     {
       "headline": "What AI's Borrowing Boom Means For Bond Investors",
       "source": "SeekingAlpha",
@@ -43,20 +57,6 @@
       "url": "https://finnhub.io/api/news?id=ad4e626fdb499d1fb251f30ea2a002641e762a835d37b8cf43e2b996753cb145",
       "datetime": 1796652115,
       "summary": "The bull case for QQQ: its 13.9% pullback from the October 6 high creates value for growth, with AI revenue doubts and 2027 Fed hikes as risks."
-    },
-    {
-      "headline": "Weekly Commentary: Don't Believe A Word You Say",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=4989701e8fe1aecc981ef4ad17fceaca3f4fb07eb635b69558e9b43933cd5217",
-      "datetime": 1796637120,
-      "summary": "The S&P 500 was little changed (up 6.6% y-t-d), and the Dow was about unchanged (up 5.6%). The Utilities gained 1.4% (up 6.3%)."
-    },
-    {
-      "headline": "Stock By Stock: Returns Are Telling Company Stories Again",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=97fd9f216c0387163c7a41288dcda710236d7f1e477e812d5d02e77905fe2ab4",
-      "datetime": 1796595600,
-      "summary": "Market stress can quickly return rates, economic growth or geopolitics to center stage."
     }
   ],
   "filings": [],
@@ -66,10 +66,10 @@
   "data_asof": "2026-12-07",
   "price": {
     "last": 29.77,
-    "open": 29.97,
+    "open": 30.07,
     "prev_close": 30.39,
     "move_day_pct": -2.04,
-    "move_open_close_pct": -0.67,
+    "move_open_close_pct": -0.98,
     "move_week_pct": -4.58
   },
   "indicators": {
