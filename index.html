@@ -480,8 +480,8 @@ body {
 .screener-scroll-wrap {
   overflow-x: auto;
   overflow-y: auto;
-  /* Desktop: leave room for header + tabs + stats + filter row */
-  max-height: calc(100vh - 330px);
+  /* Table fills the screen below the 64px sticky header once you scroll down to it */
+  max-height: calc(100vh - 100px);
   min-height: 200px;
   position: relative;
   /* Force the scroll to happen INSIDE this box so sticky thead works on all devices */
@@ -1469,7 +1469,7 @@ button.rank-stat.on { background:rgba(255,255,255,0.04); }
 }
 @media(max-width:768px) {
   /* Stats stack 2-col so total height is taller — shrink the table viewport */
-  .screener-scroll-wrap { max-height: calc(100vh - 420px); }
+  .screener-scroll-wrap { max-height: calc(100vh - 100px); }
   .sector-grid { grid-template-columns:1fr; }
   .stats-bar { grid-template-columns:1fr 1fr; }
 }
@@ -1479,7 +1479,7 @@ button.rank-stat.on { background:rgba(255,255,255,0.04); }
   .main { padding:12px; }
   .stats-bar { grid-template-columns:1fr 1fr; gap:8px; }
   /* Tighter offset on small phones */
-  .screener-scroll-wrap { max-height: calc(100vh - 460px); }
+  .screener-scroll-wrap { max-height: calc(100vh - 90px); }
   .overreaction-hero { flex-direction:column; align-items:flex-start; }
   .search-input { width:200px; }
 }
@@ -4282,16 +4282,13 @@ function highlightFilterBtn(idx) {
 function setScreenerHeight() {
   const wrap = document.querySelector('#tab-screener .screener-scroll-wrap');
   if (!wrap) return;
-  const rect = wrap.getBoundingClientRect();
-  const available = window.innerHeight - rect.top - 16;
-  wrap.style.maxHeight = Math.max(available, 200) + 'px';
-  // Trim whatever still spills past the window (page padding below the table)
-  // so the whole page fits exactly and the browser drops the useless
-  // page-level scrollbar on this tab. The table keeps its own scrollbar.
-  const over = document.documentElement.scrollHeight - window.innerHeight;
-  if (over > 0 && available - over >= 200) {
-    wrap.style.maxHeight = (available - over) + 'px';
-  }
+  // Let the list fill the whole screen below the sticky header. The page keeps
+  // its own scrollbar: scroll the page down past the cards and the list takes
+  // over the full window, so many more rows show at a glance.
+  const hdr = document.querySelector('.header');
+  const hdrH = hdr ? hdr.getBoundingClientRect().height : 64;
+  const available = window.innerHeight - hdrH - 16;
+  wrap.style.maxHeight = Math.max(available, 300) + 'px';
 }
 window.addEventListener('resize', setScreenerHeight);
 
