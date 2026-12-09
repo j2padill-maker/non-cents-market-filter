@@ -343,6 +343,22 @@ body {
 .stat-value.red { color:var(--red); }
 .stat-value.yellow { color:var(--yellow); }
 
+/* Market indices row: same card look as the stats bar, always 3 across */
+.index-bar { grid-template-columns:repeat(3,1fr) !important; margin-bottom:12px; }
+.index-card { cursor:default; }
+.index-card .stat-value { color:var(--text); }
+.index-change { font-size:12px; font-weight:700; margin-top:6px; }
+.index-change.up { color:var(--green); }
+.index-change.down { color:var(--red); }
+.index-date { font-size:9px; color:var(--text3); letter-spacing:0.08em; margin-top:6px; }
+.index-date.stale { color:var(--yellow); }
+@media(max-width:600px) {
+  .index-bar { gap:6px; }
+  .index-card { padding:12px 8px 10px; }
+  .index-card .stat-value { font-size:16px; }
+  .index-change { font-size:10px; }
+}
+
 /* ═══════════════════════════════════════════
    TABLE WRAP
 ═══════════════════════════════════════════ */
@@ -1509,6 +1525,26 @@ button.rank-stat.on { background:rgba(255,255,255,0.04); }
 
 <!-- ═══════════ SCREENER ═══════════ -->
 <div id="tab-screener" class="panel active">
+  <div class="stats-bar index-bar" id="index-bar">
+    <div class="stat-card index-card">
+      <div class="stat-label">DOW JONES</div>
+      <div class="stat-value" id="idx-dji-val">—</div>
+      <div class="index-change" id="idx-dji-chg">&nbsp;</div>
+      <div class="index-date" id="idx-dji-date">&nbsp;</div>
+    </div>
+    <div class="stat-card index-card">
+      <div class="stat-label">S&amp;P 500</div>
+      <div class="stat-value" id="idx-gspc-val">—</div>
+      <div class="index-change" id="idx-gspc-chg">&nbsp;</div>
+      <div class="index-date" id="idx-gspc-date">&nbsp;</div>
+    </div>
+    <div class="stat-card index-card">
+      <div class="stat-label">NASDAQ</div>
+      <div class="stat-value" id="idx-ixic-val">—</div>
+      <div class="index-change" id="idx-ixic-chg">&nbsp;</div>
+      <div class="index-date" id="idx-ixic-date">&nbsp;</div>
+    </div>
+  </div>
   <div class="stats-bar">
     <div class="stat-card" onclick="statCardClick('all')">
       <div class="stat-label">STOCKS TRACKED</div>
@@ -3324,6 +3360,31 @@ function renderWatchlist(){
   el.innerHTML = html;
 }
 
+/* ─── MARKET INDICES (closing values from the daily run) ─── */
+function renderMarketIndices(list){
+  const ids={'^DJI':'dji','^GSPC':'gspc','^IXIC':'ixic'};
+  const today=new Date();
+  list.forEach(ix=>{
+    const k=ids[ix.symbol]; if(!k||ix.close==null) return;
+    document.getElementById('idx-'+k+'-val').textContent=
+      ix.close.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2});
+    const chg=document.getElementById('idx-'+k+'-chg');
+    if(ix.change!=null&&ix.change_pct!=null){
+      const up=ix.change>=0, sign=up?'+':'';
+      chg.textContent=(up?'▲ ':'▼ ')+sign+ix.change.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2})
+        +' ('+sign+ix.change_pct.toFixed(2)+'%)';
+      chg.className='index-change '+(up?'up':'down');
+    }
+    const dt=document.getElementById('idx-'+k+'-date');
+    if(ix.date){
+      const d=new Date(ix.date+'T12:00:00');
+      dt.textContent='CLOSE · '+d.toLocaleDateString(undefined,{month:'short',day:'numeric'}).toUpperCase();
+      // Older than 4 days means runs were missed (a long weekend is 3), so flag it.
+      dt.className='index-date'+((today-d)/864e5>4?' stale':'');
+    }
+  });
+}
+
 /* ─── DATA LOAD ─── */
 async function loadData(){
   try{
@@ -3351,6 +3412,7 @@ async function loadData(){
     // "Watchlist" is a personal bucket, not an industry — don't count it.
     const sectors=[...new Set(allStocks.map(s=>s.sector))].filter(x=>x!==WATCHLIST_SECTOR).length;
     // Animated counters via GSAP
+    renderMarketIndices(data.market_indices||[]);
     animateCounter(document.getElementById('stat-total'), allStocks.length);
     animateCounter(document.getElementById('stat-at-low'), atLow);
     animateCounter(document.getElementById('stat-near-low'), nearLow);

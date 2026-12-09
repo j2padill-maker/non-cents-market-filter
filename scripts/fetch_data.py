@@ -624,6 +624,48 @@ def trend_returns(closes):
     return out
 
 
+# ── Market indices strip (top of the Screener tab) ──────────────────────────
+# Real index levels, not ETFs. yfinance quotes Yahoo's ^ symbols directly.
+# The 4:30 PM run is after the 1:00 PM Pacific close, so the last row is that
+# day's final close; on a weekend/holiday it's simply the last session.
+MARKET_INDICES = [
+    ("^DJI",  "DOW JONES"),
+    ("^GSPC", "S&P 500"),
+    ("^IXIC", "NASDAQ"),
+]
+
+
+def fetch_market_indices():
+    """Last close, change and % change for each index. Never raises: a failure
+    here must not cost the whole run, the strip just shows dashes."""
+    out = []
+    try:
+        import yfinance as yf
+    except Exception as e:
+        print(f"  ⚠ yfinance unavailable for indices ({e})")
+        return out
+    for sym, label in MARKET_INDICES:
+        try:
+            hist = yf.Ticker(sym).history(period="7d", auto_adjust=False)
+            hist = hist.dropna(subset=["Close"])
+            if len(hist) < 2:
+                print(f"  ⚠ not enough history for {sym}")
+                continue
+            last, prev = float(hist["Close"].iloc[-1]), float(hist["Close"].iloc[-2])
+            out.append({
+                "symbol": sym,
+                "label": label,
+                "close": round(last, 2),
+                "change": round(last - prev, 2),
+                "change_pct": round((last / prev - 1) * 100, 2) if prev else None,
+                "date": hist.index[-1].strftime("%Y-%m-%d"),
+            })
+            print(f"  {label}: {last:,.2f} ({(last / prev - 1) * 100:+.2f}%)")
+        except Exception as e:
+            print(f"  ⚠ index {sym} failed ({e})")
+    return out
+
+
 def compute_rsi(closes, period=14):
     if not closes or len(closes) < period + 1:
         return None
@@ -1254,9 +1296,13 @@ def main():
         else:
             print(f"  ⚠ no data for {b}")
 
+    print("\nMarket indices (Dow, S&P 500, Nasdaq)...")
+    market_indices = fetch_market_indices()
+
     os.makedirs("data", exist_ok=True)
     cache = {
         "benchmarks": benchmarks,
+        "market_indices": market_indices,
         "generated": datetime.now(ZoneInfo("America/Los_Angeles")).isoformat(),
         "count": len(results),
         "stocks": results,
