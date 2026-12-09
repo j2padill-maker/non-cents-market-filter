@@ -350,12 +350,17 @@ body {
 .index-change { font-size:12px; font-weight:700; margin-top:6px; }
 .index-change.up { color:var(--green); }
 .index-change.down { color:var(--red); }
+.index-card .stat-label { font-weight:800; font-size:12px; letter-spacing:0.12em; }
+.index-card .stat-label.idx-dow    { color:#4a9eff; text-shadow:0 0 10px rgba(74,158,255,0.35); }
+.index-card .stat-label.idx-sp     { color:var(--yellow); text-shadow:0 0 10px rgba(255,204,0,0.35); }
+.index-card .stat-label.idx-nasdaq { color:var(--green); text-shadow:0 0 10px rgba(0,255,157,0.35); }
 .index-date { font-size:9px; color:var(--text3); letter-spacing:0.08em; margin-top:6px; }
 .index-date.stale { color:var(--yellow); }
 @media(max-width:600px) {
   .index-bar { gap:6px; }
   .index-card { padding:12px 8px 10px; }
   .index-card .stat-value { font-size:16px; }
+  .index-card .stat-label { font-size:10px; letter-spacing:0.08em; }
   .index-change { font-size:10px; }
 }
 
@@ -1527,19 +1532,19 @@ button.rank-stat.on { background:rgba(255,255,255,0.04); }
 <div id="tab-screener" class="panel active">
   <div class="stats-bar index-bar" id="index-bar">
     <div class="stat-card index-card">
-      <div class="stat-label">DOW JONES</div>
+      <div class="stat-label idx-dow">DOW JONES</div>
       <div class="stat-value" id="idx-dji-val">—</div>
       <div class="index-change" id="idx-dji-chg">&nbsp;</div>
       <div class="index-date" id="idx-dji-date">&nbsp;</div>
     </div>
     <div class="stat-card index-card">
-      <div class="stat-label">S&amp;P 500</div>
+      <div class="stat-label idx-sp">S&amp;P 500</div>
       <div class="stat-value" id="idx-gspc-val">—</div>
       <div class="index-change" id="idx-gspc-chg">&nbsp;</div>
       <div class="index-date" id="idx-gspc-date">&nbsp;</div>
     </div>
     <div class="stat-card index-card">
-      <div class="stat-label">NASDAQ</div>
+      <div class="stat-label idx-nasdaq">NASDAQ</div>
       <div class="stat-value" id="idx-ixic-val">—</div>
       <div class="index-change" id="idx-ixic-chg">&nbsp;</div>
       <div class="index-date" id="idx-ixic-date">&nbsp;</div>
