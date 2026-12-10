@@ -2,7 +2,7 @@
   "ticker": "ISRG",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-09T10:29:12.364511-08:00",
+  "generated_at": "2026-12-09T16:49:36.847114-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,20 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "Intuitive Surgical, Inc. (ISRG) Stock Sinks As Market Gains: What You Should Know",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=b06e4cce7d2ae2da54f46d5c0437ada5f14df958441da1a101f8909c99fe58f8",
+      "datetime": 1796853001,
+      "summary": "In the most recent trading session, Intuitive Surgical, Inc. (ISRG) closed at $412.63, indicating a -2.49% shift from the previous trading day."
+    },
+    {
+      "headline": "S&P 500 Top Movers: Synopsys and Micron Lead Dec. 9 Gains, Okta and Adobe Fall",
+      "source": "ChartMill",
+      "url": "https://finnhub.io/api/news?id=6d0c625b80e4e188b51e5da6a150b8cd31b5da194e0648e7431c0b78ca54cc47",
+      "datetime": 1796846773,
+      "summary": "S&P 500 top movers for Dec. 9, 2026: Synopsys and Micron led gains up to 8.73%, while Okta and Adobe paced losses down to 5.95% in the US session."
+    },
     {
       "headline": "AI in Operating Room Market Forecast to Grow from $1.9 Billion (2025) to $8.89 Billion by 2031, Profiling Intuitive Surgical, Medtronic, Stryker & 22 Other Key Players",
       "source": "Yahoo",
@@ -43,20 +57,6 @@
       "url": "https://finnhub.io/api/news?id=7cee435674c4cc23e710959eab9cda3e8f5bdb6c86eb6ac04062d1b9c20fe8df",
       "datetime": 1796818936,
       "summary": "Intuitive Surgical, the maker of the da Vinci surgical robot, plans to lower what hospitals pay for some of its instruments starting in the first half of 2027. Instruments bring in most of the company's sales, so cutting their price makes the coming year harder to call for the stock. So how far could Intuitive Surgical shares move on you between now and the end of 2027."
-    },
-    {
-      "headline": "Should You Buy This Robotics and Automation Stocks Popular Among Hedge Funds Heading into 2027?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=d5aa3551a26d3856206e979ba7394677f224d64e61e252c2b6a114073b767982",
-      "datetime": 1796775912,
-      "summary": "We just published the list of the 10 Most Popular Robotics and Automation Stocks Among Hedge Funds Heading into 2027, and Intuitive Surgical, Inc. (NASDAQ:ISRG) ranked 9th on this list. Leopold Aschenbrenner, founder of artificial intelligence-focused investment firm Situational Awareness LP, believes robotics could be approaching a major technological breakthrough in 2027. In his firm\u2019s third-qua"
-    },
-    {
-      "headline": "Inside J&J\u2019s Investor Day: Growing Pains, Robots, and a $100 Billion Pharma Business",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=d325e0a8a09c9715847c930216af51796304b9b276cbbed8a2796c537d32ce6a",
-      "datetime": 1796761260,
-      "summary": "Johnson & Johnson targets $100 billion in pharmaceutical sales by 2032, while deal dilution and talc settlement costs weigh on its near-term profit outlook."
     }
   ],
   "filings": [
@@ -84,61 +84,61 @@
   "status": "ok",
   "data_asof": "2026-12-09",
   "price": {
-    "last": 421.82,
+    "last": 412.63,
     "open": 424.06,
     "prev_close": 423.17,
-    "move_day_pct": -0.32,
-    "move_open_close_pct": -0.53,
-    "move_week_pct": 0.32
+    "move_day_pct": -2.49,
+    "move_open_close_pct": -2.7,
+    "move_week_pct": -1.87
   },
   "indicators": {
     "rsi14": {
-      "value": 47.2,
+      "value": 43.0,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -3.396,
-      "signal": -2.836,
-      "hist": -0.56,
+      "macd": -4.129,
+      "signal": -2.983,
+      "hist": -1.146,
       "hist_prev": -0.826,
-      "read": "Bearish \u2014 MACD below signal"
+      "read": "Bearish \u2014 MACD below signal, momentum building to the downside"
     },
     "bollinger_pctb": {
-      "upper": 448.87,
-      "lower": 401.86,
-      "mid": 425.37,
-      "pctb": 0.425,
+      "upper": 449.03,
+      "lower": 400.79,
+      "mid": 424.91,
+      "pctb": 0.245,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 27.05,
-      "read": "27% above its 52-week low"
+      "value": 24.28,
+      "read": "24% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -28.85,
-      "read": "29% below its 52-week high"
+      "value": -30.4,
+      "read": "30% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 423.48,
-      "pct": -0.39,
-      "read": "0% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 423.43,
+      "pct": -2.55,
+      "read": "3% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 13.0,
-      "pct_of_price": 3.08,
+      "value": 13.86,
+      "pct_of_price": 3.36,
       "read": "Elevated volatility"
     },
     "rel_volume": {
-      "value": 0.23,
-      "read": "Light \u2014 quiet trading"
+      "value": 1.01,
+      "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 43.5,
+      "value": 40.8,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 332.02,
   "high_52w": 592.85,
-  "ma50": 430.13,
-  "ma200": 423.48
+  "ma50": 429.94,
+  "ma200": 423.43
 }

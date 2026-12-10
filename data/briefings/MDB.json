@@ -2,7 +2,7 @@
   "ticker": "MDB",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-09T10:28:47.627118-08:00",
+  "generated_at": "2026-12-09T16:49:23.062090-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,20 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "Snowflake CEO: \u201cThe Value Builds Up in the Data Layer,\u201d Not the Model. Its Margins Have to Prove It",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=f3c6143817872be160889f71f0add49c196df28a2df31e2673d42ec4ce335380",
+      "datetime": 1796830610,
+      "summary": "Key TakeawaysSnowflake CEO Sridhar Ramaswamy argues that the value of AI builds up with whoever holds a company\u2019s data, which is Snowflake\u2019s business. Snowflake\u2019s product revenue grew 45% last quarter, but its non-GAAP product gross margin fell to 72."
+    },
+    {
+      "headline": "MongoDB's Atlas Growth Holds Strong: Can the Momentum Continue?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=939d3018a5b49e985b6155ca68592b521b05bf8189329637fa452045f81893bb",
+      "datetime": 1796828700,
+      "summary": "MDB's Atlas grows 29% for a sixth straight quarter, fueled by enterprise demand, broader feature use and AI workloads despite spending and cost headwinds."
+    },
     {
       "headline": "MongoDB, Inc. (MDB) Presents at 55th Annual Nasdaq Investor Conference Transcript",
       "source": "SeekingAlpha",
@@ -43,20 +57,6 @@
       "url": "https://finnhub.io/api/news?id=8e111bf0b983d83e89581d7907fc61a48ae066e175e5e9f54f964e74921a4df3",
       "datetime": 1796645834,
       "summary": "Snowflake's revenue growth is speeding up and Microsoft and Oracle are lining up behind it, yet an earnings miss, thinner margins, and a history of post-report fades keep the bears circling. Which side has the stronger case?"
-    },
-    {
-      "headline": "MongoDB Bets on Enterprise Growth and AI as Atlas Hits $2.5 Billion Scale",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=035cd425de77ba7b704a4bc5a75f38a9a7017153185ee6cbe30dfbae434589ec",
-      "datetime": 1796645578,
-      "summary": "MongoDB (NASDAQ:MDB) is relying on enterprise customers to sustain growth in its Atlas cloud database business, while investing in artificial intelligence tools, application modernization and analytics, executives said at a company news event. Atlas grew 29% in the third quarter, matching its secon"
-    },
-    {
-      "headline": "AI Database Hype Met Reality This Week as MongoDB Dropped 19%",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=21b193780619c49078c6d2901a75fd7b69894112b545a7a14f956015ab69847d",
-      "datetime": 1796635618,
-      "summary": "Investing.com and Yahoo Finance LLC may earn commission or revenue on some items through the links below."
     }
   ],
   "filings": [
@@ -84,61 +84,61 @@
   "status": "ok",
   "data_asof": "2026-12-09",
   "price": {
-    "last": 270.29,
+    "last": 270.65,
     "open": 264.54,
     "prev_close": 268.58,
-    "move_day_pct": 0.64,
-    "move_open_close_pct": 2.17,
-    "move_week_pct": -0.22
+    "move_day_pct": 0.77,
+    "move_open_close_pct": 2.31,
+    "move_week_pct": -0.08
   },
   "indicators": {
     "rsi14": {
-      "value": 38.2,
+      "value": 38.3,
       "read": "Oversold"
     },
     "macd": {
-      "macd": -20.193,
-      "signal": -17.223,
-      "hist": -2.97,
+      "macd": -20.165,
+      "signal": -17.218,
+      "hist": -2.947,
       "hist_prev": -3.812,
       "read": "Bearish \u2014 MACD below signal"
     },
     "bollinger_pctb": {
-      "upper": 356.58,
-      "lower": 245.72,
-      "mid": 301.15,
-      "pctb": 0.222,
+      "upper": 356.56,
+      "lower": 245.78,
+      "mid": 301.17,
+      "pctb": 0.225,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 19.62,
+      "value": 19.78,
       "read": "20% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -42.77,
+      "value": -42.69,
       "read": "43% below its 52-week high"
     },
     "price_vs_ma200": {
       "ma200": 329.55,
-      "pct": -17.98,
+      "pct": -17.87,
       "read": "18% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
       "value": 19.9,
-      "pct_of_price": 7.36,
+      "pct_of_price": 7.35,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.6,
+      "value": 1.08,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 32.8,
+      "value": 34.4,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 225.95,
   "high_52w": 472.29,
-  "ma50": 335.13,
+  "ma50": 335.14,
   "ma200": 329.55
 }

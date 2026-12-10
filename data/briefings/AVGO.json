@@ -2,7 +2,7 @@
   "ticker": "AVGO",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-09T10:29:31.259771-08:00",
+  "generated_at": "2026-12-09T16:49:45.161610-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,49 +17,55 @@
   ],
   "news": [
     {
-      "headline": "Prediction: This Stock Could Be the Next Broadcom",
+      "headline": "Broadcom Inc. Q4 2026 Earnings Call: Recap of $AVGO Earnings, Stock Forecast",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=076b693cf8d4f0bbb4e800f3bb3cc0a6bcaac739227a612fd42245391f131172",
-      "datetime": 1796837592,
-      "summary": "Marvell is copying Broadcom's playbook, yet its shares have lost more than half their value from the peak. A big acquisition and a CEO remark rattled investors, so does the discount hide an opportunity or a trap?"
+      "url": "https://finnhub.io/api/news?id=fd0a315563b9090eebe268460c1a81bc29de6123fbd3c122edb281a463220380",
+      "datetime": 1796858980,
+      "summary": "Broadcom\u2019s XPU business is growing rapidly as investors diversify away from Nvidia, with high expectations for 2027 and 2028."
     },
     {
-      "headline": "Nvidia, Micron, Broadcom, Coinbase, AeroVironment, and More Stocks That Explain Today\u2019s Market",
+      "headline": "Meet My Top 5 AI Stocks for 2027",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=d65a0b6ca0fd4352bba82543927e49de6b345ad708e6f7510076c6ec02b87d64",
-      "datetime": 1796836140,
-      "summary": "Nvidia rises ahead of the company\u2019s deadline to file its 10-Q."
+      "url": "https://finnhub.io/api/news?id=ac84fb4e59a419236589d77afc73c36a750a11e33384d25f7f8768cc60bedcfe",
+      "datetime": 1796858882,
+      "summary": "AI stocks sold off to end 2026; they could thrive next year."
     },
     {
-      "headline": "A 60-Year-Old Who Bought 1,000 Marvell Shares at $92 Just Watched It Rise 3% After CEO Matt Murphy Defended the Lumentum Deal to Jim Cramer. Here\u2019s How Much His Gain Has Grown",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=f36cc3dd1de0130276fff05e303c037ad7431d7a7d248dd431a450d8b41e49a1",
-      "datetime": 1796831816,
-      "summary": "Marvell's CEO went on Mad Money to sell a blockbuster acquisition after a brutal post-earnings slide. His profit math is bold, but the risks buried in the filing could decide whether this rally survives."
+      "headline": "Broadcom (NASDAQ:AVGO) Rises After In-Line Q4, Solid Q1 Guidance, and $20B Buyback",
+      "source": "ChartMill",
+      "url": "https://finnhub.io/api/news?id=b319eacc8ce88678d47354731f9b18c80d3fdd8546a7993f7d3dff9808e1b979",
+      "datetime": 1796857268,
+      "summary": "Broadcom's in-line Q4, upbeat Q1 guidance, 11% dividend hike and $20B buyback lifted shares after hours as AI chip revenue more than tripled."
     },
     {
-      "headline": "Dan Ives: Nvidia Is \u201cTwo to Three Years Ahead of Any Other Chip.\u201d The Stock Says Otherwise",
+      "headline": "Why Broadcom's Record Quarter Leaves Its $115 Billion AI Target in Question",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=189c28bc90216684cd2e2ff03dc4fa4c9ba17c6649997204880cae6953840ca9",
-      "datetime": 1796831514,
-      "summary": "Key TakeawaysDan Ives says Nvidia is \u201ctwo to three years ahead of any other chip in the world,\u201d yet it trades at 9. 0x forward earnings, against a five-year average of 35x."
+      "url": "https://finnhub.io/api/news?id=bdf386c5b3da7e3f4100f9eefd0816a4ebbf89918bc9355f0fe5bde0b2a38fba",
+      "datetime": 1796857200,
+      "summary": "Broadcom AI chip sales hit a record $22.3 billion, but its earnings release left the $115 billion 2027 target open."
     },
     {
-      "headline": "Big Tech Can\u2019t Quit Broadcom\u2014It\u2019s Paying $100 Billion to Stay Locked In",
+      "headline": "Broadcom surges as AI chip growth drives stronger-than-expected outlook",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=dc384c8c5daddabee9407a7039022eb3924ac829052d7c9ba0f00cba1391da50",
-      "datetime": 1796831111,
-      "summary": "Broadcom's stock has slid over the past year while the world's biggest AI spenders keep signing multiyear contracts with it. One investor keeps buying ahead of earnings, but a hidden financing risk could still turn the story."
+      "url": "https://finnhub.io/api/news?id=dae217ffe265c89ec8c7ffcbcd459edacc46d8c0756f3f51b9a29f6691ac2932",
+      "datetime": 1796853140,
+      "summary": "Investing.com -- Broadcom (NASDAQ:AVGO) stock rose 2.85% after-hours Wednesday after the semiconductor company reported fourth-quarter fiscal 2026 results that topped analyst expectations and issued first-quarter revenue guidance well above consensus, supported by accelerating demand for AI chips."
     },
     {
-      "headline": "Broadcom earnings, Micron's stock buyback, the Fed, & Nvidia: Key stories to watch",
+      "headline": "Broadcom Tops Q4 Targets, Continues Quickening Growth Streak",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=2b924e938988d7ee87d91aeacf1596398d360e2ee9ecda1c5ad8e208d75d10b3",
-      "datetime": 1796830805,
-      "summary": "It's a big day for Wall Street, with the Federal Reserve's policy decision on deck, Nvidia's (NVDA) 10-Q filing deadline looming, Broadcom's (AVGO) quarterly earnings release, and Micron's (MU) $130 billion stock buyback authorization. Yahoo Finance Executive Editor Brian Sozzi takes a closer look."
+      "url": "https://finnhub.io/api/news?id=da79c28d496a74fbc8fbe834c25eb8bee4533dc43901ce032d3effb9f6450a21",
+      "datetime": 1796853056,
+      "summary": "Broadcom handily beat Wall Street's targets for its fiscal fourth quarter and guided above views for the current period. Broadcom stock rose."
     }
   ],
   "filings": [
+    {
+      "form": "8-K",
+      "title": "Material event (8-K)",
+      "date": "2026-12-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm"
+    },
     {
       "form": "8-K",
       "title": "Material event (8-K)",
@@ -71,12 +77,6 @@
       "title": "Quarterly report (10-Q)",
       "date": "2026-09-10",
       "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm"
-    },
-    {
-      "form": "8-K",
-      "title": "Material event (8-K)",
-      "date": "2026-09-02",
-      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000076/avgo-20260902.htm"
     }
   ],
   "script_text": null,
@@ -84,61 +84,61 @@
   "status": "ok",
   "data_asof": "2026-12-09",
   "price": {
-    "last": 313.55,
+    "last": 316.37,
     "open": 311.21,
     "prev_close": 312.04,
-    "move_day_pct": 0.49,
-    "move_open_close_pct": 0.75,
-    "move_week_pct": -7.88
+    "move_day_pct": 1.39,
+    "move_open_close_pct": 1.66,
+    "move_week_pct": -7.05
   },
   "indicators": {
     "rsi14": {
-      "value": 45.2,
+      "value": 46.2,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -4.78,
-      "signal": -4.019,
-      "hist": -0.76,
+      "macd": -4.555,
+      "signal": -3.974,
+      "hist": -0.581,
       "hist_prev": -0.515,
       "read": "Bearish \u2014 MACD below signal, momentum building to the downside"
     },
     "bollinger_pctb": {
-      "upper": 366.36,
-      "lower": 290.45,
-      "mid": 328.41,
-      "pctb": 0.304,
+      "upper": 366.3,
+      "lower": 290.79,
+      "mid": 328.55,
+      "pctb": 0.339,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 7.55,
+      "value": 8.52,
       "read": "Just off its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -34.67,
-      "read": "35% below its 52-week high"
+      "value": -34.08,
+      "read": "34% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 366.16,
-      "pct": -14.37,
+      "ma200": 366.17,
+      "pct": -13.6,
       "read": "14% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 17.27,
-      "pct_of_price": 5.51,
+      "value": 17.58,
+      "pct_of_price": 5.56,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.35,
-      "read": "Light \u2014 quiet trading"
+      "value": 1.15,
+      "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 46.0,
+      "value": 49.1,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 291.53,
   "high_52w": 479.94,
-  "ma50": 334.97,
-  "ma200": 366.16
+  "ma50": 335.03,
+  "ma200": 366.17
 }

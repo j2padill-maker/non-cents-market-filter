@@ -2,7 +2,7 @@
   "ticker": "TER",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-09T10:29:18.187687-08:00",
+  "generated_at": "2026-12-09T16:49:39.629453-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -84,61 +84,61 @@
   "status": "ok",
   "data_asof": "2026-12-09",
   "price": {
-    "last": 223.23,
+    "last": 228.66,
     "open": 219.49,
     "prev_close": 221.44,
-    "move_day_pct": 0.81,
-    "move_open_close_pct": 1.71,
-    "move_week_pct": -7.37
+    "move_day_pct": 3.26,
+    "move_open_close_pct": 4.18,
+    "move_week_pct": -5.12
   },
   "indicators": {
     "rsi14": {
-      "value": 41.8,
+      "value": 43.6,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -15.095,
-      "signal": -18.658,
-      "hist": 3.562,
+      "macd": -14.662,
+      "signal": -18.571,
+      "hist": 3.909,
       "hist_prev": 4.11,
       "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
       "upper": 266.04,
-      "lower": 201.61,
-      "mid": 233.82,
-      "pctb": 0.336,
+      "lower": 202.15,
+      "mid": 234.1,
+      "pctb": 0.415,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 20.75,
-      "read": "21% above its 52-week low"
+      "value": 23.68,
+      "read": "24% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -53.82,
-      "read": "54% below its 52-week high"
+      "value": -52.69,
+      "read": "53% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 343.95,
-      "pct": -35.1,
-      "read": "35% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 343.98,
+      "pct": -33.53,
+      "read": "34% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 19.04,
-      "pct_of_price": 8.53,
+      "value": 19.32,
+      "pct_of_price": 8.45,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.19,
-      "read": "Light \u2014 quiet trading"
+      "value": 0.53,
+      "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 42.7,
+      "value": 44.4,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 184.87,
   "high_52w": 483.35,
-  "ma50": 293.42,
-  "ma200": 343.95
+  "ma50": 293.53,
+  "ma200": 343.98
 }

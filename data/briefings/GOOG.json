@@ -2,7 +2,7 @@
   "ticker": "GOOG",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-09T10:29:44.510553-08:00",
+  "generated_at": "2026-12-09T16:49:51.132434-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,46 +17,46 @@
   ],
   "news": [
     {
-      "headline": "Stock Market Today: Nasdaq Leads Charge As Fed Decision, Warsh Comments Loom; AI Stock Surges (Live Coverage)",
+      "headline": "Why Bitcoin Is Gaining Again",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=b032fd067dcdbb0c6544f600b9d2a7e935f746dd69ad9ef737650d1b9736991a",
-      "datetime": 1796838602,
-      "summary": "The Dow Jones index wavers Wednesday ahead of the Fed's rate decision and Warsh's comments. Nvidia's 10-Q report is due today."
+      "url": "https://finnhub.io/api/news?id=d4c920e014f79229614ad263bb52c084e3a90afd931f2ed03de13fe09bbef598",
+      "datetime": 1796858882,
+      "summary": "A new Google paper says future quantum computers could crack a bitcoin key in about 21 seconds. Bitcoin rallied anyway."
     },
     {
-      "headline": "Veteran Economist Drops Surprising Verdict on Nvidia Stock",
+      "headline": "Why Broadcom's Record Quarter Leaves Its $115 Billion AI Target in Question",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=5d41c97eae9c8aab396f2316a07c02a65bddd1060d6accf9a65e7a190afc8a5d",
-      "datetime": 1796836700,
-      "summary": "Wall Street could be overlooking an important competitive shift."
+      "url": "https://finnhub.io/api/news?id=bdf386c5b3da7e3f4100f9eefd0816a4ebbf89918bc9355f0fe5bde0b2a38fba",
+      "datetime": 1796857200,
+      "summary": "Broadcom AI chip sales hit a record $22.3 billion, but its earnings release left the $115 billion 2027 target open."
     },
     {
-      "headline": "Google's Quantum Computing Bet Just Took a Commercial Turn",
+      "headline": "Billionaire Seth Klarman Trusts This Stock: Should You Buy?",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=8af83f199d79c6d613d45a93dfb77a2150d83e67c1af8fc844b35041bd991c47",
-      "datetime": 1796836638,
-      "summary": "A costly technology bet is finally showing commercial promise."
+      "url": "https://finnhub.io/api/news?id=949de98c41b156b9a81c5ecfe2588333fe542862fed59f8de439d12faec6752c",
+      "datetime": 1796857123,
+      "summary": "We just published the list of the 77% Conviction: The 10 Stocks Billionaire Seth Klarman Trusts With Nearly His Entire 13F Portfolio and Alphabet Inc. (NASDAQ:GOOG) ranked 6th on this list. Seth Klarman has spent more than four decades looking for opportunities where other investors see little value. The billionaire co-founded Baupost Group in 1982 [\u2026]"
     },
     {
-      "headline": "The AI Boom Could Face a Fed Problem",
+      "headline": "Is Alphabet Inc. (GOOGL) One of the Best AI Investments to Buy for 2027?",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=7b9694e6763ef98f54aed9e4078b63edd4c15b291b30cd2f446e8be6dc3632bd",
-      "datetime": 1796836370,
-      "summary": "Higher rates spell trouble for Big Tech."
+      "url": "https://finnhub.io/api/news?id=2c85072cffc6c6d6075419bcb4f79a20d060fa082c4024eafaa71849f1716372",
+      "datetime": 1796856532,
+      "summary": "Alphabet Inc. (NASDAQ:GOOGL) is placed seventh on our list of What Is Billionaire Richard Chilton Buying? His 10 Biggest Stock Holdings. Richard Chilton, the billionaire founder and CEO of Chilton Investment Company, has built his reputation over more than three decades on disciplined, fundamental value investing. Since launching his firm in 1992 with just $5 [\u2026]"
     },
     {
-      "headline": "Google Quantum Computing Push Advances With MIT Deal. IBM On Deck.",
+      "headline": "ADBE Stock Drops 8% After-Hours As Sales Outlook Lags Expectations Amid Rising AI Rivals; Customers Want \u2018Best Of Both Worlds,\u2019 CEO Says",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=32d5921a118237b7158d1d6f8ac54a3db5c02f735065ff46c252b2b41e0eb8e8",
-      "datetime": 1796836198,
-      "summary": "MIT will install a Google quantum computer in a lab next year. Quantum computing has been viewed as a catalyst for Google stock."
+      "url": "https://finnhub.io/api/news?id=ea5cd7809e899953a6011720f2d84eb5fd4a734bd48e5384b7dd13ba36fcf90d",
+      "datetime": 1796855812,
+      "summary": "New CEO Anil Chakravarthy takes the reins amid mounting pressure from generative AI competitors."
     },
     {
-      "headline": "Google\u2019s 21-second Bitcoin hack warning comes with a catch",
+      "headline": "Salesforce (CRM) Unveiled Geminiforce For AI Workflows Across Enterprise Apps",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=8ec93acd3449fd6aa4ca2778a52d32a4b06507348f5b547be728730953fd0156",
-      "datetime": 1796835691,
-      "summary": "Google\u2019s latest findings add urgency to Bitcoin\u2019s post-quantum transition."
+      "url": "https://finnhub.io/api/news?id=b2009447d5157b2e56ab6073e6804d5ce1c1657a5d7640b2755f889cd6af1ce5",
+      "datetime": 1796854369,
+      "summary": "Salesforce (NYSE:CRM) and Google Cloud announced a new Geminiforce partnership integrating Gemini AI agents with Salesforce, Slack, and Tableau. The collaboration is designed to let workers trigger Salesforce sales and workflow actions directly inside Google Workspace using live CRM data. KPMG joined as a launch partner, contributing real world use cases and design feedback for Geminiforce in ente"
     }
   ],
   "filings": [
@@ -84,61 +84,61 @@
   "status": "ok",
   "data_asof": "2026-12-09",
   "price": {
-    "last": 277.88,
+    "last": 278.59,
     "open": 280.18,
     "prev_close": 280.06,
-    "move_day_pct": -0.78,
-    "move_open_close_pct": -0.82,
-    "move_week_pct": -3.6
+    "move_day_pct": -0.52,
+    "move_open_close_pct": -0.57,
+    "move_week_pct": -3.36
   },
   "indicators": {
     "rsi14": {
-      "value": 42.9,
+      "value": 43.3,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -5.074,
-      "signal": -6.811,
-      "hist": 1.737,
+      "macd": -5.017,
+      "signal": -6.8,
+      "hist": 1.782,
       "hist_prev": 2.22,
       "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
       "upper": 299.04,
-      "lower": 264.53,
-      "mid": 281.78,
-      "pctb": 0.387,
+      "lower": 264.59,
+      "mid": 281.82,
+      "pctb": 0.406,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 5.34,
+      "value": 5.61,
       "read": "Just off its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -30.22,
+      "value": -30.04,
       "read": "30% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 332.58,
-      "pct": -16.45,
+      "ma200": 332.59,
+      "pct": -16.24,
       "read": "16% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 9.8,
-      "pct_of_price": 3.53,
+      "value": 9.93,
+      "pct_of_price": 3.56,
       "read": "Elevated volatility"
     },
     "rel_volume": {
-      "value": 0.35,
-      "read": "Light \u2014 quiet trading"
+      "value": 0.66,
+      "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 41.2,
+      "value": 40.1,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 263.79,
   "high_52w": 398.23,
-  "ma50": 304.72,
-  "ma200": 332.58
+  "ma50": 304.73,
+  "ma200": 332.59
 }

@@ -2,7 +2,7 @@
   "ticker": "TPL",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-09T10:29:38.642967-08:00",
+  "generated_at": "2026-12-09T16:49:48.099489-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,13 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "S&P 500 Top Movers Today: Micron, Coinbase, Synopsys Lead Gainers",
+      "source": "ChartMill",
+      "url": "https://finnhub.io/api/news?id=a5b0361d4daf2cb032488c6b5ee4fbf922d1900ec59b685f10acaaea13d45651",
+      "datetime": 1796837775,
+      "summary": "S&P 500 top movers today: Micron, Coinbase and Synopsys led gainers, while Okta, Adobe and Microsoft were the weakest. See the full list."
+    },
     {
       "headline": "S&P 500 Premarket Decliners: LULU, TPL, OKTA Among Losers",
       "source": "ChartMill",
@@ -77,61 +84,61 @@
   "status": "ok",
   "data_asof": "2026-12-09",
   "price": {
-    "last": 276.39,
+    "last": 274.65,
     "open": 268.88,
     "prev_close": 268.13,
-    "move_day_pct": 3.08,
-    "move_open_close_pct": 2.79,
-    "move_week_pct": 0.8
+    "move_day_pct": 2.43,
+    "move_open_close_pct": 2.15,
+    "move_week_pct": 0.16
   },
   "indicators": {
     "rsi14": {
-      "value": 45.2,
+      "value": 44.1,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -9.47,
-      "signal": -12.651,
-      "hist": 3.182,
+      "macd": -9.609,
+      "signal": -12.679,
+      "hist": 3.071,
       "hist_prev": 2.919,
       "read": "Bullish \u2014 MACD above signal, momentum building"
     },
     "bollinger_pctb": {
-      "upper": 295.38,
-      "lower": 252.62,
-      "mid": 274.0,
-      "pctb": 0.556,
+      "upper": 295.27,
+      "lower": 252.56,
+      "mid": 273.91,
+      "pctb": 0.517,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 10.19,
+      "value": 9.49,
       "read": "Just off its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -48.52,
+      "value": -48.84,
       "read": "49% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 385.71,
-      "pct": -28.34,
-      "read": "28% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 385.7,
+      "pct": -28.79,
+      "read": "29% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
       "value": 13.4,
-      "pct_of_price": 4.85,
+      "pct_of_price": 4.88,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.43,
-      "read": "Light \u2014 quiet trading"
+      "value": 1.02,
+      "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 43.7,
+      "value": 45.8,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 250.84,
   "high_52w": 536.9,
-  "ma50": 308.33,
-  "ma200": 385.71
+  "ma50": 308.29,
+  "ma200": 385.7
 }

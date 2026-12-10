@@ -2,7 +2,7 @@
   "ticker": "BOTZ",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-09T10:29:21.121697-08:00",
+  "generated_at": "2026-12-09T16:49:41.084803-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,13 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "AI's Next Big Test: Cybersecurity, Spending And Real-World Returns",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=803121a22814f23675bac3613fa73523bf8fd1825778bde3a890ad535f7348e0",
+      "datetime": 1796825100,
+      "summary": "Recent cyber incidents and advances in AI are creating new security risks and prompting companies to rethink their digital defences. TD Asset Management's Evan Chen discusses."
+    },
     {
       "headline": "Walls Of Worry: Headlines Don't Tell The Full Market Story",
       "source": "SeekingAlpha",
@@ -50,13 +57,6 @@
       "url": "https://finnhub.io/api/news?id=a6feb6c162058ec4297de4d999ef910cddd87f182767de5b2044987513beb56e",
       "datetime": 1796710380,
       "summary": "We'll explore the forces shaping markets in the year ahead, how the investment story around AI is evolving, and what it all means for investors."
-    },
-    {
-      "headline": "What AI's Borrowing Boom Means For Bond Investors",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=1d3eaaf65a6c8458afa4e257ea56f16d4e426fa318fc29e6469a3c0b1a9f1838",
-      "datetime": 1796662380,
-      "summary": "AI's enormous capital needs are pushing companies toward new sources of financing, where higher yields could reward investors willing to navigate the risks."
     }
   ],
   "filings": [],
@@ -65,56 +65,56 @@
   "status": "ok",
   "data_asof": "2026-12-09",
   "price": {
-    "last": 30.26,
+    "last": 30.33,
     "open": 30.19,
     "prev_close": 30.18,
-    "move_day_pct": 0.28,
-    "move_open_close_pct": 0.25,
-    "move_week_pct": -2.9
+    "move_day_pct": 0.5,
+    "move_open_close_pct": 0.46,
+    "move_week_pct": -2.69
   },
   "indicators": {
     "rsi14": {
-      "value": 45.5,
+      "value": 46.0,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -0.486,
-      "signal": -0.655,
-      "hist": 0.169,
+      "macd": -0.481,
+      "signal": -0.654,
+      "hist": 0.173,
       "hist_prev": 0.184,
       "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
       "upper": 32.42,
-      "lower": 28.06,
+      "lower": 28.07,
       "mid": 30.24,
-      "pctb": 0.506,
+      "pctb": 0.52,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 10.7,
+      "value": 10.94,
       "read": "Just off its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -27.26,
+      "value": -27.11,
       "read": "27% below its 52-week high"
     },
     "price_vs_ma200": {
       "ma200": 35.6,
-      "pct": -14.99,
+      "pct": -14.8,
       "read": "15% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 0.8,
-      "pct_of_price": 2.65,
+      "value": 0.83,
+      "pct_of_price": 2.73,
       "read": "Elevated volatility"
     },
     "rel_volume": {
-      "value": 0.61,
+      "value": 1.12,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 61.1,
+      "value": 62.3,
       "read": "Neutral money flow"
     }
   },

@@ -2,7 +2,7 @@
   "ticker": "TOELF",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-09T10:28:55.314322-08:00",
+  "generated_at": "2026-12-09T16:49:28.946653-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,6 +17,34 @@
   ],
   "news": [
     {
+      "headline": "Tokyo Electron Stocks Slide 8.03% as Nvidia Filing Doubts Hit Asian Chip Equipment Names",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=863007f361f0182ad59a3784795b380ffac806943e44baf0eb65da5d8e2b8c3b",
+      "datetime": 1796844148,
+      "summary": "No new company forecast accompanied the drop; Reuters tied regional tech losses to Nvidia's overdue report and doubts about AI spending."
+    },
+    {
+      "headline": "Blocker Plate for Semiconductor Equipment Market Forecast to Grow from $2.84 Billion (2026) to $4.04 Billion by 2032, Profiling Applied Materials, Lam Research, Tokyo Electron & 8 Other Key Players",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=68061627ec2970c98af6a8ba9ac3cd389e4b66f68f224cd136f4f6eda79a6e4b",
+      "datetime": 1796841480,
+      "summary": "Fab construction, advanced process-node transitions and maintenance and refurbishment cycles are driving demand for precision blocker plates that support uniform deposition and etching.Dublin, Dec. 09, 2026 (GLOBE NEWSWIRE) -- \"Blocker Plate for Semiconductor Equipment Market - Global Forecast 2026-2032\" has been added to ResearchAndMarkets.com's offering. The global Blocker Plate for Semiconducto"
+    },
+    {
+      "headline": "Kioxia Stocks Fall 5.68% as Memory Shares Slide Ahead of a 2.2 Trillion Yen Buyback",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=e6fbed9767a5e7a671ed41e2999114a24d906564d1f1ef366b904fad51f1659d",
+      "datetime": 1796841328,
+      "summary": "The flash memory maker can start repurchasing up to 25% of its shares on December 21 while preparing a U.S. listing."
+    },
+    {
+      "headline": "Advantest Stocks Fall 4.55% as Tokyo Chip Selloff Overshadows SEMICON Japan Launches",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=3254889f94952206fd79c5bcaf7568922894bb24224e79b02f791578c25aeaa5",
+      "datetime": 1796838042,
+      "summary": "The AI chip-test leader showcased co-packaged optics testing on the first day of SEMICON Japan as Tokyo chip equipment names slid."
+    },
+    {
       "headline": "SoftBank Group Stocks Jump 7.52% as Tokyo's AI Trade Snaps Back",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=9dd00a730a1fd71fa76d92c5cb8f37c6010efa5c489bf000cb5f9ec760af19d4",
@@ -29,34 +57,6 @@
       "url": "https://finnhub.io/api/news?id=9b8c9a1e1d0da1f2079e19594934f08d985d7ae7e2d5e81cd5f7c7e60f321738",
       "datetime": 1796754559,
       "summary": "Lawmakers are pushing chip export-control measures into the defence package, with deposition and etch suppliers named among those exposed."
-    },
-    {
-      "headline": "Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=27627e554a36b93c20026ddc445b147f6f4e9015475f1e21f84ac6f068cfaf10",
-      "datetime": 1796706609,
-      "summary": "HONG KONG (AP) \u2014 Asian shares were mostly higher Tuesday after stocks fell on Wall Street as Nvidia and other artificial intelligence stocks dragged benchmarks lower. futures climbed and oil prices fell."
-    },
-    {
-      "headline": "These Undervalued Chip Equipment Makers Are a Buy, Analyst Says",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=a4548936b0530707de8383a3bd102f2b64ff7056887e83517cef50d64c6cca67",
-      "datetime": 1796678820,
-      "summary": "The market for wafer fabrication equipment is expected to more than double by 2029."
-    },
-    {
-      "headline": "Semiconductor Surface Heat Treatment Equipment Market - Global Forecast 2026-2032: Growth from $1.32 Billion (2026) to $2.31 Billion by 2032, Profiling Applied Materials, Tokyo Electron, ASM & Other Key Players",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=dda594120af296d673786cabe64f692e8e2c92003cd0b53ac21d86a7585a2cb8",
-      "datetime": 1796307300,
-      "summary": "The 181-page report examines thermal processing platforms, contamination and uniformity requirements, AI-based process optimization and regional demand across logic, memory, power and compound semiconductors.Dublin, Dec. 03, 2026 (GLOBE NEWSWIRE) -- \"Semiconductor Surface Heat Treatment Equipment Market - Global Forecast 2026-2032\" has been added to ResearchAndMarkets.com's offering. The semicondu"
-    },
-    {
-      "headline": "Asian stocks are mixed as the Nvidia inquiry widens in the US",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=535223b16e929acddd7bc04e4d65265d2e23c7ba47a282b85c1005fab6708c38",
-      "datetime": 1796275536,
-      "summary": "HONG KONG (AP) \u2014 Asian shares were mostly higher Thursday, helped by buying of artificial intelligence -related stocks, after Wall Street closed mixed as the U. OpenAI investor SoftBank Group surged 9."
     }
   ],
   "filings": [],

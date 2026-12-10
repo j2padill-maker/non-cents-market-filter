@@ -2,7 +2,7 @@
   "ticker": "NET",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-09T10:28:59.688323-08:00",
+  "generated_at": "2026-12-09T16:49:31.504736-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,13 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "Cloudflare, Inc. (NET) Presents at Barclays 24th Annual Global Technology Conference Transcript",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=16d837178150aea642a8188b70a896b1c4c42979ec8f3d770f7f41c3dc07f28e",
+      "datetime": 1796829323,
+      "summary": "Cloudflare, Inc. (NET) Barclays 24th Annual Global Technology Conference December 9, 2026 12:20 PM ESTCompany ParticipantsThomas Seifert - Chief Financial..."
+    },
     {
       "headline": "Why Is Cloudflare Stock Falling Wednesday?",
       "source": "Benzinga",
@@ -50,13 +57,6 @@
       "url": "https://finnhub.io/api/news?id=e2dc25cb41c4308aae91b14777bc51fe3e294d1c0736f0d2ebf93f76584e3405",
       "datetime": 1796787877,
       "summary": "Investing.com-- Bitcoin steadied from recent swings on Wednesday, with focus squarely on the conclusion of the Federal Reserve\u2019s meeting, where the central bank is widely expected to hike interest rates."
-    },
-    {
-      "headline": "Cloudflare (NET) Opens Native AI Deployment Access For Enterprise Customers",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=41e723a85dbfc18d2ac6af7c5e991fdb277ea1dd35d28fe127f51e0d1bd48ad7",
-      "datetime": 1796786190,
-      "summary": "Cloudflare (NYSE:NET) announced a new partnership with Nebius to support large scale AI application deployment for enterprises. The collaboration integrates Cloudflare's global edge network, security tools, and traffic management directly with Nebius' AI focused cloud infrastructure. Nebius Cloud clients gain native API access to Cloudflare services intended to simplify moving AI workloads from te"
     }
   ],
   "filings": [
@@ -84,12 +84,12 @@
   "status": "ok",
   "data_asof": "2026-12-09",
   "price": {
-    "last": 349.53,
+    "last": 349.6,
     "open": 359.12,
     "prev_close": 376.0,
-    "move_day_pct": -7.04,
-    "move_open_close_pct": -2.67,
-    "move_week_pct": 5.92
+    "move_day_pct": -7.02,
+    "move_open_close_pct": -2.65,
+    "move_week_pct": 5.95
   },
   "indicators": {
     "rsi14": {
@@ -97,43 +97,43 @@
       "read": "Neutral"
     },
     "macd": {
-      "macd": 16.556,
-      "signal": 9.101,
-      "hist": 7.455,
+      "macd": 16.562,
+      "signal": 9.102,
+      "hist": 7.459,
       "hist_prev": 9.805,
       "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 385.77,
-      "lower": 253.78,
-      "mid": 319.77,
-      "pctb": 0.725,
+      "upper": 385.78,
+      "lower": 253.77,
+      "mid": 319.78,
+      "pctb": 0.726,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 118.2,
+      "value": 118.24,
       "read": "118% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -8.98,
+      "value": -8.96,
       "read": "Modestly below its 52-week high"
     },
     "price_vs_ma200": {
       "ma200": 265.37,
-      "pct": 31.71,
+      "pct": 31.74,
       "read": "32% above its 200-day average \u2014 long-term uptrend"
     },
     "atr14": {
-      "value": 24.12,
-      "pct_of_price": 6.9,
+      "value": 24.15,
+      "pct_of_price": 6.91,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.91,
-      "read": "Roughly average volume"
+      "value": 1.57,
+      "read": "Above-average volume"
     },
     "mfi14": {
-      "value": 68.2,
+      "value": 64.9,
       "read": "Neutral money flow"
     }
   },

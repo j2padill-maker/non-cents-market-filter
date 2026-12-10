@@ -2,7 +2,7 @@
   "ticker": "DDOG",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-09T10:28:56.850152-08:00",
+  "generated_at": "2026-12-09T16:49:29.946204-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,13 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "Datadog, Inc. (DDOG) Presents at Barclays 24th Annual Global Technology Conference Transcript",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=1eb5aff0199e42d6901d2f144dc350d5ecd7aac8a27420f971e315ec6aebb13e",
+      "datetime": 1796836538,
+      "summary": "Datadog, Inc. (DDOG) Barclays 24th Annual Global Technology Conference December 9, 2026 11:45 AM ESTCompany ParticipantsDavid Obstler - Chief Financial..."
+    },
     {
       "headline": "Why Did Datadog Stock Jump?",
       "source": "Yahoo",
@@ -50,13 +57,6 @@
       "url": "https://finnhub.io/api/news?id=7e198f733e006082db8ffec60b31976430b9350c15590e4ed0cf2568d3d93245",
       "datetime": 1796777700,
       "summary": "Stocks rose ahead of the Fed\u2019s last meeting of 2026. But the real fireworks could come later in the week."
-    },
-    {
-      "headline": "Why Datadog Stock Rallied on Tuesday",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=00690e86fda2f21e780d701c929eea6937fcae6a86db8e75155f529b56b6e50c",
-      "datetime": 1796761199,
-      "summary": "News about a peer's results sent the platform monitoring and security stock higher."
     }
   ],
   "filings": [
@@ -84,56 +84,56 @@
   "status": "ok",
   "data_asof": "2026-12-09",
   "price": {
-    "last": 185.06,
+    "last": 184.83,
     "open": 186.68,
     "prev_close": 188.88,
-    "move_day_pct": -2.02,
-    "move_open_close_pct": -0.87,
-    "move_week_pct": -1.56
+    "move_day_pct": -2.14,
+    "move_open_close_pct": -0.99,
+    "move_week_pct": -1.69
   },
   "indicators": {
     "rsi14": {
-      "value": 47.4,
+      "value": 47.3,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -8.113,
-      "signal": -13.053,
-      "hist": 4.94,
+      "macd": -8.132,
+      "signal": -13.057,
+      "hist": 4.925,
       "hist_prev": 5.131,
       "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 196.7,
-      "lower": 154.27,
-      "mid": 175.49,
-      "pctb": 0.726,
+      "upper": 196.67,
+      "lower": 154.28,
+      "mid": 175.48,
+      "pctb": 0.721,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 80.34,
+      "value": 80.12,
       "read": "80% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -36.9,
+      "value": -36.97,
       "read": "37% below its 52-week high"
     },
     "price_vs_ma200": {
       "ma200": 206.04,
-      "pct": -10.18,
+      "pct": -10.29,
       "read": "10% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
       "value": 12.75,
-      "pct_of_price": 6.89,
+      "pct_of_price": 6.9,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.26,
-      "read": "Light \u2014 quiet trading"
+      "value": 0.75,
+      "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 64.6,
+      "value": 62.3,
       "read": "Neutral money flow"
     }
   },
