@@ -2,7 +2,7 @@
   "ticker": "TPL",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-09T16:49:48.099489-08:00",
+  "generated_at": "2026-12-12T08:04:38.102796-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,27 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "Dividend Champion, Contender, And Challenger Highlights: Week Of December 13",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=b3e563a2967f329f6bfd7e6a7b32e2a0b245566c39dbb94e01f2c6abe2f74de7",
+      "datetime": 1797011772,
+      "summary": "Weekly dividend roundup for Dividend Champions, Contenders and Challengers covers dividend changes, upcoming ex-dividend dates and pay dates for December..."
+    },
+    {
+      "headline": "He Collects $96,000 a Year From Permian Basin Oil Royalties at 63 While Drawing Social Security. As a Paycheck, That Would Wipe Out All $32,400 of His Checks; as Passive Mineral Income, It Costs $0",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=68495506a700cbf338c5e0202c022862b6239464827e85c8c77361b9dcaf24d1",
+      "datetime": 1796997851,
+      "summary": "A West Texas landowner draws Social Security while oil royalties pour in, and one distinction in how he owns his minerals could keep or kill every benefit check. Even so, the IRS has its own plans for his money."
+    },
+    {
+      "headline": "Granite Ridge Resources shares are trading lower after the company reported worse-than-expected Q4 financial results.",
+      "source": "Benzinga",
+      "url": "https://finnhub.io/api/news?id=303497bcf11be990c28b12f050a4241382fa47073aeafcacca9527374a7ec8d4",
+      "datetime": 1796984784,
+      "summary": ""
+    },
     {
       "headline": "S&P 500 Top Movers Today: Micron, Coinbase, Synopsys Lead Gainers",
       "source": "ChartMill",
@@ -36,27 +57,6 @@
       "url": "https://finnhub.io/api/news?id=b462ea9f1e8ddbfbdb585e84c7f4b740b264f78e53e60856731af68e4d6442fe",
       "datetime": 1796744162,
       "summary": "S&P 500 gap-down stocks in today's session include International Paper, DoorDash, Bloom Energy, Albemarle and other names."
-    },
-    {
-      "headline": "Energy Is My Biggest Bet For 2027",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=490e2d2065dce517c0a488ae6868a555369e15277b9bc7e5e4e1d44bdd8e6925",
-      "datetime": 1796715000,
-      "summary": "The bull case for XLE: dwindling prime shale inventory and producer discipline constrain supply, supporting outperformance of the S&P 500 next year."
-    },
-    {
-      "headline": "Top 3 Energy Stocks To Watch In December 2026",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=5fccce2cf11f6f2a22e98d4a2ebaff1b9e8584a283ab592aab6e05d909f618a0",
-      "datetime": 1796476399,
-      "summary": "Energy security is back in the spotlight after the Iran war disrupted key shipping routes and Qatar\u2019s energy minister described 2026 as a year of \u201cbillions and billions\u201d in lost opportunities. When supply routes look fragile, companies that find, move, and refine oil and gas often grab investor attention. This article walks through three large producers from the global oil and gas space that may w"
-    },
-    {
-      "headline": "Why Is Texas Pacific (TPL) Up 0.6% Since Last Earnings Report?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=55c4c0eee7e3fca8f57da6bd259ff86035b365347e7e03d2551e36d24394cc50",
-      "datetime": 1796398227,
-      "summary": "Texas Pacific (TPL) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues."
     }
   ],
   "filings": [
@@ -82,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-09",
+  "data_asof": "2026-12-11",
   "price": {
-    "last": 274.65,
-    "open": 268.88,
-    "prev_close": 268.13,
-    "move_day_pct": 2.43,
-    "move_open_close_pct": 2.15,
-    "move_week_pct": 0.16
+    "last": 254.99,
+    "open": 262.43,
+    "prev_close": 267.78,
+    "move_day_pct": -4.78,
+    "move_open_close_pct": -2.84,
+    "move_week_pct": -8.83
   },
   "indicators": {
     "rsi14": {
-      "value": 44.1,
-      "read": "Neutral"
+      "value": 34.6,
+      "read": "Oversold"
     },
     "macd": {
-      "macd": -9.609,
-      "signal": -12.679,
-      "hist": 3.071,
-      "hist_prev": 2.919,
-      "read": "Bullish \u2014 MACD above signal, momentum building"
+      "macd": -10.02,
+      "signal": -11.611,
+      "hist": 1.591,
+      "hist_prev": 2.682,
+      "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 295.27,
-      "lower": 252.56,
-      "mid": 273.91,
-      "pctb": 0.517,
-      "read": "Mid-band \u2014 no extreme"
+      "upper": 294.39,
+      "lower": 249.58,
+      "mid": 271.98,
+      "pctb": 0.121,
+      "read": "Near the lower band"
     },
     "pct_from_52w_low": {
-      "value": 9.49,
-      "read": "Just off its 52-week low"
+      "value": 1.66,
+      "read": "Sitting right at its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -48.84,
-      "read": "49% below its 52-week high"
+      "value": -52.51,
+      "read": "53% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 385.7,
-      "pct": -28.79,
-      "read": "29% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 383.23,
+      "pct": -33.46,
+      "read": "33% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 13.4,
-      "pct_of_price": 4.88,
+      "value": 13.45,
+      "pct_of_price": 5.28,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 1.02,
+      "value": 1.09,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 45.8,
+      "value": 43.6,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 250.84,
   "high_52w": 536.9,
-  "ma50": 308.29,
-  "ma200": 385.7
+  "ma50": 305.53,
+  "ma200": 383.23
 }

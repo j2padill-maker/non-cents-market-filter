@@ -2,7 +2,7 @@
   "ticker": "GNRC",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-09T16:49:32.921966-08:00",
+  "generated_at": "2026-12-12T08:04:18.208133-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,20 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "Generac Holdings (NYSE:GNRC): A Decent Value Stock Trading at a Forward Earnings Discount",
+      "source": "ChartMill",
+      "url": "https://finnhub.io/api/news?id=aeda0dde780b9ffc87981d28157e8a03709ad8c45ab9da4e320838da430fe820",
+      "datetime": 1796990477,
+      "summary": "Generac (GNRC) screens as decent value with strong valuation, solid health, and forward growth, though margin and ROIC risks warrant caution."
+    },
+    {
+      "headline": "Accelevation Indicating At $18 Per Share, IPO Priced At $18 Per Share On 30M Shares",
+      "source": "Benzinga",
+      "url": "https://finnhub.io/api/news?id=078fecf1a769622f198e116b0bf35414fbe7cc1a568c57d8038e8ab0d285c714",
+      "datetime": 1796910492,
+      "summary": ""
+    },
     {
       "headline": "Home Energy Management Systems Market Forecast to Grow from $5.58 Billion (2026) to $19.62 Billion by 2036, Profiling Google, Resideo, Generac (ecobee), Schneider Electric & 11 Other Key Players",
       "source": "Yahoo",
@@ -36,20 +50,6 @@
       "url": "https://finnhub.io/api/news?id=2a69a68db82dba39dbb39c1bd6ad26d2db6a2e0a3ee2f44baf38b92a48e064cd",
       "datetime": 1796633453,
       "summary": "Key TakeawaysTesla said in a Dec. 3 post on X that new Teslas paired with a Powerwall give more than two days of home backup through Powershare."
-    },
-    {
-      "headline": "\u2018Water or power might be next\u2019: Doomsday preppers finalize plans as outages worsen \u2014 Generac CEO warns \u2018plan ahead\u2019",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=c34d2f0c5ecab02eeca4c00a7a254b0e472aa6438249d7ec90dd123f2d9e3219",
-      "datetime": 1796382900,
-      "summary": "Recent tech failures have a lot of Americans wondering what could happen next."
-    },
-    {
-      "headline": "Trump Just Threatened a \"Tremendous Tax\" on Data Centers Built Overseas. 2 Industrial Stocks That Win if They All Come Home.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=0798e9bdc6040d407402b01af2e8a51a4f2d5a584bf0a9468c30d6837066356f",
-      "datetime": 1796372702,
-      "summary": "Generac and Eaton Corporation are crucial players in the U.S. data center build-out."
     }
   ],
   "filings": [
@@ -75,63 +75,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-09",
+  "data_asof": "2026-12-11",
   "price": {
-    "last": 221.83,
-    "open": 212.55,
-    "prev_close": 212.68,
-    "move_day_pct": 4.3,
-    "move_open_close_pct": 4.37,
-    "move_week_pct": -3.53
+    "last": 205.56,
+    "open": 204.87,
+    "prev_close": 203.26,
+    "move_day_pct": 1.13,
+    "move_open_close_pct": 0.34,
+    "move_week_pct": -9.67
   },
   "indicators": {
     "rsi14": {
-      "value": 56.8,
+      "value": 48.4,
       "read": "Neutral"
     },
     "macd": {
-      "macd": 7.035,
-      "signal": 5.978,
-      "hist": 1.057,
-      "hist_prev": 1.37,
-      "read": "Bullish \u2014 MACD above signal"
+      "macd": 4.303,
+      "signal": 5.556,
+      "hist": -1.253,
+      "hist_prev": -0.435,
+      "read": "Bearish \u2014 MACD below signal, momentum building to the downside"
     },
     "bollinger_pctb": {
-      "upper": 238.98,
-      "lower": 178.22,
-      "mid": 208.6,
-      "pctb": 0.718,
+      "upper": 238.57,
+      "lower": 180.82,
+      "mid": 209.7,
+      "pctb": 0.428,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 62.67,
-      "read": "63% above its 52-week low"
+      "value": 50.74,
+      "read": "51% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -24.94,
-      "read": "25% below its 52-week high"
+      "value": -30.45,
+      "read": "30% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 220.26,
-      "pct": 0.71,
-      "read": "1% above its 200-day average \u2014 long-term uptrend"
+      "ma200": 219.95,
+      "pct": -6.54,
+      "read": "7% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 11.78,
-      "pct_of_price": 5.31,
+      "value": 11.93,
+      "pct_of_price": 5.8,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.53,
+      "value": 0.55,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 64.8,
+      "value": 60.5,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 136.37,
   "high_52w": 295.54,
-  "ma50": 204.14,
-  "ma200": 220.26
+  "ma50": 204.02,
+  "ma200": 219.95
 }

@@ -2,7 +2,7 @@
   "ticker": "GOOG",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-09T16:49:51.132434-08:00",
+  "generated_at": "2026-12-12T08:04:42.050324-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,46 +17,46 @@
   ],
   "news": [
     {
-      "headline": "Why Bitcoin Is Gaining Again",
+      "headline": "Meta Stock Rose 10% in a Week the Market Fell. Time to Take Profits?",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=d4c920e014f79229614ad263bb52c084e3a90afd931f2ed03de13fe09bbef598",
-      "datetime": 1796858882,
-      "summary": "A new Google paper says future quantum computers could crack a bitcoin key in about 21 seconds. Bitcoin rallied anyway."
+      "url": "https://finnhub.io/api/news?id=6d1e3fa484dc073947a9250f153e6394bb02aa1e2b0c67d91de3c74768e0fe9d",
+      "datetime": 1797082413,
+      "summary": "Meta jumped while the broader market slid, and a new AI app is drawing millions of signups. Yet one cash number from last quarter turned negative, and it may matter more than the rally."
     },
     {
-      "headline": "Why Broadcom's Record Quarter Leaves Its $115 Billion AI Target in Question",
+      "headline": "Trump Media Bet The House On Bitcoin Just Before 'Holy Grail' Nuke Merger Closes",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=bdf386c5b3da7e3f4100f9eefd0816a4ebbf89918bc9355f0fe5bde0b2a38fba",
-      "datetime": 1796857200,
-      "summary": "Broadcom AI chip sales hit a record $22.3 billion, but its earnings release left the $115 billion 2027 target open."
+      "url": "https://finnhub.io/api/news?id=0fe413777fd3f90bce20a3070445f870603b405d0c903cc7038aba116d9b71fb",
+      "datetime": 1797081519,
+      "summary": "Everything you want to know about DJT's nuclear fusion deal."
     },
     {
-      "headline": "Billionaire Seth Klarman Trusts This Stock: Should You Buy?",
+      "headline": "OpenAI\u2019s Big Customers Are Pulling Back on GPT-6.2 Astra. That\u2019s a Problem for Oracle Stock",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=949de98c41b156b9a81c5ecfe2588333fe542862fed59f8de439d12faec6752c",
-      "datetime": 1796857123,
-      "summary": "We just published the list of the 77% Conviction: The 10 Stocks Billionaire Seth Klarman Trusts With Nearly His Entire 13F Portfolio and Alphabet Inc. (NASDAQ:GOOG) ranked 6th on this list. Seth Klarman has spent more than four decades looking for opportunities where other investors see little value. The billionaire co-founded Baupost Group in 1982 [\u2026]"
+      "url": "https://finnhub.io/api/news?id=c3ae4026e5cab7571473271bcfb5b83f7efa2ce7e1f69f9b4f92d4ae42f6fcd3",
+      "datetime": 1797079399,
+      "summary": "Three of OpenAI's biggest customers quietly changed their spending habits, and Oracle's enormous backlog may hinge on whether OpenAI can afford its promises. Earnings arrive Monday, and one number will matter more than revenue."
     },
     {
-      "headline": "Is Alphabet Inc. (GOOGL) One of the Best AI Investments to Buy for 2027?",
+      "headline": "Is xAI Broadcom\u2019s Mystery Fifth AI Customer? Two Analysts Think So",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=2c85072cffc6c6d6075419bcb4f79a20d060fa082c4024eafaa71849f1716372",
-      "datetime": 1796856532,
-      "summary": "Alphabet Inc. (NASDAQ:GOOGL) is placed seventh on our list of What Is Billionaire Richard Chilton Buying? His 10 Biggest Stock Holdings. Richard Chilton, the billionaire founder and CEO of Chilton Investment Company, has built his reputation over more than three decades on disciplined, fundamental value investing. Since launching his firm in 1992 with just $5 [\u2026]"
+      "url": "https://finnhub.io/api/news?id=d99ca9338dfe980fd94298b76f8ab69c801367fb98b6c582f1477cba65125067",
+      "datetime": 1797078744,
+      "summary": "Hock Tan says Broadcom serves all five frontier AI labs but won't name them, and two analysts think they've spotted the missing one. The stock jumped anyway, yet one omission from Tan's forecast may matter far more than any customer name."
     },
     {
-      "headline": "ADBE Stock Drops 8% After-Hours As Sales Outlook Lags Expectations Amid Rising AI Rivals; Customers Want \u2018Best Of Both Worlds,\u2019 CEO Says",
+      "headline": "Jensen Huang Faces Congress, Elon Musk Mocks SPCX-TSLA Merger Collapse, Sundar Pichai Bets On Quantum: Mag 7 Voices This Week",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=ea5cd7809e899953a6011720f2d84eb5fd4a734bd48e5384b7dd13ba36fcf90d",
-      "datetime": 1796855812,
-      "summary": "New CEO Anil Chakravarthy takes the reins amid mounting pressure from generative AI competitors."
+      "url": "https://finnhub.io/api/news?id=d0837bfee335935d6fc3ae3077e0124eef8af9c8bd935b0e563940aee6b77443",
+      "datetime": 1797078600,
+      "summary": "Nvidia CEO Jensen Huang apologized to lawmakers over what he called \u201cpoor judgment about security\u201d during his third congressional appearance in 10 days."
     },
     {
-      "headline": "Salesforce (CRM) Unveiled Geminiforce For AI Workflows Across Enterprise Apps",
+      "headline": "Broadcom Is Up 11% in a Week. Is Its 100% Growth Guide Really That Good?",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=b2009447d5157b2e56ab6073e6804d5ce1c1657a5d7640b2755f889cd6af1ce5",
-      "datetime": 1796854369,
-      "summary": "Salesforce (NYSE:CRM) and Google Cloud announced a new Geminiforce partnership integrating Gemini AI agents with Salesforce, Slack, and Tableau. The collaboration is designed to let workers trigger Salesforce sales and workflow actions directly inside Google Workspace using live CRM data. KPMG joined as a launch partner, contributing real world use cases and design feedback for Geminiforce in ente"
+      "url": "https://finnhub.io/api/news?id=0d94eda5113f0ac5f7d350a780429ea683d00ae2f1d202402b1cde9a076ab2a2",
+      "datetime": 1797078081,
+      "summary": "Key TakeawaysBroadcom rose 11% in a week as the market fell, after guiding to 100% revenue growth this quarter. The guide is as strong as it looks: analysts expect EPS to more than double by fiscal 2028, yet the stock trades well below its average multiple."
     }
   ],
   "filings": [
@@ -82,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-09",
+  "data_asof": "2026-12-11",
   "price": {
-    "last": 278.59,
-    "open": 280.18,
-    "prev_close": 280.06,
-    "move_day_pct": -0.52,
-    "move_open_close_pct": -0.57,
-    "move_week_pct": -3.36
+    "last": 264.8,
+    "open": 262.97,
+    "prev_close": 268.34,
+    "move_day_pct": -1.32,
+    "move_open_close_pct": 0.7,
+    "move_week_pct": -5.94
   },
   "indicators": {
     "rsi14": {
-      "value": 43.3,
-      "read": "Neutral"
+      "value": 36.0,
+      "read": "Oversold"
     },
     "macd": {
-      "macd": -5.017,
-      "signal": -6.8,
-      "hist": 1.782,
-      "hist_prev": 2.22,
+      "macd": -6.579,
+      "signal": -6.591,
+      "hist": 0.012,
+      "hist_prev": 0.822,
       "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 299.04,
-      "lower": 264.59,
-      "mid": 281.82,
-      "pctb": 0.406,
-      "read": "Mid-band \u2014 no extreme"
+      "upper": 296.9,
+      "lower": 261.5,
+      "mid": 279.2,
+      "pctb": 0.093,
+      "read": "Near the lower band"
     },
     "pct_from_52w_low": {
-      "value": 5.61,
-      "read": "Just off its 52-week low"
+      "value": 0.38,
+      "read": "Sitting right at its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -30.04,
-      "read": "30% below its 52-week high"
+      "value": -33.51,
+      "read": "34% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 332.59,
-      "pct": -16.24,
-      "read": "16% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 332.16,
+      "pct": -20.28,
+      "read": "20% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 9.93,
-      "pct_of_price": 3.56,
+      "value": 9.98,
+      "pct_of_price": 3.77,
       "read": "Elevated volatility"
     },
     "rel_volume": {
-      "value": 0.66,
+      "value": 1.16,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 40.1,
+      "value": 41.7,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 263.79,
   "high_52w": 398.23,
-  "ma50": 304.73,
-  "ma200": 332.59
+  "ma50": 301.89,
+  "ma200": 332.16
 }

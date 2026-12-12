@@ -2,7 +2,7 @@
   "ticker": "BOTZ",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-09T16:49:41.084803-08:00",
+  "generated_at": "2026-12-12T08:04:29.014647-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,109 +17,109 @@
   ],
   "news": [
     {
-      "headline": "AI's Next Big Test: Cybersecurity, Spending And Real-World Returns",
+      "headline": "Week In Review: Dec 11, 2026 - Fed Hikes, Oil Cracks, Chips Bounce",
       "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=803121a22814f23675bac3613fa73523bf8fd1825778bde3a890ad535f7348e0",
-      "datetime": 1796825100,
-      "summary": "Recent cyber incidents and advances in AI are creating new security risks and prompting companies to rethink their digital defences. TD Asset Management's Evan Chen discusses."
+      "url": "https://finnhub.io/api/news?id=4ddec43570825f3f6a471ffd7ce2011915c14693e66b3763b5cab965eed48651",
+      "datetime": 1797040800,
+      "summary": "The S&P 500 is 7,110.46 (+0.9% today, -2.6% week) and the Nasdaq Composite is 23,655.25 (+1.4% today, -2.2% week), helped by a chip rally."
     },
     {
-      "headline": "Walls Of Worry: Headlines Don't Tell The Full Market Story",
+      "headline": "Are Investors Favoring Defensive Or Cyclical Equity Factors?",
       "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=455888ae5412c9ffbede681adb59b465afe37c83b8631d646c3440fba36dc6f1",
-      "datetime": 1796815800,
-      "summary": "Walls of worry aren't necessarily bad things for markets. They prevent expectations and valuations from getting too far ahead of themselves. And recent headlines don't tell the whole story."
+      "url": "https://finnhub.io/api/news?id=0f2e3fccb52003a01e15091b8d4326b1bfa52736690a7c4652f91ffb36bb734b",
+      "datetime": 1797035400,
+      "summary": "The correlation of Low Volatility with Growth is near historic negative lows, while its correlation with Momentum sits just above its historic lows."
     },
     {
-      "headline": "Agentic AI To Drive Hybrid AI Adoption",
+      "headline": "Chip Stocks Bounce But Week's Damage Is Done",
       "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=5e139e649656e622332cf4796142a24c0f0a362b60f3123b76d3665d4e67fdd1",
-      "datetime": 1796814300,
+      "url": "https://finnhub.io/api/news?id=7f578463a8c3e3e9436bdb8f1cbff172d20699740e993f0f7ecf677d2e1e49e6",
+      "datetime": 1797016500,
+      "summary": "Major indices finish another volatile week in the red. Nvidia briefly wipes out \u00e2\u0080\u0098Jensen premium\u00e2\u0080\u0099"
+    },
+    {
+      "headline": "The Great Market Irony: When Safety Becomes Speculation",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=ff0fdf8b140dd929555e91b46b4bf4e1f54e20573d3abded3f921e363d67b5b4",
+      "datetime": 1796997000,
       "summary": ""
     },
     {
-      "headline": "Making Sense Of The AI Sell-Off",
+      "headline": "Can AI Gains Last In 2027?",
       "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=d2b8071c22b71663f6f92befd4ded144297a668f2f32565ac79aa972135b209b",
-      "datetime": 1796814000,
-      "summary": "Demand for AI and AI infrastructure remains strong even as limitations on building new data centers increase."
+      "url": "https://finnhub.io/api/news?id=854abf15f23e30a2742c4debf6e14fc97dff0902a714b64e84b423c121c04c65",
+      "datetime": 1796952900,
+      "summary": ""
     },
     {
-      "headline": "Why Portfolio Resilience Matters As The AI Trade Evolves",
+      "headline": "2027 Global Outlook: Bouncing Between Scarcity And Abundance",
       "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=b348585977b5508759538a09495d499b15cad99cc878f93702f24491149c67c2",
-      "datetime": 1796736000,
-      "summary": "Tighter liquidity, slowing earnings growth and uncertainty around end-user demand are putting pressure on the AI-driven market rally. TD Asset Management's Kevin Hebner discusses."
-    },
-    {
-      "headline": "2027 Investment Outlook: How AI, Bonds And Market Risks Are Changing Portfolios",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=a6feb6c162058ec4297de4d999ef910cddd87f182767de5b2044987513beb56e",
-      "datetime": 1796710380,
-      "summary": "We'll explore the forces shaping markets in the year ahead, how the investment story around AI is evolving, and what it all means for investors."
+      "url": "https://finnhub.io/api/news?id=2539a912c88a50107b49835ea381ee6a1673c232599c6283f88a63b8e9719ae8",
+      "datetime": 1796893800,
+      "summary": "The buildout\u00e2\u0080\u0099s contribution to U.S. growth is set to moderate and higher borrowing costs will weigh on consumer spending and housing."
     }
   ],
   "filings": [],
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-09",
+  "data_asof": "2026-12-11",
   "price": {
-    "last": 30.33,
-    "open": 30.19,
-    "prev_close": 30.18,
-    "move_day_pct": 0.5,
-    "move_open_close_pct": 0.46,
-    "move_week_pct": -2.69
+    "last": 29.62,
+    "open": 29.41,
+    "prev_close": 29.17,
+    "move_day_pct": 1.54,
+    "move_open_close_pct": 0.73,
+    "move_week_pct": -2.53
   },
   "indicators": {
     "rsi14": {
-      "value": 46.0,
+      "value": 43.0,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -0.481,
-      "signal": -0.654,
-      "hist": 0.173,
-      "hist_prev": 0.184,
+      "macd": -0.55,
+      "signal": -0.615,
+      "hist": 0.066,
+      "hist_prev": 0.089,
       "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 32.42,
+      "upper": 31.93,
       "lower": 28.07,
-      "mid": 30.24,
-      "pctb": 0.52,
+      "mid": 30.0,
+      "pctb": 0.402,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 10.94,
+      "value": 8.34,
       "read": "Just off its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -27.11,
-      "read": "27% below its 52-week high"
+      "value": -28.81,
+      "read": "29% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 35.6,
-      "pct": -14.8,
-      "read": "15% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 35.5,
+      "pct": -16.56,
+      "read": "17% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
       "value": 0.83,
-      "pct_of_price": 2.73,
+      "pct_of_price": 2.81,
       "read": "Elevated volatility"
     },
     "rel_volume": {
-      "value": 1.12,
+      "value": 0.64,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 62.3,
+      "value": 71.7,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 27.34,
   "high_52w": 41.61,
-  "ma50": 32.31,
-  "ma200": 35.6
+  "ma50": 32.08,
+  "ma200": 35.5
 }

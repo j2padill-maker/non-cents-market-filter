@@ -2,7 +2,7 @@
   "ticker": "TOELF",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-09T16:49:28.946653-08:00",
+  "generated_at": "2026-12-12T08:04:12.732689-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,13 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "Asia stocks tumble as AI funding fears hammer chipmakers",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=28b50dd6c126300fce21fde6d133310d58be53c9e28a085b17d6cd4ec38ff211",
+      "datetime": 1796960798,
+      "summary": "Investing.com-- Asian stocks fell sharply on Friday, with chipmakers leading losses after concerns over the financing of artificial intelligence infrastructure projects triggered a technology selloff on Wall Street, while expectations of further U.S. interest rate increases added to pressure on risk sentiment."
+    },
     {
       "headline": "Tokyo Electron Stocks Slide 8.03% as Nvidia Filing Doubts Hit Asian Chip Equipment Names",
       "source": "Yahoo",
@@ -50,76 +57,69 @@
       "url": "https://finnhub.io/api/news?id=9dd00a730a1fd71fa76d92c5cb8f37c6010efa5c489bf000cb5f9ec760af19d4",
       "datetime": 1796755549,
       "summary": "SoftBank led the Nikkei back above 60,000 after an early slide, with its OpenAI stake now the dominant driver of the share price."
-    },
-    {
-      "headline": "Applied Materials Stocks Fall 2.97% as Export Bills Target China Equipment Sales",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=9b8c9a1e1d0da1f2079e19594934f08d985d7ae7e2d5e81cd5f7c7e60f321738",
-      "datetime": 1796754559,
-      "summary": "Lawmakers are pushing chip export-control measures into the defence package, with deposition and etch suppliers named among those exposed."
     }
   ],
   "filings": [],
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-08",
+  "data_asof": "2026-12-11",
   "price": {
-    "last": 53.2,
-    "open": 53.06,
-    "prev_close": 51.37,
-    "move_day_pct": 3.56,
-    "move_open_close_pct": 0.26,
-    "move_week_pct": -4.69
+    "last": 49.19,
+    "open": 48.68,
+    "prev_close": 47.3,
+    "move_day_pct": 4.0,
+    "move_open_close_pct": 1.05,
+    "move_week_pct": -6.57
   },
   "indicators": {
     "rsi14": {
-      "value": 46.0,
+      "value": 42.0,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -2.036,
-      "signal": -2.533,
-      "hist": 0.497,
-      "hist_prev": 0.514,
-      "read": "Bullish \u2014 MACD above signal"
+      "macd": -2.511,
+      "signal": -2.46,
+      "hist": -0.051,
+      "hist_prev": 0.01,
+      "read": "Bearish \u2014 MACD below signal, momentum building to the downside"
     },
     "bollinger_pctb": {
-      "upper": 60.03,
-      "lower": 48.14,
-      "mid": 54.09,
-      "pctb": 0.426,
-      "read": "Mid-band \u2014 no extreme"
+      "upper": 58.31,
+      "lower": 47.11,
+      "mid": 52.71,
+      "pctb": 0.186,
+      "read": "Near the lower band"
     },
     "pct_from_52w_low": {
-      "value": 41.33,
-      "read": "41% above its 52-week low"
+      "value": 30.68,
+      "read": "31% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -44.48,
-      "read": "44% below its 52-week high"
+      "value": -48.66,
+      "read": "49% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 64.45,
-      "pct": -17.46,
-      "read": "17% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 64.36,
+      "pct": -23.57,
+      "read": "24% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 3.71,
-      "pct_of_price": 6.96,
+      "value": 3.53,
+      "pct_of_price": 7.18,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.9,
+      "value": 0.73,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 60.4,
+      "value": 57.5,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 37.64,
   "high_52w": 95.82,
-  "ma50": 62.23,
-  "ma200": 64.45
+  "ma50": 60.58,
+  "ma200": 64.36
 }
