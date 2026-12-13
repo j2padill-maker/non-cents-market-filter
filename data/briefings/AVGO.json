@@ -2,7 +2,7 @@
   "ticker": "AVGO",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-12T08:04:34.261570-08:00",
+  "generated_at": "2026-12-12T16:51:18.047017-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,6 +17,34 @@
   ],
   "news": [
     {
+      "headline": "\u201cAlmost 80% or More of the Cuts\u201d Came From GPU Volumes, per Bloomberg Intelligence. Nvidia Absorbs Most of the Downgrade",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=407c2a5af64cf78fd51028216fd2587624e0e075a6c3c6c159439f30b13b051f",
+      "datetime": 1797104658,
+      "summary": "Key TakeawaysBloomberg Intelligence\u2019s Kunjan Sobhani says \u201calmost 80% or more\u201d of the firm\u2019s latest chip forecast cuts, which start in 2028, came from GPU unit volumes. That puts most of the downgrade on Nvidia and on AMD\u2019s GPUs, while the custom chips Broadcom sells were cut much less."
+    },
+    {
+      "headline": "Broadcom CEO Hock Tan Is Only Counting on 60% of AI Data Centers Coming Online in 2028: Here's Why AI Demand Will Get a 'Haircut'",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=21eebb64651b1b397271ee74f1e97458a14b622d1459dbc325dcb7b020e70ef6",
+      "datetime": 1797103806,
+      "summary": "Quick Read Broadcom CEO Hock Tan expects only about 60% of the roughly 40 data center sites tracked for 2028 to come online, citing financing, permitting, power and supply-chain constraints. The company builds that uncertainty into its forecasts by applying..."
+    },
+    {
+      "headline": "Broadcom Is \u201ca Net Beneficiary\u201d of Any Nvidia Trouble, per an Analyst. Nvidia\u2019s Mess Is Broadcom\u2019s Opening",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=0fd749fa9f948ff523861149d279a99e85abd8a0677807d44dd2778f54051a92",
+      "datetime": 1797096982,
+      "summary": "Key TakeawaysNvidia (NVDA:NASDAQ)\u2018s late quarterly report, filed Dec. 9, warned it could face material fines over possible US export-control violations."
+    },
+    {
+      "headline": "Broadcom's AI Sales Just Surged 245%, Yet the Stock Is Still Down Over 30%. Here's the Exact Price I'd Pay to Buy It for 2027.",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=a0950120e9a40affb7a7e1737d82247c63d7e778625e552a1d19c9f947964cb9",
+      "datetime": 1797096002,
+      "summary": "Broadcom just raised its fiscal 2027 AI chip outlook to $125 billion, yet shares remain more than 30% below their 52-week high. Here is what a long-term cash-flow model says the stock could be worth -- and the exact entry price I'd wait for."
+    },
+    {
       "headline": "Broadcom\u2019s AI Chips Beat by $600 Million. Nothing Else Moved the Needle",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=bd5f76258a33a14fb850a08d6eb3a4f0298472332cc7c388c2ae3c45f87d2ae4",
@@ -29,34 +57,6 @@
       "url": "https://finnhub.io/api/news?id=d99ca9338dfe980fd94298b76f8ab69c801367fb98b6c582f1477cba65125067",
       "datetime": 1797078744,
       "summary": "Hock Tan says Broadcom serves all five frontier AI labs but won't name them, and two analysts think they've spotted the missing one. The stock jumped anyway, yet one omission from Tan's forecast may matter far more than any customer name."
-    },
-    {
-      "headline": "Broadcom Is Propping Up Two AI Startups, but Hock Tan Expects Them to Walk Soon: 'We Expect Them to Be Independent\u2026'",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=dac07eb1d4ce7e7d8b1800f617102e71472cfd480a94af39fb5143ef72dfedaa",
-      "datetime": 1797078605,
-      "summary": "Quick Read Broadcom CEO Hock Tan said the company is carefully backing the computing commitments of two early-stage AI customers but expects both startups to become financially independent as they grow. Tan pointed to Anthropic\u2019s IPO as a positive sign..."
-    },
-    {
-      "headline": "Broadcom Just Proved Why It's a Better Buy Than Nvidia for 2027",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=0931ae52482c625d96af785922f742d68d3b379ea9d5de3d85a1e8bb21168d14",
-      "datetime": 1797078181,
-      "summary": "Nvidia's new filings show widening investigations, while Broadcom explained how its custom chips are winning business from GPUs."
-    },
-    {
-      "headline": "Broadcom Is Up 11% in a Week. Is Its 100% Growth Guide Really That Good?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=0d94eda5113f0ac5f7d350a780429ea683d00ae2f1d202402b1cde9a076ab2a2",
-      "datetime": 1797078081,
-      "summary": "Key TakeawaysBroadcom rose 11% in a week as the market fell, after guiding to 100% revenue growth this quarter. The guide is as strong as it looks: analysts expect EPS to more than double by fiscal 2028, yet the stock trades well below its average multiple."
-    },
-    {
-      "headline": "MarketBeat Week in Review - 12/7 - 12/11",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=c7e8132575935573e8d9466f8e4e4ecf544a31e127d4fda52fc6cd1d813d7242",
-      "datetime": 1797076800,
-      "summary": "Major indices headed for weekly losses after a hawkish Fed rate hike and an AI trade setback. MarketBeat's team rounds up the week's top stock stories, from NVIDIA to Rockwell Automation."
     }
   ],
   "filings": [

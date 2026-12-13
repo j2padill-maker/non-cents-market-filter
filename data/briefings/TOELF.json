@@ -2,7 +2,7 @@
   "ticker": "TOELF",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-12T08:04:12.732689-08:00",
+  "generated_at": "2026-12-12T16:51:03.056008-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,13 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "MATCH Act's inclusion in defense bill disquiets foreign governments worried about US oversteps",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=9dd6d52b78dd74bb61b7c79bca45225e058bd51f107a2117af47cc23ab77f946",
+      "datetime": 1797105943,
+      "summary": "Inclusion of the MATCH Act in Congress' annual defense bill could roil relationships with foreign governments."
+    },
     {
       "headline": "Asia stocks tumble as AI funding fears hammer chipmakers",
       "source": "Yahoo",
@@ -50,13 +57,6 @@
       "url": "https://finnhub.io/api/news?id=3254889f94952206fd79c5bcaf7568922894bb24224e79b02f791578c25aeaa5",
       "datetime": 1796838042,
       "summary": "The AI chip-test leader showcased co-packaged optics testing on the first day of SEMICON Japan as Tokyo chip equipment names slid."
-    },
-    {
-      "headline": "SoftBank Group Stocks Jump 7.52% as Tokyo's AI Trade Snaps Back",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=9dd00a730a1fd71fa76d92c5cb8f37c6010efa5c489bf000cb5f9ec760af19d4",
-      "datetime": 1796755549,
-      "summary": "SoftBank led the Nikkei back above 60,000 after an early slide, with its OpenAI stake now the dominant driver of the share price."
     }
   ],
   "filings": [],
