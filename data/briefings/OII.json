@@ -2,7 +2,7 @@
   "ticker": "OII",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-12T16:51:15.237657-08:00",
+  "generated_at": "2026-12-13T16:55:10.269086-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -15,15 +15,7 @@
     "rel_volume",
     "mfi14"
   ],
-  "news": [
-    {
-      "headline": "Oceaneering International (OII) Stock Could Be 28% Undervalued As Cash Flow Recovers",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=e04037427f483f6624ac2bbacb956428eb1eafa7b69f371c453831837b4e2135",
-      "datetime": 1796530218,
-      "summary": "Oceaneering International has seen its share price climb in recent years, which naturally raises the question of whether the current US$34.63 level lines up with the cash the business is expected to generate. With a Discounted Cash Flow (DCF) framework available, the focus turns to how that cash flow picture stacks up against the recent share price run. Over the past 5 years the stock has returned"
-    }
-  ],
+  "news": [],
   "filings": [
     {
       "form": "8-K",

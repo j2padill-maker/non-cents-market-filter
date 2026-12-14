@@ -2,7 +2,7 @@
   "ticker": "CAT",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-12T16:51:22.357905-08:00",
+  "generated_at": "2026-12-13T16:55:15.892156-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,46 +17,46 @@
   ],
   "news": [
     {
+      "headline": "The Market Says AI Capex Is \u201cBeing Downgraded for Next Year,\u201d per David Rosenberg. That Hits Growth and Nvidia",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=03504079b97098bb5e3b7037d4dbde0087a79d782344520ecbbea9d6c61815ae",
+      "datetime": 1797202270,
+      "summary": "Key TakeawaysDavid Rosenberg of Rosenberg Research said half of this year\u2019s US growth came from data center construction and AI spending, and that the stock market expects that spending to be cut next year. At the Dec."
+    },
+    {
+      "headline": "4 Industrial Dividend Stocks for the Week Ahead",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=75cfc352a0d72d2bb7bf684e2743200838b66196779f479bb047411449389c06",
+      "datetime": 1797181251,
+      "summary": "One industrial stock lost nearly 10% in a single week, yet it carries the safest payout cushion of the four. Which dividend growers hold up when the cycle turns, and which one looks priced for perfection?"
+    },
+    {
+      "headline": "Caterpillar Has Been \u201cCut in Half Almost Exactly\u201d From Its High, per Mike Santoli. Is the AI Power Trade Over?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=0a95adb3f3ff69dc0929be5f928a7ba4a92e347e4e8cd941237fa399be3dbeab",
+      "datetime": 1797150950,
+      "summary": "Key TakeawaysCaterpillar fell 8% on Dec. 10 and closed at about half its June 30 record as worries about debt-funded AI data centers hit industrials."
+    },
+    {
+      "headline": "Rolls-Royce Beats GE On Growth And Valuation",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=301c5225429b159bb8a97875a04f58587402733e2da8aa5534ed555abef86e74",
+      "datetime": 1797148301,
+      "summary": "The bull case for Rolls-Royce: margin catch-up supports EPS growth, with a 1.5x 2027 PEG and service revenue that could rise 17% annually through 2030."
+    },
+    {
+      "headline": "Jim Cramer Thinks Nscale\u2019s Caterpillar-Powered Campus \u201cWill Get Done by a Real Hyperscaler.\u201d Is Caterpillar\u2019s 8% Drop Overdone?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=974d412d9182712826feb7c626b19dab71f605b19bf9c1043154d94dd93d0d37",
+      "datetime": 1797058674,
+      "summary": "Key TakeawaysCaterpillar stock fell 8% on Dec. 10 after Barclays said its exposure to Nscale\u2019s paused West Virginia data center campus could run into the billions."
+    },
+    {
       "headline": "Stocks Are Mixed Despite Crude Oil's Collapse: Stock Market Today",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=82c5ccd554a0e6fadf3ffe7f4ca2f07c9addc39dfe0802f2472cab2404a6ad0b",
       "datetime": 1797023668,
       "summary": "The main equity indexes were up and down Friday, as risk-on momentum ebbed in the final hour on questions about price stability and the AI trade."
-    },
-    {
-      "headline": "JPMorgan Just Slashed Its Price Target on Caterpillar Stock as AI Spending Fears Swirl. Why Investors Should Ignore the Noise.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=65fdeff4a65d8db74da2be491c66bb41edfecc39eb4cf7dd2a80f655e77f9183",
-      "datetime": 1797023186,
-      "summary": "Caterpillar has been a big winner from the AI infrastructure buildout, but growing concerns about how data-center developers will finance their projects could put Wall Street's earnings expectations in jeopardy."
-    },
-    {
-      "headline": "Caterpillar Has Lost Half Its Value Since June. JPMorgan Cut Its Target, but Still Sees $880",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=6c5d0bf7dc1b4914706c9e2b2c2ecd3e57efc0ff4974efc2893cb13868a1f9b3",
-      "datetime": 1797022406,
-      "summary": "Key TakeawaysJPMorgan cut its Caterpillar price target to $880 from $1,000 on Dec. 11 and kept its Overweight rating."
-    },
-    {
-      "headline": "These stocks could gain if Iran war ends",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=73538f1cf5254b4d19376e063bcb141e3468e4ac9c21b5d445b6cf43998c6c18",
-      "datetime": 1797021531,
-      "summary": "Investing.com -- The war is not over."
-    },
-    {
-      "headline": "Should Data Center Pause Require Action From Caterpillar (CAT) Investors?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=3668bbb42cf04f90e10a6383aed8303f7edee4736adebac468c92ded881651b7",
-      "datetime": 1797020869,
-      "summary": "Caterpillar recently came under pressure after Nscale paused construction at its Monarch Compute Campus AI data center in West Virginia, putting a large order for two gigawatts of Caterpillar natural gas generators on hold while Nscale works through financing issues. The pause highlights how a record Caterpillar backlog tied to AI data center and power projects can still hinge on customers securin"
-    },
-    {
-      "headline": "Caterpillar (CAT) Backlog Takes A Hit After 2 Gigawatt AI Project Pause",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=5eaa6e2bdab2c3f6047e124724c2332a118f0883a7cb75b34c7f871ae238f980",
-      "datetime": 1797016238,
-      "summary": "Caterpillar (NYSE:CAT) faces a hit to its power-systems backlog after Nscale paused construction at the Monarch Compute Campus AI data center project. The project had included plans for Caterpillar to supply two gigawatts of natural gas generators for Nscale's facility. Nscale's pause comes as lenders and investors reassess funding conditions for large AI infrastructure builds and related heavy eq"
     }
   ],
   "filings": [

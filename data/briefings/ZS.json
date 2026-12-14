@@ -2,7 +2,7 @@
   "ticker": "ZS",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-12T16:51:16.593209-08:00",
+  "generated_at": "2026-12-13T16:55:11.346446-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,20 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "Palo Alto & CrowdStrike Stocks Are Soaring on AI Cyber Fears: Here\u2019s Why Cramer & Burry Aren\u2019t Buying",
+      "source": "Benzinga",
+      "url": "https://finnhub.io/api/news?id=27fe876aa2cc3e59c513dc019510c81dcee82d3cfb36d33f00b747b8855d83c4",
+      "datetime": 1797100807,
+      "summary": "Palo Alto Networks and CrowdStrike stocks are soaring amid the rising AI cyber fears, but Jim Cramer and Michael Burry are not buying"
+    },
+    {
+      "headline": "Cybersecurity Stocks Are Rallying, but Here\u2019s Why Jim Cramer Isn\u2019t Chasing",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=8910a40b75c3ee9ced34d485a7949c2918a8fa9988d250824eadb01723dce87c",
+      "datetime": 1797080612,
+      "summary": "Cybersecurity demand is surging, AI threats are driving budgets, and Wall Street keeps raising targets. So why is Cramer's Investing Club quietly selling shares of two of the sector's biggest winners while a pending mega-deal shifts its loyalties?"
+    },
     {
       "headline": "CrowdStrike (CRWD) Stock Gets Fair Value Bump As Zscaler Deal Debate Builds",
       "source": "Yahoo",
@@ -43,20 +57,6 @@
       "url": "https://finnhub.io/api/news?id=6b2626e94ca2e492f465ebef39fb08e48b888253e6f390bc9434531a03e16eb4",
       "datetime": 1797002100,
       "summary": "ZS's Security for AI is gaining traction in major customer deals, but can early demand translate into sustained growth amid rising competition?"
-    },
-    {
-      "headline": "Thinking of Buying CrowdStrike Stock? Here's What Bulls and Bears Should Consider.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=b8825b6730e29347da3c3ce08a25a107b9c68642e055010c6f5a517569a90797",
-      "datetime": 1796998921,
-      "summary": "Finding great companies is only half the battle. Investors also need to identify businesses trading at prices that leave room for attractive long-term returns. Does CrowdStrike meet both criteria?"
-    },
-    {
-      "headline": "These Tech Stocks Buck The AI Trade Meltdown \u2014 Here's Why.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=c22d9de64695208a01142d18631764433a268a02392304b1fcd729bb67615da2",
-      "datetime": 1796994032,
-      "summary": "Several tech stocks are showing resilient action amid the unwind in the artificial intelligence trade."
     }
   ],
   "filings": [

@@ -2,7 +2,7 @@
   "ticker": "NET",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-12T16:51:05.389378-08:00",
+  "generated_at": "2026-12-13T16:55:02.365919-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,27 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "Cloudflare (NET) Stock Gets Fair Value Bump As Analysts Debate AI And Security Upside",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=5940892fceda43c3e0f996a2636e48b3807f0e0d8ccee2cf29c612f496f5e385",
+      "datetime": 1797127626,
+      "summary": "Cloudflare\u2019s analyst models now point to a modestly higher Fair Value Estimate, shifting from US$341.09 to US$352.14. That move sits against a wide spread of Street price targets from about US$181 to US$500, as analysts weigh how much of the company\u2019s AI, Workers, and security potential is already in the stock. In the sections ahead, you will see how this evolving narrative might matter for your o"
+    },
+    {
+      "headline": "Jefferies Just Upgraded Cloudflare With a $500 Target. Here\u2019s What Changed",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=85001ee7fe76f3b9bb87cb6898e7a8c8fc2f73d076712898e59dfc4ac63bfaf0",
+      "datetime": 1797112228,
+      "summary": "Key TakeawaysJefferies upgraded Cloudflare to Buy from Hold on Dec. 11 and raised its price target to $500 from $315, 62% above the last close."
+    },
+    {
+      "headline": "3 Cybersecurity Stocks to Buy Now for an Era of Post-Quantum Cryptography",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=256c3e46145bf9ff79018b528033d71e73128c775037d29cb41566911fc64455",
+      "datetime": 1797094802,
+      "summary": "As post-quantum security gains urgency, these three Truist-backed cybersecurity stocks could be attractive additions to investors\u2019 portfolios."
+    },
     {
       "headline": "As Cloudflare Teams Up With Nebius, Here\u2019s How You Should Play NET Stock Now",
       "source": "Yahoo",
@@ -36,27 +57,6 @@
       "url": "https://finnhub.io/api/news?id=39f0035e561719f5a44ff97bd19edabd4e606ce8f47adc7ed1f7f3128050d6e9",
       "datetime": 1797010541,
       "summary": "Key TakeawaysIonQ is up 11% in a week as the Nasdaq 100 fell, mostly on an NSA encryption warning that lifted D-Wave Quantum and Rigetti Computing. The new encryption runs on ordinary computers, but IonQ already sells post-quantum security."
-    },
-    {
-      "headline": "Cloudflare is at a growth inflection point driven by AI demand, Jefferies says",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=9729a0bd1fc1cc8c1e63857c4fe73f3cb64af4f1352746a63e375cc0b7df84e1",
-      "datetime": 1797006720,
-      "summary": "Cloudflare (NYSE:NET) is at an inflection point, with growing demand for its developer platform and security products offering scope for faster growth, Jefferies said. The firm sees upside to its estimates from consumption revenue under pool-of-funds contracts, which could make revenue growth..."
-    },
-    {
-      "headline": "Cloudflare\u2019s President Sold $35 Million of Stock as Hack Rumors Hit",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=f085a83ae1bbb4547937358f5f0284b3c420ccd0468ec0f36aa2bd31ce0f9cd2",
-      "datetime": 1797004634,
-      "summary": "Cloudflare's president kept selling shares while crypto rumors of a breach sent the stock tumbling. The filings reveal a detail about when she made her plan that changes how the timing looks."
-    },
-    {
-      "headline": "Jamie Dimon Likens AI Labs\u2019 Cyber Tools to \u201ca Fire Extinguisher From the Arsonists.\u201d Good News for Palo Alto",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=ef2d524d204ba1e6e998a72dbf75ae0cea270199436de5bb669494fa8eb9519d",
-      "datetime": 1797004385,
-      "summary": "Key TakeawaysJPMorgan Chase CEO Jamie Dimon reportedly compared paying AI labs for cyber defense to buying a fire extinguisher from the arsonists. That resentment helps the independent security vendors: Palo Alto Networks most of all, and CrowdStrike and Cloudflare too."
     }
   ],
   "filings": [

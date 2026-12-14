@@ -2,7 +2,7 @@
   "ticker": "TPL",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-12T16:51:21.039737-08:00",
+  "generated_at": "2026-12-13T16:55:14.680617-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,13 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "65 Dividend Contenders Ranked By Quality Scores (December 2026)",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=c402602fab397d8a36bb809e43b10176601762be5497fc8794839c72d09061fe",
+      "datetime": 1797154200,
+      "summary": "The bull case for 65 Dividend Contenders: 63 rank investment grade, while 37 trade more than 3% below consensus fair value."
+    },
     {
       "headline": "Dividend Champion, Contender, And Challenger Highlights: Week Of December 13",
       "source": "SeekingAlpha",
@@ -50,13 +57,6 @@
       "url": "https://finnhub.io/api/news?id=2c5fd93743819f3af3f0b96b67f39e29a2f6854548064bbc8c2d671d6d41e81e",
       "datetime": 1796823360,
       "summary": "S&P 500 premarket decliners include Lululemon Athletica, Texas Pacific Land, Okta, Microsoft and other stocks trading lower ahead of the opening bell."
-    },
-    {
-      "headline": "S&P 500 Gap-Down Stocks in Today's Session",
-      "source": "ChartMill",
-      "url": "https://finnhub.io/api/news?id=b462ea9f1e8ddbfbdb585e84c7f4b740b264f78e53e60856731af68e4d6442fe",
-      "datetime": 1796744162,
-      "summary": "S&P 500 gap-down stocks in today's session include International Paper, DoorDash, Bloom Energy, Albemarle and other names."
     }
   ],
   "filings": [

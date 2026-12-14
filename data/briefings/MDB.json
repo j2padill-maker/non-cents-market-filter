@@ -2,7 +2,7 @@
   "ticker": "MDB",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-12T16:50:59.860479-08:00",
+  "generated_at": "2026-12-13T16:54:57.648802-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,13 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "AI Agents Will \u201cDo 95% of the Code Writing,\u201d Says MongoDB\u2019s CEO. Software Payrolls Should Shrink Fast",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=95bcc04f97d794578e633de6bc16ccf936fbb205f039c768c5f47e97e1fec00b",
+      "datetime": 1797089004,
+      "summary": "Key TakeawaysMongoDB CEO Dev Ittycheria predicted that AI agents will do 95% of code writing in 2027, a higher figure than the 70% Cisco\u2019s CFO expects for Cisco\u2019s own code. If agents write most of the code, software companies can grow without adding engineers."
+    },
     {
       "headline": "Is MongoDB (MDB) Below Fair Value After Its Customer Growth Slowdown?",
       "source": "Yahoo",
@@ -50,13 +57,6 @@
       "url": "https://finnhub.io/api/news?id=8343b4dd9621501e8ab23c529d9e835a4f230c22b29fdab2d642c07a8d8be926",
       "datetime": 1796998352,
       "summary": "MongoDB (MDB) dropped after its latest results, even though the company moved from a small loss to a US$60.97 million profit on US$781.7 million in third quarter revenue and raised full year guidance. The negative reaction around US$260 a share comes after a sharp reset, with the 30 day share price return down 21.7% and the year to date share price return down 34.9%. The 1 year total shareholder r"
-    },
-    {
-      "headline": "MongoDB Sees Enterprise Demand Fueling Atlas Growth, With AI Offering Upside",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=72b7f737a8767c7abd5656f7add826f3d6d1c7adbdbe309590823702f1fe3869",
-      "datetime": 1796980324,
-      "summary": "MongoDB (NASDAQ:MDB) executives said enterprise customers remain the main driver of growth in its Atlas cloud database business, while new artificial intelligence products and application modernization could provide additional upside over the coming years. Speaking at a Morgan Stanley conference, C"
     }
   ],
   "filings": [
