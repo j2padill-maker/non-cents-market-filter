@@ -2,7 +2,7 @@
   "ticker": "SYM",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-13T16:55:07.512650-08:00",
+  "generated_at": "2026-12-14T16:52:02.237690-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,13 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "SoftBank Just Set Up a $311 Million Deal Against Its Symbotic Stake",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=31d470323d81b54fa19038f51f6af0a4df5e308056d3e5f166da3da2efa20acf",
+      "datetime": 1797259038,
+      "summary": "SoftBank owns nearly a third of Symbotic and just arranged a quiet financing against those shares, yet the filing leaves its most important numbers blank. One paperwork trail may reveal whether the selling pressure is over."
+    },
     {
       "headline": "Symbotic Inc. (SYM) Registers a Bigger Fall Than the Market: Important Facts to Note",
       "source": "Yahoo",
@@ -68,63 +75,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-11",
+  "data_asof": "2026-12-14",
   "price": {
-    "last": 31.48,
-    "open": 32.35,
-    "prev_close": 31.97,
-    "move_day_pct": -1.53,
-    "move_open_close_pct": -2.69,
-    "move_week_pct": -19.9
+    "last": 30.73,
+    "open": 31.76,
+    "prev_close": 31.48,
+    "move_day_pct": -2.38,
+    "move_open_close_pct": -3.24,
+    "move_week_pct": -16.83
   },
   "indicators": {
     "rsi14": {
-      "value": 34.8,
+      "value": 33.4,
       "read": "Oversold"
     },
     "macd": {
-      "macd": -0.825,
-      "signal": -0.23,
-      "hist": -0.595,
-      "hist_prev": -0.348,
+      "macd": -1.186,
+      "signal": -0.421,
+      "hist": -0.764,
+      "hist_prev": -0.595,
       "read": "Bearish \u2014 MACD below signal, momentum building to the downside"
     },
     "bollinger_pctb": {
-      "upper": 42.94,
-      "lower": 29.64,
-      "mid": 36.29,
-      "pctb": 0.139,
+      "upper": 43.14,
+      "lower": 29.02,
+      "mid": 36.08,
+      "pctb": 0.121,
       "read": "Near the lower band"
     },
     "pct_from_52w_low": {
-      "value": 1.22,
+      "value": 0.0,
       "read": "Sitting right at its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -57.01,
-      "read": "57% below its 52-week high"
+      "value": -58.04,
+      "read": "58% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 44.96,
-      "pct": -29.98,
-      "read": "30% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 44.84,
+      "pct": -31.47,
+      "read": "31% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 2.41,
-      "pct_of_price": 7.66,
+      "value": 2.33,
+      "pct_of_price": 7.59,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 3.49,
-      "read": "Heavy volume \u2014 well above average"
+      "value": 1.15,
+      "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 50.1,
+      "value": 42.0,
       "read": "Neutral money flow"
     }
   },
-  "low_52w": 31.1,
+  "low_52w": 30.73,
   "high_52w": 73.23,
-  "ma50": 38.11,
-  "ma200": 44.96
+  "ma50": 37.86,
+  "ma200": 44.84
 }

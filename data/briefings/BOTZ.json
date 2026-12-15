@@ -2,7 +2,7 @@
   "ticker": "BOTZ",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-13T16:55:09.644218-08:00",
+  "generated_at": "2026-12-14T16:52:04.521571-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,109 +17,109 @@
   ],
   "news": [
     {
-      "headline": "Week In Review: Dec 11, 2026 - Fed Hikes, Oil Cracks, Chips Bounce",
+      "headline": "The Next Phase Of The AI Revolution",
       "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=4ddec43570825f3f6a471ffd7ce2011915c14693e66b3763b5cab965eed48651",
-      "datetime": 1797040800,
-      "summary": "The S&P 500 is 7,110.46 (+0.9% today, -2.6% week) and the Nasdaq Composite is 23,655.25 (+1.4% today, -2.2% week), helped by a chip rally."
+      "url": "https://finnhub.io/api/news?id=735e9079a1f135525ade9d59c5fcd75e9aad31b77b487f3f52595cdd4ee6c811",
+      "datetime": 1797264600,
+      "summary": "AI\u00e2\u0080\u0099s transformative potential remains enormous, but with markets already pricing in much of the buildout, the focus is shifting to economic value creation."
     },
     {
-      "headline": "Are Investors Favoring Defensive Or Cyclical Equity Factors?",
+      "headline": "Financial Crash In 2027?",
       "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=0f2e3fccb52003a01e15091b8d4326b1bfa52736690a7c4652f91ffb36bb734b",
-      "datetime": 1797035400,
-      "summary": "The correlation of Low Volatility with Growth is near historic negative lows, while its correlation with Momentum sits just above its historic lows."
+      "url": "https://finnhub.io/api/news?id=8406410e6ce8f39bba18cfa2586b36ec8a86f0d6c4a68d065d65b009f2cfb053",
+      "datetime": 1797263700,
+      "summary": "If the AI sector does crash in 2027, the effects may be propagated through the economy less by a wealth effect or a loss of construction activity than by financial links."
     },
     {
-      "headline": "Chip Stocks Bounce But Week's Damage Is Done",
+      "headline": "I'm Buying 3 AI Stocks That The OpenAI Scare Left On Sale",
       "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=7f578463a8c3e3e9436bdb8f1cbff172d20699740e993f0f7ecf677d2e1e49e6",
-      "datetime": 1797016500,
-      "summary": "Major indices finish another volatile week in the red. Nvidia briefly wipes out \u00e2\u0080\u0098Jensen premium\u00e2\u0080\u0099"
+      "url": "https://finnhub.io/api/news?id=337845410b6e0a35799ab1258081a75851a8cc6eebd1943907f2032c84a648b3",
+      "datetime": 1797256377,
+      "summary": "The bull case for Broadcom, Celestica, and Coherent: AI infrastructure bottlenecks, with Broadcom reporting 245% quarterly AI revenue growth."
     },
     {
-      "headline": "The Great Market Irony: When Safety Becomes Speculation",
+      "headline": "Week Ahead: Oracle And Micron Test The AI Buildout",
       "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=ff0fdf8b140dd929555e91b46b4bf4e1f54e20573d3abded3f921e363d67b5b4",
-      "datetime": 1796997000,
+      "url": "https://finnhub.io/api/news?id=9b27bdc6a0c16c482e0a7901a99bd9a8d38a1387c423edda36b791467e8e5f11",
+      "datetime": 1797241800,
+      "summary": "After the Fed's hawkish guidance, November PPI and retail sales test whether further tightening is justified, a key driver for stocks, Bitcoin and gold."
+    },
+    {
+      "headline": "Oracle, Micron And Anthropic Test AI Stocks This Week",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=8b4b247b581f34355db306cf750861bb688c4455d210b286219019bd410699f9",
+      "datetime": 1797229898,
       "summary": ""
     },
     {
-      "headline": "Can AI Gains Last In 2027?",
+      "headline": "AI's Honeymoon Fades As Investors Demand More",
       "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=854abf15f23e30a2742c4debf6e14fc97dff0902a714b64e84b423c121c04c65",
-      "datetime": 1796952900,
-      "summary": ""
-    },
-    {
-      "headline": "2027 Global Outlook: Bouncing Between Scarcity And Abundance",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=2539a912c88a50107b49835ea381ee6a1673c232599c6283f88a63b8e9719ae8",
-      "datetime": 1796893800,
-      "summary": "The buildout\u00e2\u0080\u0099s contribution to U.S. growth is set to moderate and higher borrowing costs will weigh on consumer spending and housing."
+      "url": "https://finnhub.io/api/news?id=7261440ed7207197fef71c8c64d10635b6b7b35555fdeefb1f04adebb95c3d25",
+      "datetime": 1797208200,
+      "summary": "AI financing concerns are raising questions about the data center buildout, although we remain constructive on opportunities in 2027."
     }
   ],
   "filings": [],
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-11",
+  "data_asof": "2026-12-14",
   "price": {
-    "last": 29.62,
-    "open": 29.41,
-    "prev_close": 29.17,
-    "move_day_pct": 1.54,
-    "move_open_close_pct": 0.73,
-    "move_week_pct": -2.53
+    "last": 29.4,
+    "open": 29.72,
+    "prev_close": 29.62,
+    "move_day_pct": -0.74,
+    "move_open_close_pct": -1.08,
+    "move_week_pct": -1.24
   },
   "indicators": {
     "rsi14": {
-      "value": 43.0,
+      "value": 41.8,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -0.55,
-      "signal": -0.615,
-      "hist": 0.066,
-      "hist_prev": 0.089,
+      "macd": -0.566,
+      "signal": -0.605,
+      "hist": 0.039,
+      "hist_prev": 0.066,
       "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 31.93,
-      "lower": 28.07,
-      "mid": 30.0,
-      "pctb": 0.402,
+      "upper": 31.77,
+      "lower": 28.04,
+      "mid": 29.91,
+      "pctb": 0.364,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 8.34,
+      "value": 7.53,
       "read": "Just off its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -28.81,
+      "value": -29.34,
       "read": "29% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 35.5,
-      "pct": -16.56,
+      "ma200": 35.45,
+      "pct": -17.07,
       "read": "17% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 0.83,
-      "pct_of_price": 2.81,
+      "value": 0.82,
+      "pct_of_price": 2.78,
       "read": "Elevated volatility"
     },
     "rel_volume": {
-      "value": 0.64,
+      "value": 0.65,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 71.7,
+      "value": 69.7,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 27.34,
   "high_52w": 41.61,
-  "ma50": 32.08,
-  "ma200": 35.5
+  "ma50": 31.94,
+  "ma200": 35.45
 }

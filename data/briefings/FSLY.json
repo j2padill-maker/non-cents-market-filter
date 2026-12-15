@@ -2,7 +2,7 @@
   "ticker": "FSLY",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-13T16:55:13.581503-08:00",
+  "generated_at": "2026-12-14T16:52:08.732575-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,13 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "Fastly Named a 2026 Gartner\u00ae Peer Insights\u2122 Customers\u2019 Choice for Cloud Web Application and API Protection for the Eighth Consecutive Year",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=143c8ab977a6aff10c21c07b2b429e058b5959fe942e5e43812c77156739b48a",
+      "datetime": 1797253200,
+      "summary": "SAN FRANCISCO, December 14, 2026--Fastly, Inc. (NASDAQ: FSLY), a leader in global edge cloud platforms, today announced it has been recognized as a Customers\u2019 Choice in the 2026 Gartner\u00ae Peer Insights\u2122 Voice of the Customer for Cloud Web Application and API Protection (WAAP), making Fastly the only vendor to be named with this distinction eight years in a row. The recognition is based on verified "
+    },
     {
       "headline": "Has Buying NET Stock's Deep Drops Paid Off?",
       "source": "Yahoo",
@@ -50,13 +57,6 @@
       "url": "https://finnhub.io/api/news?id=c5a6932181e3b3bc5b8618781287da674c7a28265b04cf0f00dddb3e30a75174",
       "datetime": 1796928884,
       "summary": "Fastly's net loss is shrinking while Palantir earns profits at a blistering pace, so which software stock belongs in your portfolio?"
-    },
-    {
-      "headline": "Will Nebius Partnership Help Cloudflare Capture Enterprise AI Demand?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=6ed1ffad971db9ae41c3bb361b36601d837d39705659fa50676d4319f9e4ad75",
-      "datetime": 1796909700,
-      "summary": "NET partners with Nebius to expand its enterprise AI presence, combining edge networking, security and cloud infrastructure to support AI applications at scale."
     }
   ],
   "filings": [
@@ -82,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-11",
+  "data_asof": "2026-12-14",
   "price": {
-    "last": 17.55,
-    "open": 17.85,
-    "prev_close": 18.05,
-    "move_day_pct": -2.77,
-    "move_open_close_pct": -1.68,
-    "move_week_pct": -11.59
+    "last": 17.31,
+    "open": 17.42,
+    "prev_close": 17.55,
+    "move_day_pct": -1.37,
+    "move_open_close_pct": -0.63,
+    "move_week_pct": -8.46
   },
   "indicators": {
     "rsi14": {
-      "value": 45.7,
+      "value": 44.9,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -0.298,
-      "signal": -0.666,
-      "hist": 0.368,
-      "hist_prev": 0.517,
+      "macd": -0.358,
+      "signal": -0.605,
+      "hist": 0.247,
+      "hist_prev": 0.368,
       "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 20.54,
-      "lower": 14.38,
-      "mid": 17.46,
-      "pctb": 0.514,
+      "upper": 20.55,
+      "lower": 14.44,
+      "mid": 17.5,
+      "pctb": 0.47,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 120.48,
-      "read": "120% above its 52-week low"
+      "value": 117.46,
+      "read": "117% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -47.61,
+      "value": -48.33,
       "read": "48% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 22.26,
-      "pct": -21.16,
-      "read": "21% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 22.25,
+      "pct": -22.2,
+      "read": "22% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 1.62,
-      "pct_of_price": 9.24,
+      "value": 1.61,
+      "pct_of_price": 9.32,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.67,
+      "value": 0.76,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 52.3,
+      "value": 45.4,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 7.96,
   "high_52w": 33.5,
-  "ma50": 20.74,
-  "ma200": 22.26
+  "ma50": 20.57,
+  "ma200": 22.25
 }

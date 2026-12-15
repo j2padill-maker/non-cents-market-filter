@@ -2,7 +2,7 @@
   "ticker": "TPL",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-13T16:55:14.680617-08:00",
+  "generated_at": "2026-12-14T16:52:10.000063-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,13 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "Texas Pacific Land (TPL) Positions Land, Water, and Energy Assets to Power Texas Data Center Buildout",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=7727677f1cca40a40e71dd3a608529365af8e0b5ac27083c2e9a06812560bb55",
+      "datetime": 1797265324,
+      "summary": "Tran Capital Management\u2019s Q3 2026 investor update reveals a 3.7% net return for its Multi Cap Growth Strategy, raising the year-to-date return to 14.6%. The letter can be downloaded here. This performance occurred amidst a volatile market, with the S&P 500 and Bloomberg U.S. Mid Cap Index seeing fluctuations. The firm remains optimistic about the [\u2026]"
+    },
     {
       "headline": "65 Dividend Contenders Ranked By Quality Scores (December 2026)",
       "source": "SeekingAlpha",
@@ -50,13 +57,6 @@
       "url": "https://finnhub.io/api/news?id=a5b0361d4daf2cb032488c6b5ee4fbf922d1900ec59b685f10acaaea13d45651",
       "datetime": 1796837775,
       "summary": "S&P 500 top movers today: Micron, Coinbase and Synopsys led gainers, while Okta, Adobe and Microsoft were the weakest. See the full list."
-    },
-    {
-      "headline": "S&P 500 Premarket Decliners: LULU, TPL, OKTA Among Losers",
-      "source": "ChartMill",
-      "url": "https://finnhub.io/api/news?id=2c5fd93743819f3af3f0b96b67f39e29a2f6854548064bbc8c2d671d6d41e81e",
-      "datetime": 1796823360,
-      "summary": "S&P 500 premarket decliners include Lululemon Athletica, Texas Pacific Land, Okta, Microsoft and other stocks trading lower ahead of the opening bell."
     }
   ],
   "filings": [
@@ -82,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-11",
+  "data_asof": "2026-12-14",
   "price": {
-    "last": 254.99,
-    "open": 262.43,
-    "prev_close": 267.78,
-    "move_day_pct": -4.78,
-    "move_open_close_pct": -2.84,
-    "move_week_pct": -8.83
+    "last": 264.02,
+    "open": 256.35,
+    "prev_close": 254.99,
+    "move_day_pct": 3.54,
+    "move_open_close_pct": 2.99,
+    "move_week_pct": -3.39
   },
   "indicators": {
     "rsi14": {
-      "value": 34.6,
-      "read": "Oversold"
+      "value": 41.0,
+      "read": "Neutral"
     },
     "macd": {
-      "macd": -10.02,
-      "signal": -11.611,
-      "hist": 1.591,
-      "hist_prev": 2.682,
+      "macd": -9.729,
+      "signal": -11.235,
+      "hist": 1.505,
+      "hist_prev": 1.591,
       "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 294.39,
-      "lower": 249.58,
-      "mid": 271.98,
-      "pctb": 0.121,
-      "read": "Near the lower band"
+      "upper": 291.43,
+      "lower": 249.81,
+      "mid": 270.62,
+      "pctb": 0.341,
+      "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 1.66,
-      "read": "Sitting right at its 52-week low"
+      "value": 5.26,
+      "read": "Just off its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -52.51,
-      "read": "53% below its 52-week high"
+      "value": -50.82,
+      "read": "51% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 383.23,
-      "pct": -33.46,
-      "read": "33% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 381.95,
+      "pct": -30.88,
+      "read": "31% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 13.45,
-      "pct_of_price": 5.28,
+      "value": 13.21,
+      "pct_of_price": 5.0,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 1.09,
+      "value": 0.76,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 43.6,
+      "value": 55.1,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 250.84,
   "high_52w": 536.9,
-  "ma50": 305.53,
-  "ma200": 383.23
+  "ma50": 304.03,
+  "ma200": 381.95
 }

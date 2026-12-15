@@ -2,7 +2,7 @@
   "ticker": "TER",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-13T16:55:08.535240-08:00",
+  "generated_at": "2026-12-14T16:52:03.376611-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,6 +17,34 @@
   ],
   "news": [
     {
+      "headline": "Universal Display Corporation Announces the Appointment of New Board Member",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=2d24f5c2a04401113a15093e24bd347d4699708f8343ed4131f032ca86ac607b",
+      "datetime": 1797282900,
+      "summary": "EWING, N.J., December 14, 2026--UDC today announced the appointment of Sanjay Mehta to its Board of Directors, effective January 1, 2027."
+    },
+    {
+      "headline": "Semiconductor Equipment\u2019s Quality-Growth Discount Widens After 39% Six-Month Selloff",
+      "source": "ChartMill",
+      "url": "https://finnhub.io/api/news?id=c8212ed26570dc84e2940bdcf9195b9054e886342cfd38888c4830226649c743",
+      "datetime": 1797255345,
+      "summary": "Semiconductor equipment stocks have sold off despite strong margins and growth. ASML, AMAT, LRCX and TER stay on watchlists as profitability anchors."
+    },
+    {
+      "headline": "Why Did Teradyne Stock Rise?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=34386ffe20991712c4394dc49e4d82c2624c71ac5756fb29cdacee42b36ea2f8",
+      "datetime": 1797254708,
+      "summary": "Teradyne stock rose 6.8% on Friday, December 11. The S&P 500 gained 0.3% that day. The earnings calendar and S&P index announcements showed nothing for Teradyne from December 8 to December 11, yet all 16 other companies in its sub-industry, semiconductor materials and equipment, with a market value of $2 billion or more rose too. What lifted the group, and how much of the gain was Teradyne's own."
+    },
+    {
+      "headline": "Buy These 3 Bigwigs With Extensive Robotics Applications for 2027",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=d85b1e10067471f2e99190fafdd1dbd66dbebed4124d82cba69d3b990a2a216a",
+      "datetime": 1797251700,
+      "summary": "CDNS, ISRG and TER are 3 top-ranked robotics stocks for 2027, with rising earnings estimates and significant price upside potential."
+    },
+    {
       "headline": "3 AI Infrastructure Stocks Retail Investors Are Watching For Data Center Growth",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=95a8d36dfba53fa5e80aa00af937bd3b47b36710efe9eb2eb76a7dde8c5eefa6",
@@ -29,34 +57,6 @@
       "url": "https://finnhub.io/api/news?id=7d601309cb2505b9c4f386b1dae0dcc90b6e9a4ed27479cd062d7ebaf613767e",
       "datetime": 1797073265,
       "summary": "Teradyne passes most of Navellier\u2019s Little Book growth screen on earnings, sales, cash flow and ROE, but cyclicality and valuation risks remain."
-    },
-    {
-      "headline": "S&P 500 Top Movers for December 11, 2026: Airlines and Semiconductor Stocks Among Gainers, Energy and Financials Among Decliners",
-      "source": "ChartMill",
-      "url": "https://finnhub.io/api/news?id=ec97fa566abb5848d134392c1edb57a7f526f79907da753c3b8704fca359bca5",
-      "datetime": 1797019562,
-      "summary": "S&P 500 top movers on December 11, 2026: United Airlines, Broadcom, Southwest, Flex, Delta and Micron gained; Dell, Principal, APA, Halliburton and Huntington Bancshares declined."
-    },
-    {
-      "headline": "S&P 500 Top Movers in Today's US Session: Airlines Gain, Energy Stocks Fall",
-      "source": "ChartMill",
-      "url": "https://finnhub.io/api/news?id=7f3421e52ad55bb9a8a7e02def383efd86f0aceb2bc05e05f186798178245bd0",
-      "datetime": 1797010550,
-      "summary": "S&P 500 top movers in today's US session: United Airlines, Southwest and Delta lead gainers, while Dell, Principal Financial and energy names lead losers."
-    },
-    {
-      "headline": "Best Growth Stocks to Buy for December 11th",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=6c97f15c3a3a45342a933ffe4d6be6dc71626a2d611016c67701e7eca2c0ef29",
-      "datetime": 1796976120,
-      "summary": "OSCR, PBR and TER made it to the Zacks Rank #1 (Strong Buy) growth stocks list on December 11th, 2026."
-    },
-    {
-      "headline": "Can Teradyne (TER) Justify Its Price With Future Cash Flow?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=ee161c06cf6ff12f4a965f247fbf4c8988dc342fc03c11f38792dcfefb3c9afb",
-      "datetime": 1796969759,
-      "summary": "Teradyne has given long term holders a powerful ride, with the share price moving sharply over the past few years and more recently pulling back. That mix of a strong multi year run and short term weakness puts the focus squarely on one issue for you as an investor: Are the cash flows behind the business enough to support where the stock trades today? Over the past 3 years the stock has gained abo"
     }
   ],
   "filings": [
@@ -82,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-11",
+  "data_asof": "2026-12-14",
   "price": {
-    "last": 225.77,
-    "open": 215.06,
-    "prev_close": 211.44,
-    "move_day_pct": 6.78,
-    "move_open_close_pct": 4.98,
-    "move_week_pct": -4.17
+    "last": 220.03,
+    "open": 222.5,
+    "prev_close": 225.77,
+    "move_day_pct": -2.54,
+    "move_open_close_pct": -1.11,
+    "move_week_pct": -0.8
   },
   "indicators": {
     "rsi14": {
-      "value": 44.3,
+      "value": 42.8,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -14.413,
-      "signal": -17.21,
-      "hist": 2.797,
-      "hist_prev": 2.648,
-      "read": "Bullish \u2014 MACD above signal, momentum building"
+      "macd": -14.042,
+      "signal": -16.576,
+      "hist": 2.534,
+      "hist_prev": 2.797,
+      "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 255.57,
-      "lower": 203.43,
-      "mid": 229.5,
-      "pctb": 0.429,
+      "upper": 252.72,
+      "lower": 203.34,
+      "mid": 228.03,
+      "pctb": 0.338,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 22.12,
-      "read": "22% above its 52-week low"
+      "value": 19.02,
+      "read": "19% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -53.29,
-      "read": "53% below its 52-week high"
+      "value": -54.48,
+      "read": "54% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 342.79,
-      "pct": -34.14,
-      "read": "34% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 342.29,
+      "pct": -35.72,
+      "read": "36% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 19.24,
-      "pct_of_price": 8.52,
+      "value": 18.77,
+      "pct_of_price": 8.53,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 1.06,
+      "value": 0.81,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 54.1,
+      "value": 51.7,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 184.87,
   "high_52w": 483.35,
-  "ma50": 285.95,
-  "ma200": 342.79
+  "ma50": 281.38,
+  "ma200": 342.29
 }

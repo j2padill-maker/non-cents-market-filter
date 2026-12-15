@@ -2,7 +2,7 @@
   "ticker": "CGNX",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-13T16:55:05.220845-08:00",
+  "generated_at": "2026-12-14T16:52:00.038331-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,13 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "Cognex Targets Double-Digit Growth as AI Inspections and RealSense Expand Its Reach",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=683b533cc0373edb060e6fd3b4fc6c1a67acff21394ca59f06e5129c51fab635",
+      "datetime": 1797279137,
+      "summary": "Cognex (NASDAQ:CGNX) is targeting annual organic growth of 10% to 11% through the business cycle, with its RealSense acquisition expected to add at least another 3% of inorganic growth, Chief Financial Officer Dennis Fehr said at Nasdaq\u2019s London conference. Fehr said the machine vision company sees"
+    },
     {
       "headline": "Autonomous Inspection Systems Market Forecast to Grow from $7.32 Billion (2026) to $13.16 Billion by 2030, Profiling Siemens, ABB, DJI, Cognex, Honeywell & 15 Other Key Players",
       "source": "Yahoo",
@@ -54,50 +61,50 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-11",
+  "data_asof": "2026-12-14",
   "price": {
-    "last": 46.76,
-    "open": 46.61,
-    "prev_close": 46.32,
-    "move_day_pct": 0.95,
-    "move_open_close_pct": 0.32,
-    "move_week_pct": -6.46
+    "last": 45.79,
+    "open": 47.19,
+    "prev_close": 46.76,
+    "move_day_pct": -2.07,
+    "move_open_close_pct": -2.96,
+    "move_week_pct": -6.28
   },
   "indicators": {
     "rsi14": {
-      "value": 40.8,
-      "read": "Neutral"
+      "value": 38.8,
+      "read": "Oversold"
     },
     "macd": {
-      "macd": -1.329,
-      "signal": -1.402,
-      "hist": 0.073,
-      "hist_prev": 0.178,
-      "read": "Bullish \u2014 MACD above signal"
+      "macd": -1.46,
+      "signal": -1.414,
+      "hist": -0.046,
+      "hist_prev": 0.073,
+      "read": "Bearish \u2014 MACD below signal"
     },
     "bollinger_pctb": {
-      "upper": 52.35,
-      "lower": 44.89,
-      "mid": 48.62,
-      "pctb": 0.251,
-      "read": "Mid-band \u2014 no extreme"
+      "upper": 52.29,
+      "lower": 44.54,
+      "mid": 48.41,
+      "pctb": 0.162,
+      "read": "Near the lower band"
     },
     "pct_from_52w_low": {
-      "value": 35.18,
-      "read": "35% above its 52-week low"
+      "value": 32.38,
+      "read": "32% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -35.22,
-      "read": "35% below its 52-week high"
+      "value": -36.57,
+      "read": "37% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 58.2,
-      "pct": -19.66,
-      "read": "20% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 58.16,
+      "pct": -21.27,
+      "read": "21% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 2.36,
-      "pct_of_price": 5.05,
+      "value": 2.34,
+      "pct_of_price": 5.11,
       "read": "High daily volatility"
     },
     "rel_volume": {
@@ -105,12 +112,12 @@
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 42.7,
+      "value": 34.3,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 34.59,
   "high_52w": 72.19,
-  "ma50": 53.46,
-  "ma200": 58.2
+  "ma50": 53.07,
+  "ma200": 58.16
 }

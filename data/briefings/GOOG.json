@@ -2,7 +2,7 @@
   "ticker": "GOOG",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-13T16:55:17.013451-08:00",
+  "generated_at": "2026-12-14T16:52:12.128486-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,46 +17,46 @@
   ],
   "news": [
     {
-      "headline": "TeraWulf Wins From Nscale\u2019s Anthropic Pause: Its $19 Billion Lease Has a Backstop",
+      "headline": "'Everything has a trade-off ': Quiet data centers may come at a cost to communities",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=da1fa4c88356e9e88c17bd66bc20438efe2d8ae19de8b0f7a42acb0920b5665f",
-      "datetime": 1797200431,
-      "summary": "Key TakeawaysNscale paused work on the West Virginia campus behind Anthropic\u2019s roughly $45 billion commitment while it looks for financing. TeraWulf\u2019s $19 billion Anthropic lease has a credit backstop from Alphabet\u2019s Google, which Nscale\u2019s campus lacks."
+      "url": "https://finnhub.io/api/news?id=a378f1c16ea8619afac59b005bbfe725c66282745e7b4ee3b7cba1bcef71d16a",
+      "datetime": 1797286218,
+      "summary": "Karman Industries co-founder and CEO David Tearse joins Yahoo Finance's Deirdre Bosa to discuss the trade-offs of quieter data centers tied to on-site power generation and cooling choices."
     },
     {
-      "headline": "Can Sergey Brin's Ex-Wife Get $33.5M for Their Malibu Home? Median Prices There Just Fell Nearly 30%",
+      "headline": "Oracle Second-Quarter Results Top Estimates as Cloud Infrastructure Sales Surge",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=62c441cf591d71e3d8f7497b38da887349220e716d65d7bbc6590c081c92a64c",
-      "datetime": 1797195607,
-      "summary": "Quick Read Nicole Shanahan is seeking $33.5 million for the Malibu estate she and Sergey Brin bought for $13.5 million in 2020, even as local home prices have declined. Brin has spent nearly $178 million on four homes since their..."
+      "url": "https://finnhub.io/api/news?id=520a9ef8100233d3f404b0e9c758051706170ad808a149fe511c468aeff3dc93",
+      "datetime": 1797285603,
+      "summary": "Oracle's (ORCL) fiscal second-quarter results surpassed Wall Street's estimates, driven by accelerat"
     },
     {
-      "headline": "Opinion: Alphabet Will \u201cDo a Much Better Job to Monetize,\u201d per Michael Nathanson. Meta Holders, Take Note",
+      "headline": "Billionaires Laura and John Arnold\u2019s Foundation Reported a $345 Million 13F Portfolio, Up 4.5%, With Just 5 Positions and Alphabet as Its Biggest Stock",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=f6821d175e205f53946f8e42b036ec2745d7169a9a553aad129d79575334c833",
-      "datetime": 1797184365,
-      "summary": "Key TakeawaysAlphabet (GOOG) could have an advantage over OpenAI in monetizing AI search, according to MoffettNathanson co-founder Michael Nathanson. Meta Platforms (META) grew third-quarter revenue by 26%, but shrinking operating margins highlight the financial pressure of its AI investments."
+      "url": "https://finnhub.io/api/news?id=c64c8c800547a2d542fcb67393e7efa81cd1bca996392ade75c72c9c07c73102",
+      "datetime": 1797285384,
+      "summary": "A billionaire energy trader turned philanthropist keeps a surprisingly tiny stock portfolio, and most of it isn't even in individual companies. See what two tech giants, and one mystery fund, reveal about where the Arnolds place their bets."
     },
     {
-      "headline": "Elon Musk puts Apple, Google and Microsoft under a new spotlight",
+      "headline": "Oracle stock climbs as Q2 earnings and revenue top estimates",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=d3e6a20fc6bfd658913793a39cf8830476b19201fa2b751e119cfb47f8ac228e",
-      "datetime": 1797184020,
-      "summary": "A growing concern has prompted an unusual response from Silicon Valley."
+      "url": "https://finnhub.io/api/news?id=ffdb7b7932acbd6bd4b7b8f0badfc8f32074e6b2161a8aa29ba0d3c936a51f1b",
+      "datetime": 1797285234,
+      "summary": "Investing.com -- Oracle Corporation (NYSE: ORCL) reported second-quarter fiscal 2027 financial results on Monday, beating Wall Street expectations on both adjusted earnings per share and revenue and sending shares up 3.75%."
     },
     {
-      "headline": "\u201c92% of the Earnings Growth\u201d Comes Through 20 Names, per Rick Rieder. Nvidia Carries the Index; Microsoft Pays",
+      "headline": "Oracle Smashes Earnings, Bleeds Cash",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=de9d9f3c1f6e628050f5050644f657340aba2081d6cf496ed02e63abcebc052a",
-      "datetime": 1797182449,
-      "summary": "Key TakeawaysBlackRock\u2019s Rick Rieder said on Bloomberg Surveillance that 92% of the stock market\u2019s earnings growth comes through 20 companies. Nvidia\u2019s adjusted net income rose $33."
+      "url": "https://finnhub.io/api/news?id=d7227979548f9c643d2325bb0b8e9257dd5bf593f205dcac00cfaccf869612e9",
+      "datetime": 1797284830,
+      "summary": "Oracle\u2019s AI buildout is working. Paying for it is the problem."
     },
     {
-      "headline": "More Revenue, Not More 15s: Google\u2019s Sandhu on Streaming\u2019s Ad Load Puzzle",
+      "headline": "Oracle revenue tops $22B as cloud results beat Q2 estimates",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=ddfa21277e7c1167674798bf8a47f922c757e1b160716523c7ea412cf12ba0a4",
-      "datetime": 1797180487,
-      "summary": "RANCHO PALOS VERDES, CALIF. \u2014 Can streamers earn more from every viewing hour without packing more 15- and 30-second spots into ad breaks, at a time when some worry viewers are already weary of ad loads? Live sports complicates the problem, with audiences that can swell by orders of magnitude mid-match, while generative AI could hand publishers more versions of ad creative than human reviewers can"
+      "url": "https://finnhub.io/api/news?id=b943a23936f0acc5d7bcefc30b605d8fe66b0b6fa3b3955b8f27cdfbdba35379",
+      "datetime": 1797284547,
+      "summary": "Alex Zukin, Wolfe Research Managing Director & Head of Software Research, joins Yahoo Finance's Deirdre Bosa to discuss second quarter earnings from Oracle (ORCL), with revenue hitting just over $22 billion and the completion of a gigawatt-scale AI data center campus in Texas."
     }
   ],
   "filings": [
@@ -82,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-11",
+  "data_asof": "2026-12-14",
   "price": {
-    "last": 264.8,
-    "open": 262.97,
-    "prev_close": 268.34,
-    "move_day_pct": -1.32,
-    "move_open_close_pct": 0.7,
-    "move_week_pct": -5.94
+    "last": 263.04,
+    "open": 266.0,
+    "prev_close": 264.8,
+    "move_day_pct": -0.66,
+    "move_open_close_pct": -1.11,
+    "move_week_pct": -7.37
   },
   "indicators": {
     "rsi14": {
-      "value": 36.0,
+      "value": 35.2,
       "read": "Oversold"
     },
     "macd": {
-      "macd": -6.579,
-      "signal": -6.591,
-      "hist": 0.012,
-      "hist_prev": 0.822,
-      "read": "Bullish \u2014 MACD above signal"
+      "macd": -7.278,
+      "signal": -6.728,
+      "hist": -0.549,
+      "hist_prev": 0.012,
+      "read": "Bearish \u2014 MACD below signal, momentum building to the downside"
     },
     "bollinger_pctb": {
-      "upper": 296.9,
-      "lower": 261.5,
-      "mid": 279.2,
-      "pctb": 0.093,
+      "upper": 295.7,
+      "lower": 259.77,
+      "mid": 277.74,
+      "pctb": 0.091,
       "read": "Near the lower band"
     },
     "pct_from_52w_low": {
-      "value": 0.38,
+      "value": 0.0,
       "read": "Sitting right at its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -33.51,
+      "value": -33.95,
       "read": "34% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 332.16,
-      "pct": -20.28,
-      "read": "20% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 331.92,
+      "pct": -20.75,
+      "read": "21% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 9.98,
-      "pct_of_price": 3.77,
+      "value": 9.88,
+      "pct_of_price": 3.76,
       "read": "Elevated volatility"
     },
     "rel_volume": {
-      "value": 1.16,
+      "value": 0.75,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 41.7,
+      "value": 39.2,
       "read": "Neutral money flow"
     }
   },
-  "low_52w": 263.79,
+  "low_52w": 263.04,
   "high_52w": 398.23,
-  "ma50": 301.89,
-  "ma200": 332.16
+  "ma50": 300.35,
+  "ma200": 331.92
 }

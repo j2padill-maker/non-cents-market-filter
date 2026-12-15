@@ -2,7 +2,7 @@
   "ticker": "GNRC",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-13T16:55:03.368277-08:00",
+  "generated_at": "2026-12-14T16:51:57.995893-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -36,20 +36,6 @@
       "url": "https://finnhub.io/api/news?id=f83d6f8889c458b9f8167c1ce95428fe5fa185a341f0d5a982813724ca938b5c",
       "datetime": 1796740920,
       "summary": "Dynamic tariffs, home EV charging and virtual power plant programs drive demand, with smart electrical panels and software platforms set to grow fastest and Asia-Pacific leading regional growth.Dublin, Dec. 08, 2026 (GLOBE NEWSWIRE) -- \"Home Energy Management Systems Market - Global Forecast (2026-2036)\" has been added to ResearchAndMarkets.com's offering. Global Home Energy Management Systems Mar"
-    },
-    {
-      "headline": "Allient shares are trading higher after the company reported better-than-expected Q4 financial results.",
-      "source": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=dd2675a89cb5fe1607650bee6114f8a14e3623cf4ea852fd6d065aac5f1807e1",
-      "datetime": 1796653946,
-      "summary": ""
-    },
-    {
-      "headline": "Tesla Says a New Tesla Plus Powerwall Gives \u201c2+ days of home backup.\u201d That Ties Car Sales to Tesla Energy",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=2a69a68db82dba39dbb39c1bd6ad26d2db6a2e0a3ee2f44baf38b92a48e064cd",
-      "datetime": 1796633453,
-      "summary": "Key TakeawaysTesla said in a Dec. 3 post on X that new Teslas paired with a Powerwall give more than two days of home backup through Powershare."
     }
   ],
   "filings": [
@@ -75,63 +61,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-11",
+  "data_asof": "2026-12-14",
   "price": {
-    "last": 205.56,
-    "open": 204.87,
-    "prev_close": 203.26,
-    "move_day_pct": 1.13,
-    "move_open_close_pct": 0.34,
-    "move_week_pct": -9.67
+    "last": 204.16,
+    "open": 206.24,
+    "prev_close": 205.56,
+    "move_day_pct": -0.68,
+    "move_open_close_pct": -1.01,
+    "move_week_pct": -5.02
   },
   "indicators": {
     "rsi14": {
-      "value": 48.4,
+      "value": 47.7,
       "read": "Neutral"
     },
     "macd": {
-      "macd": 4.303,
-      "signal": 5.556,
-      "hist": -1.253,
-      "hist_prev": -0.435,
+      "macd": 3.255,
+      "signal": 5.096,
+      "hist": -1.841,
+      "hist_prev": -1.253,
       "read": "Bearish \u2014 MACD below signal, momentum building to the downside"
     },
     "bollinger_pctb": {
-      "upper": 238.57,
-      "lower": 180.82,
-      "mid": 209.7,
-      "pctb": 0.428,
+      "upper": 238.05,
+      "lower": 182.68,
+      "mid": 210.37,
+      "pctb": 0.388,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 50.74,
-      "read": "51% above its 52-week low"
+      "value": 49.71,
+      "read": "50% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -30.45,
-      "read": "30% below its 52-week high"
+      "value": -30.92,
+      "read": "31% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 219.95,
-      "pct": -6.54,
+      "ma200": 219.85,
+      "pct": -7.14,
       "read": "7% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 11.93,
-      "pct_of_price": 5.8,
+      "value": 11.58,
+      "pct_of_price": 5.67,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.55,
+      "value": 0.51,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 60.5,
+      "value": 54.0,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 136.37,
   "high_52w": 295.54,
-  "ma50": 204.02,
-  "ma200": 219.95
+  "ma50": 203.76,
+  "ma200": 219.85
 }

@@ -2,7 +2,7 @@
   "ticker": "NET",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-13T16:55:02.365919-08:00",
+  "generated_at": "2026-12-14T16:51:57.023059-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,27 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "Palo Alto and Cloudflare Are \u201cthe Next Generation AI Based Security,\u201d per Ted Mortonson. Money Is Following",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=576742eadfafe7c9a74fa7d2da58be17d26c47bf172dfa5c23776e63e8b4bb21",
+      "datetime": 1797199138,
+      "summary": "Key TakeawaysBaird technology strategist Ted Mortonson identified Palo Alto Networks (PANW), Cloudflare (NET), and CrowdStrike (CRWD) as AI security leaders attracting institutional interest. Palo Alto and Cloudflare both reported 39% quarterly revenue growth, while CrowdStrike agreed to acquire Zscaler (ZS) in a $43."
+    },
+    {
+      "headline": "The scariest thing about AI is that it finds ways to cheat: Richard Socher",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=a9ba5742d456500c753df6383033e97c29d18ff915a1de02703550d6d7fb5fe4",
+      "datetime": 1797177926,
+      "summary": "Add another voice keeping it real on the power of AI."
+    },
+    {
+      "headline": "Battle Over Closed AI Collides With Rising Global Internet Censorship",
+      "source": "Benzinga",
+      "url": "https://finnhub.io/api/news?id=f340d17122b649552e0e2d60752a6b6f81f88065c6f1cea19d4aa6d095fa1bfa",
+      "datetime": 1797168006,
+      "summary": "David Sacks and Palantir CEO Alex Karp warn closed AI risks concentrating power as global internet censorship surges and Cloudflare backs Freedom House."
+    },
     {
       "headline": "Cloudflare (NET) Stock Gets Fair Value Bump As Analysts Debate AI And Security Upside",
       "source": "Yahoo",
@@ -36,30 +57,15 @@
       "url": "https://finnhub.io/api/news?id=256c3e46145bf9ff79018b528033d71e73128c775037d29cb41566911fc64455",
       "datetime": 1797094802,
       "summary": "As post-quantum security gains urgency, these three Truist-backed cybersecurity stocks could be attractive additions to investors\u2019 portfolios."
-    },
-    {
-      "headline": "As Cloudflare Teams Up With Nebius, Here\u2019s How You Should Play NET Stock Now",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=c30f6f56174dffae2b7eed0c711b3833cd486cbfe49d41b1da91ce911c890a0d",
-      "datetime": 1797021475,
-      "summary": "Cloudflare is partnering with Nebius to deliver AI applications at scale."
-    },
-    {
-      "headline": "Cloudflare\u2019s Upgrade Signals More Room to Run for Cybersecurity Stocks",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=4ff22f898c186f9437eeaab840c0a5238dd4f6dafc6bb6f5bc37f06a11cbc336",
-      "datetime": 1797019680,
-      "summary": "Growing cybersecurity threats fueled by artificial intelligence are bolstering the outlook for security software companies."
-    },
-    {
-      "headline": "IonQ Is Up 11% in a Week. Is the Encryption Scare Really That Good?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=39f0035e561719f5a44ff97bd19edabd4e606ce8f47adc7ed1f7f3128050d6e9",
-      "datetime": 1797010541,
-      "summary": "Key TakeawaysIonQ is up 11% in a week as the Nasdaq 100 fell, mostly on an NSA encryption warning that lifted D-Wave Quantum and Rigetti Computing. The new encryption runs on ordinary computers, but IonQ already sells post-quantum security."
     }
   ],
   "filings": [
+    {
+      "form": "8-K",
+      "title": "Material event (8-K)",
+      "date": "2026-12-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/cloud-20261210.htm"
+    },
     {
       "form": "10-Q",
       "title": "Quarterly report (10-Q)",
@@ -71,74 +77,68 @@
       "title": "Material event (8-K)",
       "date": "2026-11-05",
       "url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000060/cloud-20261105.htm"
-    },
-    {
-      "form": "8-K",
-      "title": "Material event (8-K)",
-      "date": "2026-08-13",
-      "url": "https://www.sec.gov/Archives/edgar/data/1477333/000095010326012340/dp251721_8k.htm"
     }
   ],
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-11",
+  "data_asof": "2026-12-14",
   "price": {
-    "last": 309.43,
-    "open": 341.48,
-    "prev_close": 330.87,
-    "move_day_pct": -6.48,
-    "move_open_close_pct": -9.39,
-    "move_week_pct": -19.42
+    "last": 311.54,
+    "open": 312.24,
+    "prev_close": 309.43,
+    "move_day_pct": 0.68,
+    "move_open_close_pct": -0.22,
+    "move_week_pct": -14.01
   },
   "indicators": {
     "rsi14": {
-      "value": 46.6,
+      "value": 47.1,
       "read": "Neutral"
     },
     "macd": {
-      "macd": 11.013,
-      "signal": 10.348,
-      "hist": 0.665,
-      "hist_prev": 4.32,
-      "read": "Bullish \u2014 MACD above signal"
+      "macd": 8.323,
+      "signal": 9.943,
+      "hist": -1.62,
+      "hist_prev": 0.665,
+      "read": "Bearish \u2014 MACD below signal, momentum building to the downside"
     },
     "bollinger_pctb": {
-      "upper": 386.43,
-      "lower": 253.8,
-      "mid": 320.12,
-      "pctb": 0.419,
+      "upper": 386.52,
+      "lower": 254.29,
+      "mid": 320.4,
+      "pctb": 0.433,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 93.16,
-      "read": "93% above its 52-week low"
+      "value": 94.48,
+      "read": "94% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -19.42,
+      "value": -18.87,
       "read": "19% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 266.84,
-      "pct": 15.96,
+      "ma200": 267.53,
+      "pct": 16.45,
       "read": "16% above its 200-day average \u2014 long-term uptrend"
     },
     "atr14": {
-      "value": 26.04,
-      "pct_of_price": 8.42,
+      "value": 26.05,
+      "pct_of_price": 8.36,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 3.98,
-      "read": "Heavy volume \u2014 well above average"
+      "value": 1.39,
+      "read": "Above-average volume"
     },
     "mfi14": {
-      "value": 45.5,
+      "value": 40.0,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 160.19,
   "high_52w": 384.01,
-  "ma50": 315.88,
-  "ma200": 266.84
+  "ma50": 315.13,
+  "ma200": 267.53
 }
