@@ -2,7 +2,7 @@
   "ticker": "DDOG",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-14T16:51:56.011785-08:00",
+  "generated_at": "2026-12-15T16:50:06.486591-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,46 +17,46 @@
   ],
   "news": [
     {
-      "headline": "Stock Market Today, Dec. 14: S&P 500 Sinks 1% as Oracle Earnings Raise the Stakes for Micron and the AI Trade",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=e5400e413ba7e9851c1c8c61350285bfc46e91a8f94443c9d51db76e4ddb8054",
-      "datetime": 1797286463,
-      "summary": "Wall Street faced renewed selling pressure Monday as investors assessed whether strong AI demand can support lofty valuations and continued infrastructure spending."
-    },
-    {
-      "headline": "Snowflake (SNOW) Is One of AI\u2019s Clearest Software Winners",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=4c70f81c728e3fe2b602f96399b2793e8e131f0b5a5a89dec69ea14f0025ac99",
-      "datetime": 1797283140,
-      "summary": "Snowflake (SNOW) is emerging as one of the clearest software winners, as companies increasingly rely on its platform to manage the data needed to build applications and deploy artificial intelligence (AI) agents. While fears of AI disruption have weighed on traditional software stocks, Snowflake has taken a different path. Shares are up 20.81% this year, compared with declines of 50.68% for Servic"
-    },
-    {
-      "headline": "S&P 500 Top Movers for December 14, 2026: Datadog, Incyte Gain; Bristol-Myers, Take-Two Fall",
+      "headline": "S&P 500 Top Movers for Dec. 15, 2026: Oracle Leads Gainers, Pfizer Leads Losers",
       "source": "ChartMill",
-      "url": "https://finnhub.io/api/news?id=756742b1819cd788dcd09c0ed2d688be3d91da9d24a61358dd8d6a2eebecddb1",
-      "datetime": 1797278750,
-      "summary": "S&P 500 top movers on December 14, 2026: Datadog rose 7.17%, Incyte 6.59%; Bristol-Myers Squibb fell 10.07% and Take-Two 7.13%."
+      "url": "https://finnhub.io/api/news?id=7e70abf22420eed8f13f980cbcf1cfa6a655c9d0dea05003ae7cd6756453ecdc",
+      "datetime": 1797365148,
+      "summary": "S&P 500 top movers for Dec. 15, 2026: Oracle jumped 10.77% to lead gainers, while Pfizer fell 4.67% to lead decliners. See the biggest gainers and losers."
     },
     {
-      "headline": "Datadog Soars 8%, Snowflake Up 5% as Software Stocks Rebound Without Company News",
+      "headline": "Datadog Stocks Jump 5.95% as Software Rebound Extends Into a Second Day",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=275db31886b5d2c29558002d0e8bbbd10f01d65dea8b4fdcfdf26af7421e2808",
-      "datetime": 1797272663,
-      "summary": "Key TakeawaysDatadog shares jumped 8% today with no company news, as Snowflake and other software stocks bounced back from Friday\u2019s sell-off. Datadog guides to about 25% revenue growth this quarter, and analysts expect about 22% a year in 2027 and 2028."
+      "url": "https://finnhub.io/api/news?id=9f9a542771687c159674b76d9513387224fc92f44e07b11895554faa2c4e72b5",
+      "datetime": 1797364245,
+      "summary": "Shares added to Monday's 6.44% gain with no company announcement, while two executives filed notices of proposed sales."
     },
     {
-      "headline": "S&P 500 Top Gainers and Decliners in Today's US Session",
+      "headline": "S&P 500 Top Movers for Dec. 15: Oracle Leads Gainers, Coinbase Leads Decliners",
       "source": "ChartMill",
-      "url": "https://finnhub.io/api/news?id=b9a0d19acf6736ca1c438f6cdc1a7aa46511b8db4790b7776112b79c2ef9170b",
-      "datetime": 1797269749,
-      "summary": "S&P 500 components with the largest moves in today's US session include Datadog, up 7.72%, and Bristol-Myers Squibb, down 8.56%, among top gainers and losers."
+      "url": "https://finnhub.io/api/news?id=e27f7107da72be269fd66d7679be7cd13c0719d0620bf3288e98e6e51aa6a66b",
+      "datetime": 1797356158,
+      "summary": "S&P 500 session movers on Dec. 15: Oracle rose 10.86% to lead gainers, while Coinbase fell 5.63% to lead decliners. See the full list of top gainers and losers."
     },
     {
-      "headline": "Cloudflare Soars 7%, Datadog Up 10% as Software Rebounds From a Sell-Off \u201cDivorced From Economics\u201d",
+      "headline": "Datadog vs. UiPath: Which Stock Is a Better Buy for 2027?",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=7d0b294aa745e93fdce6d6e622098f100e8d7503f7790f3fc60021d3da9b7641",
-      "datetime": 1797262279,
-      "summary": "Key TakeawaysCloudflare shares rose 7% this morning with no news of their own, as Datadog and Snowflake led a software rebound from last week\u2019s AI sell-off. CoreWeave\u2019s $4."
+      "url": "https://finnhub.io/api/news?id=81d31cdde55fcbc2a8ef7a7a725eec3f97c5a284961f1f6c27bda9a579c8ecec",
+      "datetime": 1797352502,
+      "summary": "Datadog's 33,500 customers meet UiPath's heavy reliance on top clients, and the two take very different paths to enterprise spending."
+    },
+    {
+      "headline": "Datadog or Snowflake? The Steadier Software Stock for a Retirement Portfolio.",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=5e8263fb868d11f9f336ad09143abe2ef22357195abd3026fdd65c7ab803958e",
+      "datetime": 1797343450,
+      "summary": "Both stocks have beaten the market in 2026, yet only one fits the needs of someone living off a portfolio. One wins on growth, the other on financial strength, and a retiree has to decide which matters more."
+    },
+    {
+      "headline": "Can Palantir Sustain Its Remarkable Rule of 40 Score of 158%?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=b4ac9a08ec1264f193538a8b3687a494a4b800a7847fe45382fab54aa8196f9d",
+      "datetime": 1797342540,
+      "summary": "PLTR's Rule of 40 score hits 158% as AI demand fuels growth and margins expand. Can it sustain the momentum amid competition?"
     }
   ],
   "filings": [
@@ -82,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-14",
+  "data_asof": "2026-12-15",
   "price": {
-    "last": 176.0,
-    "open": 165.35,
-    "prev_close": 165.35,
-    "move_day_pct": 6.44,
-    "move_open_close_pct": 6.44,
-    "move_week_pct": 0.78
+    "last": 187.03,
+    "open": 178.35,
+    "prev_close": 176.0,
+    "move_day_pct": 6.27,
+    "move_open_close_pct": 4.87,
+    "move_week_pct": -0.98
   },
   "indicators": {
     "rsi14": {
-      "value": 45.0,
+      "value": 50.2,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -8.153,
-      "signal": -10.732,
-      "hist": 2.579,
-      "hist_prev": 2.73,
-      "read": "Bullish \u2014 MACD above signal"
+      "macd": -6.793,
+      "signal": -9.944,
+      "hist": 3.151,
+      "hist_prev": 2.579,
+      "read": "Bullish \u2014 MACD above signal, momentum building"
     },
     "bollinger_pctb": {
-      "upper": 193.84,
-      "lower": 153.39,
-      "mid": 173.61,
-      "pctb": 0.559,
-      "read": "Mid-band \u2014 no extreme"
+      "upper": 195.37,
+      "lower": 153.28,
+      "mid": 174.32,
+      "pctb": 0.802,
+      "read": "Near the upper band"
     },
     "pct_from_52w_low": {
-      "value": 71.51,
-      "read": "72% above its 52-week low"
+      "value": 82.26,
+      "read": "82% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -39.98,
-      "read": "40% below its 52-week high"
+      "value": -36.22,
+      "read": "36% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 206.92,
-      "pct": -14.94,
-      "read": "15% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 207.3,
+      "pct": -9.78,
+      "read": "10% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 13.21,
-      "pct_of_price": 7.5,
+      "value": 13.54,
+      "pct_of_price": 7.24,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 1.03,
+      "value": 1.14,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 48.1,
+      "value": 53.5,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 102.61,
   "high_52w": 293.26,
-  "ma50": 215.33,
-  "ma200": 206.92
+  "ma50": 213.54,
+  "ma200": 207.3
 }

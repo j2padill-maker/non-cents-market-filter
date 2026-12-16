@@ -2,7 +2,7 @@
   "ticker": "OII",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-14T16:52:05.226015-08:00",
+  "generated_at": "2026-12-15T16:50:16.091270-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -15,7 +15,22 @@
     "rel_volume",
     "mfi14"
   ],
-  "news": [],
+  "news": [
+    {
+      "headline": "Expro's $3.5 Billion Subsea Deal Would Give Baker Hughes A 47% Stake",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=4da96faaedc3259e3abacbae54c3c1c5dc91595f1575cdc8478d75baecde7f4b",
+      "datetime": 1797340649,
+      "summary": "Expro's $3.5 billion SSPS deal would add 1,000-plus subsea trees, but financing costs and dilution pose risks; Baker Hughes would take a 47% stake."
+    },
+    {
+      "headline": "Oceaneering International (OII) Exited Following Q2 Earnings Beat and Stock Appreciation",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=f95e84afb2f3b6047c9ea8c54378d17ca7317600d5ad348bbf92d010ec899396",
+      "datetime": 1797263306,
+      "summary": "Aristotle Capital Boston, LLC, an investment advisor, released its \u201cSmall Cap Equity Strategy\u201d investor letter for the third quarter of 2026. The letter can be downloaded here. During the quarter, U.S. small-cap equities retreated, with the Russell 2000 Index declining 7.23%, as rising Treasury yields, inflation concerns, and renewed enthusiasm for mega-cap technology weighed on [\u2026]"
+    }
+  ],
   "filings": [
     {
       "form": "8-K",
@@ -39,63 +54,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-14",
+  "data_asof": "2026-12-15",
   "price": {
-    "last": 31.63,
-    "open": 32.26,
-    "prev_close": 32.21,
-    "move_day_pct": -1.8,
-    "move_open_close_pct": -1.95,
-    "move_week_pct": -6.53
+    "last": 31.19,
+    "open": 31.31,
+    "prev_close": 31.63,
+    "move_day_pct": -1.39,
+    "move_open_close_pct": -0.38,
+    "move_week_pct": -10.32
   },
   "indicators": {
     "rsi14": {
-      "value": 34.1,
+      "value": 32.7,
       "read": "Oversold"
     },
     "macd": {
-      "macd": -1.187,
-      "signal": -1.289,
-      "hist": 0.102,
-      "hist_prev": 0.237,
-      "read": "Bullish \u2014 MACD above signal"
+      "macd": -1.295,
+      "signal": -1.29,
+      "hist": -0.004,
+      "hist_prev": 0.102,
+      "read": "Bearish \u2014 MACD below signal"
     },
     "bollinger_pctb": {
-      "upper": 35.98,
-      "lower": 31.39,
-      "mid": 33.68,
-      "pctb": 0.053,
+      "upper": 36.05,
+      "lower": 31.01,
+      "mid": 33.53,
+      "pctb": 0.036,
       "read": "Near the lower band"
     },
     "pct_from_52w_low": {
-      "value": 35.69,
-      "read": "36% above its 52-week low"
+      "value": 33.81,
+      "read": "34% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -41.55,
+      "value": -42.36,
       "read": "42% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 40.67,
-      "pct": -22.23,
-      "read": "22% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 40.65,
+      "pct": -23.27,
+      "read": "23% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 1.4,
-      "pct_of_price": 4.42,
+      "value": 1.36,
+      "pct_of_price": 4.35,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.84,
+      "value": 0.91,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 51.9,
+      "value": 51.3,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 23.31,
   "high_52w": 54.11,
-  "ma50": 37.75,
-  "ma200": 40.67
+  "ma50": 37.46,
+  "ma200": 40.65
 }

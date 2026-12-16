@@ -2,7 +2,7 @@
   "ticker": "BOTZ",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-14T16:52:04.521571-08:00",
+  "generated_at": "2026-12-15T16:50:15.449469-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,13 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "Oracle's Order Book Dipped On A Commerce Rule, And Customers Refilled The Hole In Weeks",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=f451fcad245229633dc46f60926ad865b94c96bd229e91d0225a7e9af5cf943b",
+      "datetime": 1797332700,
+      "summary": ""
+    },
     {
       "headline": "The Next Phase Of The AI Revolution",
       "source": "SeekingAlpha",
@@ -38,88 +45,81 @@
       "summary": "The bull case for Broadcom, Celestica, and Coherent: AI infrastructure bottlenecks, with Broadcom reporting 245% quarterly AI revenue growth."
     },
     {
+      "headline": "Humanoid Robots Could Go Mainstream in 2027: 2 Robotics ETFs to Watch as Factory Automation Takes Off",
+      "source": "Benzinga",
+      "url": "https://finnhub.io/api/news?id=0fc5ff5bd49c6cc4c75874c9922a5c1dac78cf9075446bfe20d85a1e78445de1",
+      "datetime": 1797255984,
+      "summary": "Humanoid robots could enter a commercial expansion phase in 2027, according to RoboStrategy. Here&#39;s how BOTZ and ROBO ETFs offer exposure."
+    },
+    {
       "headline": "Week Ahead: Oracle And Micron Test The AI Buildout",
       "source": "SeekingAlpha",
       "url": "https://finnhub.io/api/news?id=9b27bdc6a0c16c482e0a7901a99bd9a8d38a1387c423edda36b791467e8e5f11",
       "datetime": 1797241800,
       "summary": "After the Fed's hawkish guidance, November PPI and retail sales test whether further tightening is justified, a key driver for stocks, Bitcoin and gold."
-    },
-    {
-      "headline": "Oracle, Micron And Anthropic Test AI Stocks This Week",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=8b4b247b581f34355db306cf750861bb688c4455d210b286219019bd410699f9",
-      "datetime": 1797229898,
-      "summary": ""
-    },
-    {
-      "headline": "AI's Honeymoon Fades As Investors Demand More",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=7261440ed7207197fef71c8c64d10635b6b7b35555fdeefb1f04adebb95c3d25",
-      "datetime": 1797208200,
-      "summary": "AI financing concerns are raising questions about the data center buildout, although we remain constructive on opportunities in 2027."
     }
   ],
   "filings": [],
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-14",
+  "data_asof": "2026-12-15",
   "price": {
-    "last": 29.4,
-    "open": 29.72,
-    "prev_close": 29.62,
-    "move_day_pct": -0.74,
-    "move_open_close_pct": -1.08,
-    "move_week_pct": -1.24
+    "last": 29.34,
+    "open": 29.65,
+    "prev_close": 29.4,
+    "move_day_pct": -0.2,
+    "move_open_close_pct": -1.03,
+    "move_week_pct": -2.78
   },
   "indicators": {
     "rsi14": {
-      "value": 41.8,
+      "value": 41.5,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -0.566,
-      "signal": -0.605,
-      "hist": 0.039,
-      "hist_prev": 0.066,
+      "macd": -0.577,
+      "signal": -0.6,
+      "hist": 0.022,
+      "hist_prev": 0.039,
       "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 31.77,
-      "lower": 28.04,
-      "mid": 29.91,
-      "pctb": 0.364,
+      "upper": 31.75,
+      "lower": 27.99,
+      "mid": 29.87,
+      "pctb": 0.359,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 7.53,
+      "value": 7.32,
       "read": "Just off its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -29.34,
+      "value": -29.49,
       "read": "29% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 35.45,
-      "pct": -17.07,
+      "ma200": 35.41,
+      "pct": -17.14,
       "read": "17% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 0.82,
-      "pct_of_price": 2.78,
+      "value": 0.79,
+      "pct_of_price": 2.69,
       "read": "Elevated volatility"
     },
     "rel_volume": {
-      "value": 0.65,
+      "value": 0.99,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 69.7,
+      "value": 63.3,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 27.34,
   "high_52w": 41.61,
-  "ma50": 31.94,
-  "ma200": 35.45
+  "ma50": 31.81,
+  "ma200": 35.41
 }

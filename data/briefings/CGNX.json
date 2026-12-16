@@ -2,7 +2,7 @@
   "ticker": "CGNX",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-14T16:52:00.038331-08:00",
+  "generated_at": "2026-12-15T16:50:11.081174-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,6 +17,13 @@
   ],
   "news": [
     {
+      "headline": "Goldman Sachs Maintains Buy on Cognex, Lowers Price Target to $73",
+      "source": "Benzinga",
+      "url": "https://finnhub.io/api/news?id=fcdb7acffcca28b28be7cfd3c3f1419db9d253350ffa7dd1a54501f5088a05d6",
+      "datetime": 1797327510,
+      "summary": "Goldman Sachs  analyst Joe Ritchie   maintains Cognex (NASDAQ:CGNX) with a Buy and lowers the price target from $87 to $73."
+    },
+    {
       "headline": "Cognex Targets Double-Digit Growth as AI Inspections and RealSense Expand Its Reach",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=683b533cc0373edb060e6fd3b4fc6c1a67acff21394ca59f06e5129c51fab635",
@@ -29,13 +36,6 @@
       "url": "https://finnhub.io/api/news?id=7fede7d1c0e6b14ee1449ddb3b6f39200c2e0fcdb297a8e022f3ecfc946ae270",
       "datetime": 1796999220,
       "summary": "Workplace safety, aging infrastructure and demand for predictive maintenance are driving adoption of inspection robots, drones and AI machine vision, with North America the largest market in 2025 and Asia-Pacific growing fastest.Dublin, Dec. 11, 2026 (GLOBE NEWSWIRE) -- \"Autonomous Inspection Systems Market Report 2026\" has been added to ResearchAndMarkets.com's offering. Autonomous Inspection Sys"
-    },
-    {
-      "headline": "Cognex Corporation (CGNX) Presents at 55th Annual Nasdaq Investor Conference Transcript",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=966c227cdd827323cc353001ebef898d9f649867e067dcf99656966d7eccb54c",
-      "datetime": 1796732121,
-      "summary": ""
     }
   ],
   "filings": [
@@ -61,14 +61,14 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-14",
+  "data_asof": "2026-12-15",
   "price": {
-    "last": 45.79,
-    "open": 47.19,
-    "prev_close": 46.76,
-    "move_day_pct": -2.07,
-    "move_open_close_pct": -2.96,
-    "move_week_pct": -6.28
+    "last": 45.8,
+    "open": 46.31,
+    "prev_close": 45.79,
+    "move_day_pct": 0.02,
+    "move_open_close_pct": -1.1,
+    "move_week_pct": -6.7
   },
   "indicators": {
     "rsi14": {
@@ -76,48 +76,48 @@
       "read": "Oversold"
     },
     "macd": {
-      "macd": -1.46,
-      "signal": -1.414,
-      "hist": -0.046,
-      "hist_prev": 0.073,
-      "read": "Bearish \u2014 MACD below signal"
+      "macd": -1.544,
+      "signal": -1.44,
+      "hist": -0.104,
+      "hist_prev": -0.046,
+      "read": "Bearish \u2014 MACD below signal, momentum building to the downside"
     },
     "bollinger_pctb": {
-      "upper": 52.29,
-      "lower": 44.54,
-      "mid": 48.41,
-      "pctb": 0.162,
+      "upper": 52.34,
+      "lower": 44.26,
+      "mid": 48.3,
+      "pctb": 0.191,
       "read": "Near the lower band"
     },
     "pct_from_52w_low": {
-      "value": 32.38,
+      "value": 32.41,
       "read": "32% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -36.57,
+      "value": -36.55,
       "read": "37% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 58.16,
-      "pct": -21.27,
+      "ma200": 58.12,
+      "pct": -21.2,
       "read": "21% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 2.34,
-      "pct_of_price": 5.11,
+      "value": 2.26,
+      "pct_of_price": 4.93,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.84,
+      "value": 1.15,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 34.3,
+      "value": 33.7,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 34.59,
   "high_52w": 72.19,
-  "ma50": 53.07,
-  "ma200": 58.16
+  "ma50": 52.71,
+  "ma200": 58.12
 }

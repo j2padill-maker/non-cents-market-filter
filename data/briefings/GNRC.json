@@ -2,7 +2,7 @@
   "ticker": "GNRC",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-14T16:51:57.995893-08:00",
+  "generated_at": "2026-12-15T16:50:09.167852-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,6 +17,27 @@
   ],
   "news": [
     {
+      "headline": "Pressure Washer Market Forecast to Grow from $3.35 Billion (2026) to $4.48 Billion by 2032, Profiling Techtronic Industries, Stanley Black & Decker, Generac & 7 Other Key Players",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=43f3c02ab6a9ebac248ae004006f4b69e6c97334e252153b57038cd26fb20f3a",
+      "datetime": 1797365940,
+      "summary": "Cold water models and online sales are set to grow fastest as battery-powered and portable designs widen use across homes, vehicle care and industry, with Asia Pacific the fastest-growing region.Dublin, Dec. 15, 2026 (GLOBE NEWSWIRE) -- \"Pressure Washer Market: Global Forecast to 2032\" has been added to ResearchAndMarkets.com's offering. Pressure Washer Market Set to Reach USD 4.48 Billion by 2032"
+    },
+    {
+      "headline": "Amazon Partnership Expansion Drives Generac Holdings\u2019 (GNRC) Late-Quarter Rebound",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=dbc4fe1ad6982273ae150bbe84232ac2acaf8aa64ee20fd1171bb9c2c6f35fda",
+      "datetime": 1797344200,
+      "summary": "Brown Advisory, an investment management company, released its third-quarter 2026 investor letter for \u201cBrown Advisory Large-Cap Growth Strategy.\u201d The letter can be downloaded here. The Strategy outperformed its benchmark during the quarter, returning 3.2%, net of fees, compared to the Russell 1000\u00ae Growth Index, which returned 0.9%. On a YTD basis, the strategy continues to [\u2026]"
+    },
+    {
+      "headline": "Solar Stocks Diverge as Power Infrastructure Leads and Panel Makers Lag",
+      "source": "ChartMill",
+      "url": "https://finnhub.io/api/news?id=7497eb1eb97676b8d48e15a78654017c1789361d8ad4acdeac33852c39a889c5",
+      "datetime": 1797339950,
+      "summary": "Solar stocks stay weak, but leadership shifts to power equipment, storage, utility and infrastructure finance as pure-play manufacturing struggles."
+    },
+    {
       "headline": "Generac Holdings (NYSE:GNRC): A Decent Value Stock Trading at a Forward Earnings Discount",
       "source": "ChartMill",
       "url": "https://finnhub.io/api/news?id=aeda0dde780b9ffc87981d28157e8a03709ad8c45ab9da4e320838da430fe820",
@@ -29,13 +50,6 @@
       "url": "https://finnhub.io/api/news?id=078fecf1a769622f198e116b0bf35414fbe7cc1a568c57d8038e8ab0d285c714",
       "datetime": 1796910492,
       "summary": ""
-    },
-    {
-      "headline": "Home Energy Management Systems Market Forecast to Grow from $5.58 Billion (2026) to $19.62 Billion by 2036, Profiling Google, Resideo, Generac (ecobee), Schneider Electric & 11 Other Key Players",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=f83d6f8889c458b9f8167c1ce95428fe5fa185a341f0d5a982813724ca938b5c",
-      "datetime": 1796740920,
-      "summary": "Dynamic tariffs, home EV charging and virtual power plant programs drive demand, with smart electrical panels and software platforms set to grow fastest and Asia-Pacific leading regional growth.Dublin, Dec. 08, 2026 (GLOBE NEWSWIRE) -- \"Home Energy Management Systems Market - Global Forecast (2026-2036)\" has been added to ResearchAndMarkets.com's offering. Global Home Energy Management Systems Mar"
     }
   ],
   "filings": [
@@ -61,63 +75,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-14",
+  "data_asof": "2026-12-15",
   "price": {
-    "last": 204.16,
-    "open": 206.24,
-    "prev_close": 205.56,
-    "move_day_pct": -0.68,
-    "move_open_close_pct": -1.01,
-    "move_week_pct": -5.02
+    "last": 205.07,
+    "open": 205.57,
+    "prev_close": 204.16,
+    "move_day_pct": 0.45,
+    "move_open_close_pct": -0.24,
+    "move_week_pct": -3.58
   },
   "indicators": {
     "rsi14": {
-      "value": 47.7,
+      "value": 48.2,
       "read": "Neutral"
     },
     "macd": {
-      "macd": 3.255,
-      "signal": 5.096,
-      "hist": -1.841,
-      "hist_prev": -1.253,
+      "macd": 2.47,
+      "signal": 4.571,
+      "hist": -2.101,
+      "hist_prev": -1.841,
       "read": "Bearish \u2014 MACD below signal, momentum building to the downside"
     },
     "bollinger_pctb": {
-      "upper": 238.05,
-      "lower": 182.68,
-      "mid": 210.37,
-      "pctb": 0.388,
+      "upper": 236.75,
+      "lower": 185.93,
+      "mid": 211.34,
+      "pctb": 0.377,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 49.71,
+      "value": 50.38,
       "read": "50% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -30.92,
+      "value": -30.61,
       "read": "31% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 219.85,
-      "pct": -7.14,
+      "ma200": 219.72,
+      "pct": -6.67,
       "read": "7% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 11.58,
-      "pct_of_price": 5.67,
+      "value": 11.27,
+      "pct_of_price": 5.49,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.51,
+      "value": 0.56,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 54.0,
+      "value": 60.1,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 136.37,
   "high_52w": 295.54,
-  "ma50": 203.76,
-  "ma200": 219.85
+  "ma50": 203.56,
+  "ma200": 219.72
 }

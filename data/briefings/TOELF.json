@@ -2,7 +2,7 @@
   "ticker": "TOELF",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-14T16:51:55.254486-08:00",
+  "generated_at": "2026-12-15T16:50:05.474534-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,13 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "Wall Street split on ASM: UBS downgrades to Neutral, BofA names it a top pick",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=b2b3004c07de1633f6c534bba28c6e6d39b9fa8b7670f680a4cdc491018c77f4",
+      "datetime": 1797332705,
+      "summary": "Investing.com -- UBS downgraded ASM International to Neutral from Buy on Tuesday, while Bank of America reiterated its Buy rating and named the chip equipment maker its top pick in semiconductor capital equipment."
+    },
     {
       "headline": "MATCH Act's inclusion in defense bill disquiets foreign governments worried about US oversteps",
       "source": "Yahoo",
@@ -50,63 +57,56 @@
       "url": "https://finnhub.io/api/news?id=e6fbed9767a5e7a671ed41e2999114a24d906564d1f1ef366b904fad51f1659d",
       "datetime": 1796841328,
       "summary": "The flash memory maker can start repurchasing up to 25% of its shares on December 21 while preparing a U.S. listing."
-    },
-    {
-      "headline": "Advantest Stocks Fall 4.55% as Tokyo Chip Selloff Overshadows SEMICON Japan Launches",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=3254889f94952206fd79c5bcaf7568922894bb24224e79b02f791578c25aeaa5",
-      "datetime": 1796838042,
-      "summary": "The AI chip-test leader showcased co-packaged optics testing on the first day of SEMICON Japan as Tokyo chip equipment names slid."
     }
   ],
   "filings": [],
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-14",
+  "data_asof": "2026-12-15",
   "price": {
-    "last": 48.05,
-    "open": 48.05,
-    "prev_close": 49.19,
-    "move_day_pct": -2.32,
-    "move_open_close_pct": 0.0,
-    "move_week_pct": -6.46
+    "last": 47.64,
+    "open": 48.0,
+    "prev_close": 47.91,
+    "move_day_pct": -0.56,
+    "move_open_close_pct": -0.75,
+    "move_week_pct": -10.45
   },
   "indicators": {
     "rsi14": {
-      "value": 40.7,
+      "value": 40.2,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -2.63,
-      "signal": -2.494,
-      "hist": -0.136,
-      "hist_prev": -0.051,
+      "macd": -2.735,
+      "signal": -2.544,
+      "hist": -0.191,
+      "hist_prev": -0.145,
       "read": "Bearish \u2014 MACD below signal, momentum building to the downside"
     },
     "bollinger_pctb": {
-      "upper": 57.84,
-      "lower": 46.68,
-      "mid": 52.26,
-      "pctb": 0.123,
+      "upper": 57.88,
+      "lower": 46.04,
+      "mid": 51.96,
+      "pctb": 0.135,
       "read": "Near the lower band"
     },
     "pct_from_52w_low": {
-      "value": 27.65,
-      "read": "28% above its 52-week low"
+      "value": 26.56,
+      "read": "27% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -49.85,
+      "value": -50.28,
       "read": "50% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 64.33,
-      "pct": -25.31,
-      "read": "25% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 64.31,
+      "pct": -25.92,
+      "read": "26% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 3.36,
-      "pct_of_price": 7.0,
+      "value": 3.19,
+      "pct_of_price": 6.69,
       "read": "High daily volatility"
     },
     "rel_volume": {
@@ -114,12 +114,12 @@
       "read": "Light \u2014 quiet trading"
     },
     "mfi14": {
-      "value": 55.6,
+      "value": 52.2,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 37.64,
   "high_52w": 95.82,
-  "ma50": 59.92,
-  "ma200": 64.33
+  "ma50": 59.26,
+  "ma200": 64.31
 }

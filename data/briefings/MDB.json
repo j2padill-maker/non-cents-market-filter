@@ -2,7 +2,7 @@
   "ticker": "MDB",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-14T16:51:52.352429-08:00",
+  "generated_at": "2026-12-15T16:50:02.315743-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,20 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "Snowflake (SNOW) Is One of AI\u2019s Clearest Software Winners",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=4c70f81c728e3fe2b602f96399b2793e8e131f0b5a5a89dec69ea14f0025ac99",
+      "datetime": 1797283140,
+      "summary": "Snowflake (SNOW) is emerging as one of the clearest software winners, as companies increasingly rely on its platform to manage the data needed to build applications and deploy artificial intelligence (AI) agents. While fears of AI disruption have weighed on traditional software stocks, Snowflake has taken a different path. Shares are up 20.81% this year, compared with declines of 50.68% for Servic"
+    },
+    {
+      "headline": "Snowflake Stock Moves Higher Monday: What's Going On?",
+      "source": "Benzinga",
+      "url": "https://finnhub.io/api/news?id=425c8fe3dcd65bce71a3da8964eb0aeb1fd3dffa07386d679996b38e12a2278e",
+      "datetime": 1797259719,
+      "summary": "Snowflake Inc. (NYSE:SNOW) shares are climbing Monday, bouncing back from Friday&#39;s sell-off as cloud software stocks rebound even with the broader market and the tech sector trading lower."
+    },
     {
       "headline": "AI Agents Will \u201cDo 95% of the Code Writing,\u201d Says MongoDB\u2019s CEO. Software Payrolls Should Shrink Fast",
       "source": "Yahoo",
@@ -43,20 +57,6 @@
       "url": "https://finnhub.io/api/news?id=96a1f32c65ee722d65bb765b39129218dbf240386901fbc8066affce4b793798",
       "datetime": 1797003000,
       "summary": "The Global NoSQL Database Market is valued at USD 17.60 billion in 2026 and is projected to reach USD 78.50 billion by 2034, growing at a CAGR of 20.6%, according to the latest research by Maximize Market Research (MMR). The market is set to more than quadruple, adding about USD 60.9 billion in annual value, with North America the largest region, Asia Pacific the fastest-growing major region and A"
-    },
-    {
-      "headline": "Will Raised Guidance Change MongoDB (MDB) Stock Narrative",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=b44e7c2a2fba62f485841ceca0b2ef75e4551af22571891c3dd633fd1dfe3531",
-      "datetime": 1797002113,
-      "summary": "MongoDB reported third quarter fiscal 2027 revenue of US$781.7 million and net income of US$60.97 million, and raised full year guidance alongside fresh forecasts for the fourth quarter. The company highlighted Atlas enterprise demand, AI focused products such as Atlas Infinite and Atlas Agent Engine, and higher research and development investment as central to its long term plans. We will now loo"
-    },
-    {
-      "headline": "MongoDB (MDB) Dropped, So What Is The Market Seeing Here?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=8343b4dd9621501e8ab23c529d9e835a4f230c22b29fdab2d642c07a8d8be926",
-      "datetime": 1796998352,
-      "summary": "MongoDB (MDB) dropped after its latest results, even though the company moved from a small loss to a US$60.97 million profit on US$781.7 million in third quarter revenue and raised full year guidance. The negative reaction around US$260 a share comes after a sharp reset, with the 30 day share price return down 21.7% and the year to date share price return down 34.9%. The 1 year total shareholder r"
     }
   ],
   "filings": [
@@ -82,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-14",
+  "data_asof": "2026-12-15",
   "price": {
-    "last": 257.37,
-    "open": 253.07,
-    "prev_close": 252.28,
-    "move_day_pct": 2.02,
-    "move_open_close_pct": 1.7,
-    "move_week_pct": 0.09
+    "last": 258.86,
+    "open": 261.22,
+    "prev_close": 257.37,
+    "move_day_pct": 0.58,
+    "move_open_close_pct": -0.9,
+    "move_week_pct": -3.62
   },
   "indicators": {
     "rsi14": {
-      "value": 36.3,
+      "value": 37.0,
       "read": "Oversold"
     },
     "macd": {
-      "macd": -21.436,
-      "signal": -19.185,
-      "hist": -2.251,
-      "hist_prev": -2.848,
+      "macd": -21.046,
+      "signal": -19.558,
+      "hist": -1.488,
+      "hist_prev": -2.251,
       "read": "Bearish \u2014 MACD below signal"
     },
     "bollinger_pctb": {
-      "upper": 342.81,
-      "lower": 235.28,
-      "mid": 289.04,
-      "pctb": 0.205,
+      "upper": 339.85,
+      "lower": 232.44,
+      "mid": 286.14,
+      "pctb": 0.246,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 13.91,
+      "value": 14.57,
       "read": "Just off its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -45.51,
-      "read": "46% below its 52-week high"
+      "value": -45.19,
+      "read": "45% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 328.5,
-      "pct": -21.65,
-      "read": "22% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 328.17,
+      "pct": -21.12,
+      "read": "21% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 18.8,
-      "pct_of_price": 7.3,
+      "value": 18.34,
+      "pct_of_price": 7.09,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 1.13,
+      "value": 0.99,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 31.1,
+      "value": 35.5,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 225.95,
   "high_52w": 472.29,
-  "ma50": 329.36,
-  "ma200": 328.5
+  "ma50": 327.36,
+  "ma200": 328.17
 }

@@ -2,7 +2,7 @@
   "ticker": "NET",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-14T16:51:57.023059-08:00",
+  "generated_at": "2026-12-15T16:50:07.880927-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,46 +17,46 @@
   ],
   "news": [
     {
-      "headline": "Palo Alto and Cloudflare Are \u201cthe Next Generation AI Based Security,\u201d per Ted Mortonson. Money Is Following",
+      "headline": "Dow Jones Futures: Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Rise",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=576742eadfafe7c9a74fa7d2da58be17d26c47bf172dfa5c23776e63e8b4bb21",
-      "datetime": 1797199138,
-      "summary": "Key TakeawaysBaird technology strategist Ted Mortonson identified Palo Alto Networks (PANW), Cloudflare (NET), and CrowdStrike (CRWD) as AI security leaders attracting institutional interest. Palo Alto and Cloudflare both reported 39% quarterly revenue growth, while CrowdStrike agreed to acquire Zscaler (ZS) in a $43."
+      "url": "https://finnhub.io/api/news?id=5456536b1f85d3d1b56d06cc3baab521be40efd24564e06326d6f912a6fbd232",
+      "datetime": 1797378893,
+      "summary": "Another solid open fizzled, with the Dow Jones and Nvidia setting fresh lows. Anthropic and Cloudflare were winners."
     },
     {
-      "headline": "The scariest thing about AI is that it finds ways to cheat: Richard Socher",
+      "headline": "Inside the Bull Case for Cloudflare\u2019s Growth Run",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=a9ba5742d456500c753df6383033e97c29d18ff915a1de02703550d6d7fb5fe4",
-      "datetime": 1797177926,
-      "summary": "Add another voice keeping it real on the power of AI."
+      "url": "https://finnhub.io/api/news?id=8229b7969d3ac91585e5f261a57a87eac2058250ac12fa01049080b89ae77411",
+      "datetime": 1797374940,
+      "summary": "Stifel analysts see the potential for up to 30% growth."
     },
     {
-      "headline": "Battle Over Closed AI Collides With Rising Global Internet Censorship",
-      "source": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=f340d17122b649552e0e2d60752a6b6f81f88065c6f1cea19d4aa6d095fa1bfa",
-      "datetime": 1797168006,
-      "summary": "David Sacks and Palantir CEO Alex Karp warn closed AI risks concentrating power as global internet censorship surges and Cloudflare backs Freedom House."
+      "headline": "Stock Market Today, Dec. 15: Oracle's Gains Aren't Enough to Overcome Sticky Inflation Data",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=d3adebddc68583e131892887270eef567f4a2e91e0187b991d783a43488a8e48",
+      "datetime": 1797374297,
+      "summary": "Wholesale inflation data pressured markets as Nvidia fell to a fresh annual low today, Dec. 15, 2026."
     },
     {
-      "headline": "Cloudflare (NET) Stock Gets Fair Value Bump As Analysts Debate AI And Security Upside",
+      "headline": "Oracle, Nvidia, Anthropic, Cloudflare, Pfizer, Grail, and More Stocks That Explain Today\u2019s Market",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=5940892fceda43c3e0f996a2636e48b3807f0e0d8ccee2cf29c612f496f5e385",
-      "datetime": 1797127626,
-      "summary": "Cloudflare\u2019s analyst models now point to a modestly higher Fair Value Estimate, shifting from US$341.09 to US$352.14. That move sits against a wide spread of Street price targets from about US$181 to US$500, as analysts weigh how much of the company\u2019s AI, Workers, and security potential is already in the stock. In the sections ahead, you will see how this evolving narrative might matter for your o"
+      "url": "https://finnhub.io/api/news?id=96c2d67c240bfedda67cc575d695b82bb9bf599d4adc7e192dae578dc042d850",
+      "datetime": 1797370020,
+      "summary": "Oracle rises after posting strong fiscal second-quarter earnings. It is lifting other AI stocks."
     },
     {
-      "headline": "Jefferies Just Upgraded Cloudflare With a $500 Target. Here\u2019s What Changed",
+      "headline": "Cloudflare Makes Strategic Pivot In $8.6 Billion AI Compute Deal. Here's What Investors Should Know.",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=85001ee7fe76f3b9bb87cb6898e7a8c8fc2f73d076712898e59dfc4ac63bfaf0",
-      "datetime": 1797112228,
-      "summary": "Key TakeawaysJefferies upgraded Cloudflare to Buy from Hold on Dec. 11 and raised its price target to $500 from $315, 62% above the last close."
+      "url": "https://finnhub.io/api/news?id=92b443f3e126263ec7205a29828054692b0791fc6e1512b1ee8f50f823f80e74",
+      "datetime": 1797369301,
+      "summary": "Cloudflare stock climbed amid a seven-year, $8.6 billion deal to provide computing infrastructure to an unnamed, AI model maker."
     },
     {
-      "headline": "3 Cybersecurity Stocks to Buy Now for an Era of Post-Quantum Cryptography",
+      "headline": "Dow Dives 786 Points as American Express, Visa Slide: Stock Market Today",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=256c3e46145bf9ff79018b528033d71e73128c775037d29cb41566911fc64455",
-      "datetime": 1797094802,
-      "summary": "As post-quantum security gains urgency, these three Truist-backed cybersecurity stocks could be attractive additions to investors\u2019 portfolios."
+      "url": "https://finnhub.io/api/news?id=559d23eba71170f8361776b5b0c47d8a447771ec92815932e4dac5920abec62f",
+      "datetime": 1797369237,
+      "summary": "Financial stocks kept pressure on the broader market today, while Oracle gave the tech sector something to cheer about."
     }
   ],
   "filings": [
@@ -82,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-14",
+  "data_asof": "2026-12-15",
   "price": {
-    "last": 311.54,
-    "open": 312.24,
-    "prev_close": 309.43,
-    "move_day_pct": 0.68,
-    "move_open_close_pct": -0.22,
-    "move_week_pct": -14.01
+    "last": 343.54,
+    "open": 330.3,
+    "prev_close": 311.54,
+    "move_day_pct": 10.27,
+    "move_open_close_pct": 4.01,
+    "move_week_pct": -8.63
   },
   "indicators": {
     "rsi14": {
-      "value": 47.1,
+      "value": 54.6,
       "read": "Neutral"
     },
     "macd": {
-      "macd": 8.323,
-      "signal": 9.943,
-      "hist": -1.62,
-      "hist_prev": 0.665,
-      "read": "Bearish \u2014 MACD below signal, momentum building to the downside"
+      "macd": 8.673,
+      "signal": 9.689,
+      "hist": -1.017,
+      "hist_prev": -1.62,
+      "read": "Bearish \u2014 MACD below signal"
     },
     "bollinger_pctb": {
-      "upper": 386.52,
-      "lower": 254.29,
-      "mid": 320.4,
-      "pctb": 0.433,
+      "upper": 388.55,
+      "lower": 257.26,
+      "mid": 322.9,
+      "pctb": 0.657,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 94.48,
-      "read": "94% above its 52-week low"
+      "value": 114.46,
+      "read": "114% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -18.87,
-      "read": "19% below its 52-week high"
+      "value": -10.54,
+      "read": "Modestly below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 267.53,
-      "pct": 16.45,
-      "read": "16% above its 200-day average \u2014 long-term uptrend"
+      "ma200": 268.35,
+      "pct": 28.02,
+      "read": "28% above its 200-day average \u2014 long-term uptrend"
     },
     "atr14": {
-      "value": 26.05,
-      "pct_of_price": 8.36,
+      "value": 26.92,
+      "pct_of_price": 7.84,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 1.39,
-      "read": "Above-average volume"
+      "value": 2.15,
+      "read": "Heavy volume \u2014 well above average"
     },
     "mfi14": {
-      "value": 40.0,
+      "value": 48.1,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 160.19,
   "high_52w": 384.01,
-  "ma50": 315.13,
-  "ma200": 267.53
+  "ma50": 314.81,
+  "ma200": 268.35
 }

@@ -2,7 +2,7 @@
   "ticker": "TER",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-14T16:52:03.376611-08:00",
+  "generated_at": "2026-12-15T16:50:14.424997-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,27 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "Can KEYS' Testing Solutions Drive Growth in Automotive Connectivity?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=02f1c50cb0c9edbf42731e3293d1557bde66bee76de5bda27eb5712fba964d14",
+      "datetime": 1797345000,
+      "summary": "KEYS strengthens its automotive testing footprint with advanced 5G and emergency communication validation solutions at KATECH's accredited laboratory."
+    },
+    {
+      "headline": "Semiconductor Electrical Analysis Solutions Market Forecast to Grow from $6.07 Billion (2026) to $8.26 Billion by 2032, Profiling Keysight, Advantest, Teradyne & 13 Other Key Players",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=42e44d1c85e10886fa75e18ab3e7a6a1ca486f2d61dc6096cb1e3e9124e6b5e8",
+      "datetime": 1797344160,
+      "summary": "Advanced packaging, chiplets and tighter reliability requirements are increasing demand for connected electrical characterization and failure-analysis workflows.Dublin, Dec. 15, 2026 (GLOBE NEWSWIRE) -- \"Semiconductor Electrical Analysis Solutions Market - Global Forecast 2026-2032\" has been added to ResearchAndMarkets.com's offering. The Semiconductor Electrical Analysis Solutions Market research"
+    },
+    {
+      "headline": "S&P 500 Premarket Gainers: Oracle Leads With 5.49% Rise",
+      "source": "ChartMill",
+      "url": "https://finnhub.io/api/news?id=73050b5d3401512d635cee6d29576cd0e69a9d2ccd5fdecb0a323c1ff90a69cc",
+      "datetime": 1797341740,
+      "summary": "S&P 500 premarket gainers led by Oracle at 5.49%, followed by Teradyne, Micron, Coherent, CenterPoint Energy, Comcast, Marvell, Tesla, Bloom Energy and Sandisk."
+    },
     {
       "headline": "Universal Display Corporation Announces the Appointment of New Board Member",
       "source": "Yahoo",
@@ -36,27 +57,6 @@
       "url": "https://finnhub.io/api/news?id=34386ffe20991712c4394dc49e4d82c2624c71ac5756fb29cdacee42b36ea2f8",
       "datetime": 1797254708,
       "summary": "Teradyne stock rose 6.8% on Friday, December 11. The S&P 500 gained 0.3% that day. The earnings calendar and S&P index announcements showed nothing for Teradyne from December 8 to December 11, yet all 16 other companies in its sub-industry, semiconductor materials and equipment, with a market value of $2 billion or more rose too. What lifted the group, and how much of the gain was Teradyne's own."
-    },
-    {
-      "headline": "Buy These 3 Bigwigs With Extensive Robotics Applications for 2027",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=d85b1e10067471f2e99190fafdd1dbd66dbebed4124d82cba69d3b990a2a216a",
-      "datetime": 1797251700,
-      "summary": "CDNS, ISRG and TER are 3 top-ranked robotics stocks for 2027, with rising earnings estimates and significant price upside potential."
-    },
-    {
-      "headline": "3 AI Infrastructure Stocks Retail Investors Are Watching For Data Center Growth",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=95a8d36dfba53fa5e80aa00af937bd3b47b36710efe9eb2eb76a7dde8c5eefa6",
-      "datetime": 1797177982,
-      "summary": "AI is no longer just a software story; it is a race for the chips, data centers and cloud plumbing that keep models like Anthropic\u2019s systems running. That shift creates both potential winners and possible future risks for investors watching where the real economic power could settle. This article walks through three stocks exposed to this Anthropic driven news cycle and explains how each might be "
-    },
-    {
-      "headline": "Teradyne (NASDAQ:TER) Delivers High-Growth Metrics and Improving Fundamentals",
-      "source": "ChartMill",
-      "url": "https://finnhub.io/api/news?id=7d601309cb2505b9c4f386b1dae0dcc90b6e9a4ed27479cd062d7ebaf613767e",
-      "datetime": 1797073265,
-      "summary": "Teradyne passes most of Navellier\u2019s Little Book growth screen on earnings, sales, cash flow and ROE, but cyclicality and valuation risks remain."
     }
   ],
   "filings": [
@@ -82,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-14",
+  "data_asof": "2026-12-15",
   "price": {
-    "last": 220.03,
-    "open": 222.5,
-    "prev_close": 225.77,
-    "move_day_pct": -2.54,
-    "move_open_close_pct": -1.11,
-    "move_week_pct": -0.8
+    "last": 217.92,
+    "open": 222.73,
+    "prev_close": 220.03,
+    "move_day_pct": -0.96,
+    "move_open_close_pct": -2.16,
+    "move_week_pct": -1.59
   },
   "indicators": {
     "rsi14": {
-      "value": 42.8,
+      "value": 42.2,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -14.042,
-      "signal": -16.576,
-      "hist": 2.534,
-      "hist_prev": 2.797,
+      "macd": -13.76,
+      "signal": -16.013,
+      "hist": 2.253,
+      "hist_prev": 2.534,
       "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 252.72,
-      "lower": 203.34,
-      "mid": 228.03,
-      "pctb": 0.338,
+      "upper": 252.35,
+      "lower": 202.33,
+      "mid": 227.34,
+      "pctb": 0.312,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 19.02,
-      "read": "19% above its 52-week low"
+      "value": 17.87,
+      "read": "18% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -54.48,
-      "read": "54% below its 52-week high"
+      "value": -54.91,
+      "read": "55% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 342.29,
-      "pct": -35.72,
+      "ma200": 341.75,
+      "pct": -36.23,
       "read": "36% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 18.77,
-      "pct_of_price": 8.53,
+      "value": 18.2,
+      "pct_of_price": 8.35,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.81,
+      "value": 0.63,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 51.7,
+      "value": 53.8,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 184.87,
   "high_52w": 483.35,
-  "ma50": 281.38,
-  "ma200": 342.29
+  "ma50": 276.85,
+  "ma200": 341.75
 }

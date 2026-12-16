@@ -2,7 +2,7 @@
   "ticker": "FSLY",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-14T16:52:08.732575-08:00",
+  "generated_at": "2026-12-15T16:50:19.295689-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,11 +17,32 @@
   ],
   "news": [
     {
+      "headline": "NET Stock Jumps on Cloudflare's $8.6B AI Deal: Can Growth Justify 43x Sales?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=774219f4e848797e0a089dc7077f5eb93be02e95f6e0945b239cbbed901493ab",
+      "datetime": 1797332826,
+      "summary": "Cloudflare (NET) stock jumped 4.36% in after-hours trading to $325.11 after Reuters reported on Monday, December 14, that the company signed a seven-year agreement worth more than $8.6 billion with an unnamed U.S. AI company and raised its full-year revenue outlook. The extended-hours surge offers a partial rebound after the stock fell nearly 19% over the prior week from its December 4 closing pea"
+    },
+    {
+      "headline": "Fastly Is A Coiled Spring (Technical Analysis)",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=7fbc5fe0d75840b7feb94a113b886ee7193c9fe70fae83d2a788d4454dae6b7d",
+      "datetime": 1797322500,
+      "summary": "The bull case for Fastly: shares are back at $17 long-term support, echoing a chart that reached $30 after a 38% post-earnings drop."
+    },
+    {
       "headline": "Fastly Named a 2026 Gartner\u00ae Peer Insights\u2122 Customers\u2019 Choice for Cloud Web Application and API Protection for the Eighth Consecutive Year",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=143c8ab977a6aff10c21c07b2b429e058b5959fe942e5e43812c77156739b48a",
       "datetime": 1797253200,
       "summary": "SAN FRANCISCO, December 14, 2026--Fastly, Inc. (NASDAQ: FSLY), a leader in global edge cloud platforms, today announced it has been recognized as a Customers\u2019 Choice in the 2026 Gartner\u00ae Peer Insights\u2122 Voice of the Customer for Cloud Web Application and API Protection (WAAP), making Fastly the only vendor to be named with this distinction eight years in a row. The recognition is based on verified "
+    },
+    {
+      "headline": "JFrog shares are trading lower after TD Cowen lowered its price target on the stock from $80 to $70.",
+      "source": "Benzinga",
+      "url": "https://finnhub.io/api/news?id=31fe3d27d7073aefb454bec9a1b3f24c00dc46a914aa5e05f8a810f2809d86b1",
+      "datetime": 1797246950,
+      "summary": ""
     },
     {
       "headline": "Has Buying NET Stock's Deep Drops Paid Off?",
@@ -36,27 +57,6 @@
       "url": "https://finnhub.io/api/news?id=9161b370c4fffcb932de2ff3982cf2dcbfd754d615e18b397552beffc9f217ce",
       "datetime": 1796991129,
       "summary": "Fastly (NASDAQ:FSLY) sees security products as the most immediate opportunity to benefit from the growth of machine-generated internet traffic, while it works to broaden revenue growth beyond its largest customers, Chief Financial Officer Richard Wong said at an investor event. Wong said the edge c"
-    },
-    {
-      "headline": "Fastly Stock Gains Attention With Post Quantum Security Push",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=7a28833435e0126e3ec52c10ef87ded8b644764ff1ef2bb6a18b2aa75151ab32",
-      "datetime": 1796980533,
-      "summary": "Fastly recently appointed Sara Hutchinson as Head of Global Talent Acquisition, tasking her with building a scalable hiring model that supports global workforce planning, recruiting operations and candidate experience across the edge cloud and security business. The hire signals Fastly\u2019s focus on disciplined scaling as security demand evolves, pairing its post quantum cryptography work with tighte"
-    },
-    {
-      "headline": "Fastly (FSLY) On Talent Hiring Moves And An Undervalued Narrative",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=51236320e7373e49257bf63d3f38c779dd7ca0f2dcc7906b0fdd4340de3be730",
-      "datetime": 1796976848,
-      "summary": "Fastly (FSLY) has drawn fresh attention after appointing Sara Hutchinson as Head of Global Talent Acquisition, a move focused on workforce planning, recruiting operations, and future hiring needs across its edge cloud business. Fastly\u2019s latest hiring move comes against a mixed price backdrop, with the share price down 7.53% over the last session and 22.06% over 90 days, yet still showing a 77.13% "
-    },
-    {
-      "headline": "Fastly vs. Palantir Technologies: Which Stock Is a Better Buy for 2027?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=c5a6932181e3b3bc5b8618781287da674c7a28265b04cf0f00dddb3e30a75174",
-      "datetime": 1796928884,
-      "summary": "Fastly's net loss is shrinking while Palantir earns profits at a blistering pace, so which software stock belongs in your portfolio?"
     }
   ],
   "filings": [
@@ -82,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-14",
+  "data_asof": "2026-12-15",
   "price": {
-    "last": 17.31,
-    "open": 17.42,
-    "prev_close": 17.55,
-    "move_day_pct": -1.37,
-    "move_open_close_pct": -0.63,
-    "move_week_pct": -8.46
+    "last": 18.81,
+    "open": 17.7,
+    "prev_close": 17.31,
+    "move_day_pct": 8.67,
+    "move_open_close_pct": 6.27,
+    "move_week_pct": -9.0
   },
   "indicators": {
     "rsi14": {
-      "value": 44.9,
+      "value": 50.8,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -0.358,
-      "signal": -0.605,
-      "hist": 0.247,
-      "hist_prev": 0.368,
-      "read": "Bullish \u2014 MACD above signal"
+      "macd": -0.282,
+      "signal": -0.54,
+      "hist": 0.259,
+      "hist_prev": 0.247,
+      "read": "Bullish \u2014 MACD above signal, momentum building"
     },
     "bollinger_pctb": {
-      "upper": 20.55,
-      "lower": 14.44,
-      "mid": 17.5,
-      "pctb": 0.47,
+      "upper": 20.65,
+      "lower": 14.63,
+      "mid": 17.64,
+      "pctb": 0.694,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 117.46,
-      "read": "117% above its 52-week low"
+      "value": 136.31,
+      "read": "136% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -48.33,
-      "read": "48% below its 52-week high"
+      "value": -43.85,
+      "read": "44% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 22.25,
-      "pct": -22.2,
-      "read": "22% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 22.24,
+      "pct": -15.42,
+      "read": "15% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 1.61,
-      "pct_of_price": 9.32,
+      "value": 1.65,
+      "pct_of_price": 8.79,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.76,
+      "value": 0.94,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 45.4,
+      "value": 52.6,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 7.96,
   "high_52w": 33.5,
-  "ma50": 20.57,
-  "ma200": 22.25
+  "ma50": 20.43,
+  "ma200": 22.24
 }
