@@ -2,7 +2,7 @@
   "ticker": "TOELF",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-15T16:50:05.474534-08:00",
+  "generated_at": "2026-12-16T18:25:38.943710-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,6 +17,34 @@
   ],
   "news": [
     {
+      "headline": "SoftBank Group Stocks Jump 7.23% in Tokyo as AI Holdings Rebound With Chip Shares",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=4fae468c00c7eaf020934c795f77b9f58125fec2723df544cd806ea6fac4edc2",
+      "datetime": 1797447688,
+      "summary": "The Arm owner and OpenAI investor led Japanese gainers while the Nikkei 225 closed 0.3% lower."
+    },
+    {
+      "headline": "Asian stocks are mixed after losses in major technology stocks deepen on Wall St",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=a2a02c741043b3a04fdd8b63f7d424e6b13d26dd2dff9423ee641881f586d172",
+      "datetime": 1797395280,
+      "summary": "HONG KONG (AP) \u2014 Asian shares were mixed Wednesday after losses in major technology stocks deepened on Wall Street. futures edged lower and oil prices moved higher."
+    },
+    {
+      "headline": "Semiconductor Grade Single Crystal Furnace Market Report 2026-2032: AI-Enabled Process Control Reshapes Crystal Growth, Profiling PVA TePla, Applied Materials, Tokyo Electron & 9 Other Key Players",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=8e0b42eeeb6368c4f03b3e26ea749d63d5b1eafc3e70dec60833ae6c654e5327",
+      "datetime": 1797344220,
+      "summary": "Furnace buyers are prioritizing thermal uniformity, contamination control and predictive maintenance as wafer capacity and compound-semiconductor production expand.Dublin, Dec. 15, 2026 (GLOBE NEWSWIRE) -- \"Semiconductor Grade Single Crystal Furnace Market - Global Forecast 2026-2032\" has been added to ResearchAndMarkets.com's offering. This market research report examines the semiconductor-grade "
+    },
+    {
+      "headline": "Temporary Wafer Bonding and Debonding System Market Forecast to Grow from $1.26 Billion (2026) to $2.11 Billion by 2032, Profiling EV Group, SUSS MicroTec, Tokyo Electron & 20 Other Key Players",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=3b50f3a9d76cffd2cf27bde13d47ba38207be8661147532fef76cf61e6f070a8",
+      "datetime": 1797343920,
+      "summary": "Wafer thinning, 3D integration and heterogeneous packaging are raising demand for systems that bond and separate thin wafers without damage or contamination.Dublin, Dec. 15, 2026 (GLOBE NEWSWIRE) -- \"Temporary Wafer Bonding And Debonding System Market - Global Forecast 2026-2032\" has been added to ResearchAndMarkets.com's offering. The Temporary Wafer Bonding and Debonding System Market research r"
+    },
+    {
       "headline": "Wall Street split on ASM: UBS downgrades to Neutral, BofA names it a top pick",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=b2b3004c07de1633f6c534bba28c6e6d39b9fa8b7670f680a4cdc491018c77f4",
@@ -29,97 +57,69 @@
       "url": "https://finnhub.io/api/news?id=9dd6d52b78dd74bb61b7c79bca45225e058bd51f107a2117af47cc23ab77f946",
       "datetime": 1797105943,
       "summary": "Inclusion of the MATCH Act in Congress' annual defense bill could roil relationships with foreign governments."
-    },
-    {
-      "headline": "Asia stocks tumble as AI funding fears hammer chipmakers",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=28b50dd6c126300fce21fde6d133310d58be53c9e28a085b17d6cd4ec38ff211",
-      "datetime": 1796960798,
-      "summary": "Investing.com-- Asian stocks fell sharply on Friday, with chipmakers leading losses after concerns over the financing of artificial intelligence infrastructure projects triggered a technology selloff on Wall Street, while expectations of further U.S. interest rate increases added to pressure on risk sentiment."
-    },
-    {
-      "headline": "Tokyo Electron Stocks Slide 8.03% as Nvidia Filing Doubts Hit Asian Chip Equipment Names",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=863007f361f0182ad59a3784795b380ffac806943e44baf0eb65da5d8e2b8c3b",
-      "datetime": 1796844148,
-      "summary": "No new company forecast accompanied the drop; Reuters tied regional tech losses to Nvidia's overdue report and doubts about AI spending."
-    },
-    {
-      "headline": "Blocker Plate for Semiconductor Equipment Market Forecast to Grow from $2.84 Billion (2026) to $4.04 Billion by 2032, Profiling Applied Materials, Lam Research, Tokyo Electron & 8 Other Key Players",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=68061627ec2970c98af6a8ba9ac3cd389e4b66f68f224cd136f4f6eda79a6e4b",
-      "datetime": 1796841480,
-      "summary": "Fab construction, advanced process-node transitions and maintenance and refurbishment cycles are driving demand for precision blocker plates that support uniform deposition and etching.Dublin, Dec. 09, 2026 (GLOBE NEWSWIRE) -- \"Blocker Plate for Semiconductor Equipment Market - Global Forecast 2026-2032\" has been added to ResearchAndMarkets.com's offering. The global Blocker Plate for Semiconducto"
-    },
-    {
-      "headline": "Kioxia Stocks Fall 5.68% as Memory Shares Slide Ahead of a 2.2 Trillion Yen Buyback",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=e6fbed9767a5e7a671ed41e2999114a24d906564d1f1ef366b904fad51f1659d",
-      "datetime": 1796841328,
-      "summary": "The flash memory maker can start repurchasing up to 25% of its shares on December 21 while preparing a U.S. listing."
     }
   ],
   "filings": [],
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-15",
+  "data_asof": "2026-12-16",
   "price": {
-    "last": 47.64,
-    "open": 48.0,
-    "prev_close": 47.91,
-    "move_day_pct": -0.56,
-    "move_open_close_pct": -0.75,
-    "move_week_pct": -10.45
+    "last": 51.34,
+    "open": 50.98,
+    "prev_close": 47.61,
+    "move_day_pct": 7.83,
+    "move_open_close_pct": 0.71,
+    "move_week_pct": 0.98
   },
   "indicators": {
     "rsi14": {
-      "value": 40.2,
+      "value": 46.7,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -2.735,
-      "signal": -2.544,
-      "hist": -0.191,
-      "hist_prev": -0.145,
-      "read": "Bearish \u2014 MACD below signal, momentum building to the downside"
+      "macd": -2.484,
+      "signal": -2.532,
+      "hist": 0.048,
+      "hist_prev": -0.193,
+      "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 57.88,
-      "lower": 46.04,
-      "mid": 51.96,
-      "pctb": 0.135,
-      "read": "Near the lower band"
+      "upper": 57.69,
+      "lower": 45.97,
+      "mid": 51.83,
+      "pctb": 0.458,
+      "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 26.56,
-      "read": "27% above its 52-week low"
+      "value": 36.39,
+      "read": "36% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -50.28,
-      "read": "50% below its 52-week high"
+      "value": -46.42,
+      "read": "46% below its 52-week high"
     },
     "price_vs_ma200": {
       "ma200": 64.31,
-      "pct": -25.92,
-      "read": "26% below its 200-day average \u2014 long-term downtrend"
+      "pct": -20.17,
+      "read": "20% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 3.19,
-      "pct_of_price": 6.69,
+      "value": 3.29,
+      "pct_of_price": 6.42,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.01,
-      "read": "Light \u2014 quiet trading"
+      "value": 0.97,
+      "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 52.2,
+      "value": 56.5,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 37.64,
   "high_52w": 95.82,
-  "ma50": 59.26,
+  "ma50": 58.63,
   "ma200": 64.31
 }

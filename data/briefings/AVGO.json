@@ -2,7 +2,7 @@
   "ticker": "AVGO",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-15T16:50:18.128453-08:00",
+  "generated_at": "2026-12-16T18:26:00.378205-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,49 +17,55 @@
   ],
   "news": [
     {
-      "headline": "Stock Market Today, Dec. 15: Oracle's Gains Aren't Enough to Overcome Sticky Inflation Data",
+      "headline": "UBS has strong words for Broadcom stock market investors",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=d3adebddc68583e131892887270eef567f4a2e91e0187b991d783a43488a8e48",
-      "datetime": 1797374297,
-      "summary": "Wholesale inflation data pressured markets as Nvidia fell to a fresh annual low today, Dec. 15, 2026."
+      "url": "https://finnhub.io/api/news?id=de355692a913b9645cbebb982a9a2cb52a204983684e780e49c87b6b02d93c4a",
+      "datetime": 1797471420,
+      "summary": "The reasoning behind UBS\u2019s Broadcom price target looks different this time."
     },
     {
-      "headline": "Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off",
+      "headline": "S&P 500, Nasdaq Futures Gain Amid Uptick In Chipmaker Stocks \u2014 META, ANT, NVDA, AVGO In Focus",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=9cff2d369100dc1ae6e315d00af272e6cbada064175d38f9531e6870eb4e4168",
-      "datetime": 1797372695,
-      "summary": "Nvidia shares extended their recent decline Tuesday as fresh uncertainty surrounding China chip exports and intensifying competition raised new questions about the AI giant's growth outlook."
+      "url": "https://finnhub.io/api/news?id=886ec86d247d19f372a45f5001a603efac6e90b850cfcfbc2d81abd56f3b779b",
+      "datetime": 1797467659,
+      "summary": "Anthropic PBC is reportedly in talks with lenders to raise about $17 billion to buy chips from Nvidia Corp, Bloomberg reported."
     },
     {
-      "headline": "Bank of America Sees Deeper Chip Selloff, Names 5 Stocks for 2027 Recovery",
+      "headline": "SpaceX And Broadcom Are Reportedly Building AI Chip That Could Arrive As Early As 2028 In Fresh Blow To Nvidia",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=beeed6a01e0fe4df110504586c22f16ef8d1b47c72e90f36488aef58db6c730e",
-      "datetime": 1797370200,
-      "summary": "Bank of America sees chip stocks falling 10% to 15% more before a 2027 bottom. See the 5 stocks it picked for the rebound."
+      "url": "https://finnhub.io/api/news?id=1a7eaf0b3aeaa11c41b1a1ac707c28d9a9a7db90768f314f1899d3b79de6fa92",
+      "datetime": 1797463483,
+      "summary": "The plans do not involve Terafab, the advanced chip manufacturing complex that Tesla and SpaceX are developing in Texas, Reuters reported, citing sources."
     },
     {
-      "headline": "Marvell\u2019s (MRVL) Growth Has More Room to Run",
+      "headline": "SpaceX Is Developing AI Chips With Broadcom, Report Says. The Risk for Nvidia.",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=067717f6435091f47aa6a440a81c959faa0017062757d1ae03212d48cacdab3b",
-      "datetime": 1797369000,
-      "summary": "Marvell Technology\u2019s (MRVL) growth has more room to run, supported by accelerating demand for its data center products and a stronger revenue outlook. In Q3 FY2027, the semiconductor and networking solutions provider\u2019s revenue rose 52% year-over-year to $3.16 billion, with data center sales up 75% year-over-year. Management has also raised its Fiscal 2028 revenue outlook above $22 billion, up from"
+      "url": "https://finnhub.io/api/news?id=ac5d00981b99545fa2745672495d1a957389b183a18b375e3f0aebe8b3b70447",
+      "datetime": 1797461400,
+      "summary": "A SpaceX AI chip could be ready for service by 2029, according to a published report."
     },
     {
-      "headline": "Prediction: This Will Be Broadcom's Stock Price at the End of 2027",
+      "headline": "Broadcom partners with SpaceX as chipmaker reveals half its revenue comes from 5 customers",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=7249ecd708da935539903bb76b23ab3fbe2ef675353ef358330649c2e4d3b01d",
-      "datetime": 1797366302,
-      "summary": "Broadcom is growing briskly, but does the stock already reflect that growth? Here's where I think the share price will be at the end of 2027."
+      "url": "https://finnhub.io/api/news?id=9d423ef3ce6873d295407d6094ca545589cd460546ba6344cca302c52b4e185d",
+      "datetime": 1797460556,
+      "summary": "Just five end customers accounted for 50% of Broadcom's net revenue in fiscal 2026, up from 40% a year earlier, according to a new filing."
     },
     {
-      "headline": "Is Broadcom a Smarter AI Chip Bet Than Nvidia Right Now?",
+      "headline": "SpaceX partners with Broadcom to develop custom AI chip, Reuters reports",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=ceda02678952f90716bc5eae79e2e237d2d966977c72185d14c36320fc6fa465",
-      "datetime": 1797362402,
-      "summary": "Broadcom offers faster AI chip growth and a broader business, but at about twice Nvidia's price for each dollar of expected earnings."
+      "url": "https://finnhub.io/api/news?id=0bd672a8e5ba4434212e0ebeb4cc527ee842b7f400b542204a5665a2d6f3fa51",
+      "datetime": 1797460391,
+      "summary": "Investing.com -- SpaceX (NASDAQ:SPCX) is developing a custom artificial intelligence chip in partnership with Broadcom Inc (NASDAQ:AVGO), Reuters reported Wednesday, citing two people briefed on the plans. The initiative positions Elon Musk\u2019s aerospace and technology firm to diversify its silicon supply chain and potentially reduce its reliance on Nvidia."
     }
   ],
   "filings": [
+    {
+      "form": "10-K",
+      "title": "Annual report (10-K)",
+      "date": "2026-12-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"
+    },
     {
       "form": "8-K",
       "title": "Material event (8-K)",
@@ -71,74 +77,68 @@
       "title": "Material event (8-K)",
       "date": "2026-10-27",
       "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526434271/d148323d8k.htm"
-    },
-    {
-      "form": "10-Q",
-      "title": "Quarterly report (10-Q)",
-      "date": "2026-09-10",
-      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm"
     }
   ],
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-15",
+  "data_asof": "2026-12-16",
   "price": {
-    "last": 349.95,
-    "open": 351.97,
-    "prev_close": 348.12,
-    "move_day_pct": 0.53,
-    "move_open_close_pct": -0.57,
-    "move_week_pct": 12.15
+    "last": 360.68,
+    "open": 362.94,
+    "prev_close": 349.95,
+    "move_day_pct": 3.07,
+    "move_open_close_pct": -0.62,
+    "move_week_pct": 14.01
   },
   "indicators": {
     "rsi14": {
-      "value": 57.0,
-      "read": "Neutral"
+      "value": 60.1,
+      "read": "Firm \u2014 approaching overbought"
     },
     "macd": {
-      "macd": 1.852,
-      "signal": -1.842,
-      "hist": 3.694,
-      "hist_prev": 3.035,
+      "macd": 3.928,
+      "signal": -0.688,
+      "hist": 4.616,
+      "hist_prev": 3.694,
       "read": "Bullish \u2014 MACD above signal, momentum building"
     },
     "bollinger_pctb": {
-      "upper": 363.83,
-      "lower": 291.41,
-      "mid": 327.62,
-      "pctb": 0.808,
+      "upper": 367.14,
+      "lower": 290.02,
+      "mid": 328.58,
+      "pctb": 0.916,
       "read": "Near the upper band"
     },
     "pct_from_52w_low": {
-      "value": 20.04,
-      "read": "20% above its 52-week low"
+      "value": 23.72,
+      "read": "24% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -27.08,
-      "read": "27% below its 52-week high"
+      "value": -24.85,
+      "read": "25% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 366.6,
-      "pct": -4.54,
-      "read": "5% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 366.85,
+      "pct": -1.68,
+      "read": "2% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
       "value": 18.62,
-      "pct_of_price": 5.32,
+      "pct_of_price": 5.16,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.95,
+      "value": 1.12,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 74.6,
-      "read": "Neutral money flow"
+      "value": 81.7,
+      "read": "Overbought \u2014 money flowing in"
     }
   },
   "low_52w": 291.53,
   "high_52w": 479.94,
-  "ma50": 334.21,
-  "ma200": 366.6
+  "ma50": 333.91,
+  "ma200": 366.85
 }

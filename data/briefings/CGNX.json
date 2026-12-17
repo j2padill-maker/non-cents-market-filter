@@ -2,7 +2,7 @@
   "ticker": "CGNX",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-15T16:50:11.081174-08:00",
+  "generated_at": "2026-12-16T18:25:47.377997-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,13 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "Cognex: Margin Recovery Is Real, But Organic Growth Is The Next Test",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=6cd942bb9b15957c7c8e52719da816f00724fe4d689f42d225e30853899e6d8e",
+      "datetime": 1797417333,
+      "summary": ""
+    },
     {
       "headline": "Goldman Sachs Maintains Buy on Cognex, Lowers Price Target to $73",
       "source": "Benzinga",
@@ -61,63 +68,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-15",
+  "data_asof": "2026-12-16",
   "price": {
-    "last": 45.8,
-    "open": 46.31,
-    "prev_close": 45.79,
-    "move_day_pct": 0.02,
-    "move_open_close_pct": -1.1,
-    "move_week_pct": -6.7
+    "last": 47.37,
+    "open": 47.21,
+    "prev_close": 45.8,
+    "move_day_pct": 3.43,
+    "move_open_close_pct": 0.34,
+    "move_week_pct": -2.91
   },
   "indicators": {
     "rsi14": {
-      "value": 38.8,
-      "read": "Oversold"
+      "value": 44.1,
+      "read": "Neutral"
     },
     "macd": {
-      "macd": -1.544,
-      "signal": -1.44,
-      "hist": -0.104,
-      "hist_prev": -0.046,
-      "read": "Bearish \u2014 MACD below signal, momentum building to the downside"
+      "macd": -1.468,
+      "signal": -1.445,
+      "hist": -0.022,
+      "hist_prev": -0.104,
+      "read": "Bearish \u2014 MACD below signal"
     },
     "bollinger_pctb": {
-      "upper": 52.34,
-      "lower": 44.26,
-      "mid": 48.3,
-      "pctb": 0.191,
-      "read": "Near the lower band"
+      "upper": 52.3,
+      "lower": 44.19,
+      "mid": 48.25,
+      "pctb": 0.392,
+      "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 32.41,
-      "read": "32% above its 52-week low"
+      "value": 33.27,
+      "read": "33% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -36.55,
-      "read": "37% below its 52-week high"
+      "value": -34.38,
+      "read": "34% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 58.12,
-      "pct": -21.2,
-      "read": "21% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 58.09,
+      "pct": -18.45,
+      "read": "18% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 2.26,
-      "pct_of_price": 4.93,
+      "value": 2.25,
+      "pct_of_price": 4.76,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 1.15,
-      "read": "Roughly average volume"
+      "value": 2.15,
+      "read": "Heavy volume \u2014 well above average"
     },
     "mfi14": {
-      "value": 33.7,
+      "value": 47.2,
       "read": "Neutral money flow"
     }
   },
-  "low_52w": 34.59,
+  "low_52w": 35.54,
   "high_52w": 72.19,
-  "ma50": 52.71,
-  "ma200": 58.12
+  "ma50": 52.33,
+  "ma200": 58.09
 }

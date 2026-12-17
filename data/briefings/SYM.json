@@ -2,7 +2,7 @@
   "ticker": "SYM",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-15T16:50:13.223810-08:00",
+  "generated_at": "2026-12-16T18:25:51.321198-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,39 +17,46 @@
   ],
   "news": [
     {
+      "headline": "Symbotic Inc. (SYM) Stock Sinks As Market Gains: What You Should Know",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=5985a79813e94f4f88e6e39e9dfe9c829cf28551df547c0c5c7e7725a1719bc6",
+      "datetime": 1797458404,
+      "summary": "In the closing of the recent trading day, Symbotic Inc. (SYM) stood at $31.41, denoting a -1.66% move from the preceding trading day."
+    },
+    {
+      "headline": "Symbotic Is 57% Below Its January High. A Director Who Joined in August Just Bought $3.2 Million of Stock",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=870b473810b128a02fc501d8e288240870b5dee4f6df150b14d3b308ffacf442",
+      "datetime": 1797434571,
+      "summary": "Key TakeawaysSymbotic director Steve Pagliuca bought 100,000 shares for $3. 2 million on Dec."
+    },
+    {
+      "headline": "Symbotic (SYM) Shares Jumped, What Is Behind The Fresh Attention?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=3c1b4ce28f8991b4ec910eeeaff965aa4de203da12e08d000847424a8235cfc5",
+      "datetime": 1797380284,
+      "summary": "Symbotic\u2019s Q4 surge draws fresh attention Symbotic (SYM) is back in focus after fiscal Q4 revenue of US$778 million, 26% year over year growth, and guidance pointing to US$805 million to US$825 million next quarter with adjusted EBITDA of US$110 million to US$120 million. Symbotic\u2019s share price has been volatile, with a 1-day share price return of 3.94% after earnings but a year to date share pric"
+    },
+    {
+      "headline": "The Customer Behind KeyBanc\u2019s Call on Symbotic (SYM)",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=062d0342dcd0dab13ade2bd606fd91cbf90d43c9e2375549121aab662a80aa96",
+      "datetime": 1797355247,
+      "summary": "We just published a list of the 10 AI Stocks to Buy on the Dip and Symbotic Inc. (NASDAQ:SYM) ranked 8th on this list. Worries about how the AI buildout is being paid for have driven a sharp selloff in technology stocks in recent weeks. Investors have questioned the durability and profitability of the trade, [\u2026]"
+    },
+    {
+      "headline": "Symbotic Stock Down 47% Year to Date: Should You Buy the Dip?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=6ade5f59f67ea0083abdf98f031fa7649db8574d803059cad7ce69fdd8bf144b",
+      "datetime": 1797346620,
+      "summary": "SYM has fallen 47% year to date, but its $22.3 billion backlog raises a key question: is the dip worth buying?"
+    },
+    {
       "headline": "SoftBank Just Set Up a $311 Million Deal Against Its Symbotic Stake",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=31d470323d81b54fa19038f51f6af0a4df5e308056d3e5f166da3da2efa20acf",
       "datetime": 1797259038,
       "summary": "SoftBank owns nearly a third of Symbotic and just arranged a quiet financing against those shares, yet the filing leaves its most important numbers blank. One paperwork trail may reveal whether the selling pressure is over."
-    },
-    {
-      "headline": "Symbotic Inc. (SYM) Registers a Bigger Fall Than the Market: Important Facts to Note",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=a585e4592e80e48fc06c2b71d6b881f949f0217986cb85728ade7c6951551bfa",
-      "datetime": 1796940003,
-      "summary": "Symbotic Inc. (SYM) closed at $31.96 in the latest trading session, marking a -10.19% move from the prior day."
-    },
-    {
-      "headline": "Symbotic shares fall after SoftBank sells $284M stake",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=e37cc97e2c90286e5cba6451c8b0367c12cde67a2042e07b12253a543bc94c61",
-      "datetime": 1796925406,
-      "summary": "Investing.com -- Shares of Symbotic (NASDAQ: SYM) fell 7.8% after a SoftBank Group affiliate offloaded roughly $284 million in stock via an unregistered block trade late Wednesday, Bloomberg News reported."
-    },
-    {
-      "headline": "Stocks Trading Ex Dividend For Wed., Oct. 3, 2018",
-      "source": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=ffb4b3bc813e87e2d3b211aefbcf63ec339580d33ccb0dd0ccee8d70cdd1910d",
-      "datetime": 1796909471,
-      "summary": ""
-    },
-    {
-      "headline": "UBS Upgrades Symbotic to Neutral, Announces $45 Price Target",
-      "source": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=a350cc77f17515bc27ac9db0eca3f955386d4efc52c7b88081c68f9ad22bc18d",
-      "datetime": 1796806547,
-      "summary": "UBS  analyst Damian Karas   upgrades Symbotic (NASDAQ:SYM) from Sell to Neutral and announces $45 price target."
     }
   ],
   "filings": [
@@ -75,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-15",
+  "data_asof": "2026-12-16",
   "price": {
-    "last": 31.94,
-    "open": 31.97,
-    "prev_close": 30.73,
-    "move_day_pct": 3.94,
-    "move_open_close_pct": -0.08,
-    "move_week_pct": -12.61
+    "last": 31.41,
+    "open": 32.25,
+    "prev_close": 31.94,
+    "move_day_pct": -1.66,
+    "move_open_close_pct": -2.6,
+    "move_week_pct": -11.74
   },
   "indicators": {
     "rsi14": {
-      "value": 37.7,
+      "value": 36.6,
       "read": "Oversold"
     },
     "macd": {
-      "macd": -1.358,
-      "signal": -0.609,
-      "hist": -0.75,
-      "hist_prev": -0.764,
+      "macd": -1.52,
+      "signal": -0.791,
+      "hist": -0.729,
+      "hist_prev": -0.75,
       "read": "Bearish \u2014 MACD below signal"
     },
     "bollinger_pctb": {
-      "upper": 43.21,
-      "lower": 28.72,
-      "mid": 35.96,
-      "pctb": 0.222,
-      "read": "Mid-band \u2014 no extreme"
+      "upper": 43.3,
+      "lower": 28.47,
+      "mid": 35.88,
+      "pctb": 0.198,
+      "read": "Near the lower band"
     },
     "pct_from_52w_low": {
-      "value": 3.94,
+      "value": 2.21,
       "read": "Sitting right at its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -56.38,
-      "read": "56% below its 52-week high"
+      "value": -57.11,
+      "read": "57% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 44.73,
-      "pct": -28.59,
-      "read": "29% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 44.62,
+      "pct": -29.61,
+      "read": "30% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 2.33,
+      "value": 2.29,
       "pct_of_price": 7.29,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 1.49,
+      "value": 1.4,
       "read": "Above-average volume"
     },
     "mfi14": {
-      "value": 40.2,
+      "value": 33.1,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 30.73,
   "high_52w": 73.23,
-  "ma50": 37.64,
-  "ma200": 44.73
+  "ma50": 37.38,
+  "ma200": 44.62
 }

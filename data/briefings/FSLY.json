@@ -2,7 +2,7 @@
   "ticker": "FSLY",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-15T16:50:19.295689-08:00",
+  "generated_at": "2026-12-16T18:26:02.284225-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,27 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "If You Ran Akamai, What Would You Fix First?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=87c7d52c9af9c1d0cf44801dda29de48345522d4ca19e20b61f1f59461800510",
+      "datetime": 1797426296,
+      "summary": "If you own Akamai Technologies, you own a profitable business and a stock that has gone nowhere. It is down about 3% in five years, while the S&P 500 returned about 58% with dividends. A strong past year, up about 27%, hasn't closed the gap."
+    },
+    {
+      "headline": "Axon Enterprise vs. Fastly: Which Stock Is a Better Buy for 2027?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=f9a15322911f79be101e11eee8efd2c84d3e44c1ebf65fc22fa2adc79e62f34f",
+      "datetime": 1797361922,
+      "summary": "Axon's 34% revenue growth meets Fastly's positive free cash flow despite a GAAP net loss, a contrast that sets up the 2027 pick."
+    },
+    {
+      "headline": "Qualys shares are trading lower. The company reported its Q4 financial results.",
+      "source": "Benzinga",
+      "url": "https://finnhub.io/api/news?id=3075cf367e73ad83952c644698c0b837b5c761931ac677d069391c6422d1f5c8",
+      "datetime": 1797344231,
+      "summary": ""
+    },
     {
       "headline": "NET Stock Jumps on Cloudflare's $8.6B AI Deal: Can Growth Justify 43x Sales?",
       "source": "Yahoo",
@@ -36,27 +57,6 @@
       "url": "https://finnhub.io/api/news?id=143c8ab977a6aff10c21c07b2b429e058b5959fe942e5e43812c77156739b48a",
       "datetime": 1797253200,
       "summary": "SAN FRANCISCO, December 14, 2026--Fastly, Inc. (NASDAQ: FSLY), a leader in global edge cloud platforms, today announced it has been recognized as a Customers\u2019 Choice in the 2026 Gartner\u00ae Peer Insights\u2122 Voice of the Customer for Cloud Web Application and API Protection (WAAP), making Fastly the only vendor to be named with this distinction eight years in a row. The recognition is based on verified "
-    },
-    {
-      "headline": "JFrog shares are trading lower after TD Cowen lowered its price target on the stock from $80 to $70.",
-      "source": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=31fe3d27d7073aefb454bec9a1b3f24c00dc46a914aa5e05f8a810f2809d86b1",
-      "datetime": 1797246950,
-      "summary": ""
-    },
-    {
-      "headline": "Has Buying NET Stock's Deep Drops Paid Off?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=5b1faf10af569118623e919574fc4e1dea49159ce572540882f939957309eeff",
-      "datetime": 1796996586,
-      "summary": "Today's big story: Why Love The Yo-Yo Economy."
-    },
-    {
-      "headline": "Fastly Sees Security as Fastest Path to Cash In on AI Traffic Growth",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=9161b370c4fffcb932de2ff3982cf2dcbfd754d615e18b397552beffc9f217ce",
-      "datetime": 1796991129,
-      "summary": "Fastly (NASDAQ:FSLY) sees security products as the most immediate opportunity to benefit from the growth of machine-generated internet traffic, while it works to broaden revenue growth beyond its largest customers, Chief Financial Officer Richard Wong said at an investor event. Wong said the edge c"
     }
   ],
   "filings": [
@@ -82,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-15",
+  "data_asof": "2026-12-16",
   "price": {
-    "last": 18.81,
-    "open": 17.7,
-    "prev_close": 17.31,
-    "move_day_pct": 8.67,
-    "move_open_close_pct": 6.27,
-    "move_week_pct": -9.0
+    "last": 19.68,
+    "open": 19.26,
+    "prev_close": 18.81,
+    "move_day_pct": 4.63,
+    "move_open_close_pct": 2.18,
+    "move_week_pct": 0.82
   },
   "indicators": {
     "rsi14": {
-      "value": 50.8,
+      "value": 53.9,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -0.282,
-      "signal": -0.54,
-      "hist": 0.259,
-      "hist_prev": 0.247,
+      "macd": -0.149,
+      "signal": -0.462,
+      "hist": 0.313,
+      "hist_prev": 0.259,
       "read": "Bullish \u2014 MACD above signal, momentum building"
     },
     "bollinger_pctb": {
-      "upper": 20.65,
-      "lower": 14.63,
-      "mid": 17.64,
-      "pctb": 0.694,
-      "read": "Mid-band \u2014 no extreme"
+      "upper": 20.85,
+      "lower": 14.81,
+      "mid": 17.83,
+      "pctb": 0.806,
+      "read": "Near the upper band"
     },
     "pct_from_52w_low": {
-      "value": 136.31,
-      "read": "136% above its 52-week low"
+      "value": 147.24,
+      "read": "147% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -43.85,
-      "read": "44% below its 52-week high"
+      "value": -41.25,
+      "read": "41% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 22.24,
-      "pct": -15.42,
-      "read": "15% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 22.23,
+      "pct": -11.47,
+      "read": "11% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 1.65,
-      "pct_of_price": 8.79,
+      "value": 1.62,
+      "pct_of_price": 8.22,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.94,
+      "value": 0.68,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 52.6,
+      "value": 59.1,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 7.96,
   "high_52w": 33.5,
-  "ma50": 20.43,
-  "ma200": 22.24
+  "ma50": 20.31,
+  "ma200": 22.23
 }

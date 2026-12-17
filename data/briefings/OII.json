@@ -2,7 +2,7 @@
   "ticker": "OII",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-15T16:50:16.091270-08:00",
+  "generated_at": "2026-12-16T18:25:56.422404-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -54,63 +54,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-15",
+  "data_asof": "2026-12-16",
   "price": {
-    "last": 31.19,
-    "open": 31.31,
-    "prev_close": 31.63,
-    "move_day_pct": -1.39,
-    "move_open_close_pct": -0.38,
-    "move_week_pct": -10.32
+    "last": 32.13,
+    "open": 31.56,
+    "prev_close": 31.19,
+    "move_day_pct": 3.01,
+    "move_open_close_pct": 1.81,
+    "move_week_pct": -8.44
   },
   "indicators": {
     "rsi14": {
-      "value": 32.7,
+      "value": 38.4,
       "read": "Oversold"
     },
     "macd": {
-      "macd": -1.295,
+      "macd": -1.289,
       "signal": -1.29,
-      "hist": -0.004,
-      "hist_prev": 0.102,
-      "read": "Bearish \u2014 MACD below signal"
+      "hist": 0.001,
+      "hist_prev": -0.004,
+      "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 36.05,
-      "lower": 31.01,
-      "mid": 33.53,
-      "pctb": 0.036,
-      "read": "Near the lower band"
+      "upper": 36.01,
+      "lower": 30.85,
+      "mid": 33.43,
+      "pctb": 0.247,
+      "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 33.81,
-      "read": "34% above its 52-week low"
+      "value": 37.84,
+      "read": "38% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -42.36,
-      "read": "42% below its 52-week high"
+      "value": -40.62,
+      "read": "41% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 40.65,
-      "pct": -23.27,
-      "read": "23% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 40.63,
+      "pct": -20.92,
+      "read": "21% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 1.36,
-      "pct_of_price": 4.35,
+      "value": 1.35,
+      "pct_of_price": 4.22,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.91,
+      "value": 1.25,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 51.3,
+      "value": 53.1,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 23.31,
   "high_52w": 54.11,
-  "ma50": 37.46,
-  "ma200": 40.65
+  "ma50": 37.21,
+  "ma200": 40.63
 }
