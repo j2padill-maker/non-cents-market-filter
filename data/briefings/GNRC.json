@@ -2,7 +2,7 @@
   "ticker": "GNRC",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-16T18:25:44.485625-08:00",
+  "generated_at": "2026-12-17T16:51:26.613741-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -43,13 +43,6 @@
       "url": "https://finnhub.io/api/news?id=aeda0dde780b9ffc87981d28157e8a03709ad8c45ab9da4e320838da430fe820",
       "datetime": 1796990477,
       "summary": "Generac (GNRC) screens as decent value with strong valuation, solid health, and forward growth, though margin and ROIC risks warrant caution."
-    },
-    {
-      "headline": "Accelevation Indicating At $18 Per Share, IPO Priced At $18 Per Share On 30M Shares",
-      "source": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=078fecf1a769622f198e116b0bf35414fbe7cc1a568c57d8038e8ab0d285c714",
-      "datetime": 1796910492,
-      "summary": ""
     }
   ],
   "filings": [
@@ -75,63 +68,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-16",
+  "data_asof": "2026-12-17",
   "price": {
-    "last": 218.45,
-    "open": 211.48,
-    "prev_close": 205.07,
-    "move_day_pct": 6.52,
-    "move_open_close_pct": 3.3,
-    "move_week_pct": -1.52
+    "last": 227.57,
+    "open": 224.73,
+    "prev_close": 218.45,
+    "move_day_pct": 4.17,
+    "move_open_close_pct": 1.26,
+    "move_week_pct": 11.96
   },
   "indicators": {
     "rsi14": {
-      "value": 55.2,
+      "value": 59.2,
       "read": "Neutral"
     },
     "macd": {
-      "macd": 2.894,
-      "signal": 4.236,
-      "hist": -1.341,
-      "hist_prev": -2.101,
+      "macd": 3.921,
+      "signal": 4.173,
+      "hist": -0.252,
+      "hist_prev": -1.341,
       "read": "Bearish \u2014 MACD below signal"
     },
     "bollinger_pctb": {
-      "upper": 235.88,
-      "lower": 189.95,
-      "mid": 212.91,
-      "pctb": 0.621,
+      "upper": 237.57,
+      "lower": 190.47,
+      "mid": 214.02,
+      "pctb": 0.788,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 60.19,
-      "read": "60% above its 52-week low"
+      "value": 66.88,
+      "read": "67% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -26.08,
-      "read": "26% below its 52-week high"
+      "value": -23.0,
+      "read": "23% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 219.71,
-      "pct": -0.57,
-      "read": "1% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 219.74,
+      "pct": 3.56,
+      "read": "4% above its 200-day average \u2014 long-term uptrend"
     },
     "atr14": {
-      "value": 11.49,
-      "pct_of_price": 5.26,
+      "value": 11.44,
+      "pct_of_price": 5.03,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.85,
+      "value": 0.81,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 59.8,
+      "value": 60.2,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 136.37,
   "high_52w": 295.54,
-  "ma50": 203.46,
-  "ma200": 219.71
+  "ma50": 203.58,
+  "ma200": 219.74
 }

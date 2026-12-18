@@ -2,7 +2,7 @@
   "ticker": "TOELF",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-16T18:25:38.943710-08:00",
+  "generated_at": "2026-12-17T16:51:23.162399-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,13 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "Asian shares advance, led by tech stocks after Wall Street rallies to its best day in weeks",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=b4c24c967135023398337c473b2919f5b0775cc231b8b6cc1bfb8a6a320b95cb",
+      "datetime": 1797483984,
+      "summary": "HONG KONG (AP) \u2014 Asian shares mostly advanced Thursday, led by technology-related stocks, after Wall Street rallied to its best day in recent weeks. stock futures also gained, while oil prices rose more than 2%."
+    },
     {
       "headline": "SoftBank Group Stocks Jump 7.23% in Tokyo as AI Holdings Rebound With Chip Shares",
       "source": "Yahoo",
@@ -50,76 +57,69 @@
       "url": "https://finnhub.io/api/news?id=b2b3004c07de1633f6c534bba28c6e6d39b9fa8b7670f680a4cdc491018c77f4",
       "datetime": 1797332705,
       "summary": "Investing.com -- UBS downgraded ASM International to Neutral from Buy on Tuesday, while Bank of America reiterated its Buy rating and named the chip equipment maker its top pick in semiconductor capital equipment."
-    },
-    {
-      "headline": "MATCH Act's inclusion in defense bill disquiets foreign governments worried about US oversteps",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=9dd6d52b78dd74bb61b7c79bca45225e058bd51f107a2117af47cc23ab77f946",
-      "datetime": 1797105943,
-      "summary": "Inclusion of the MATCH Act in Congress' annual defense bill could roil relationships with foreign governments."
     }
   ],
   "filings": [],
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-16",
+  "data_asof": "2026-12-17",
   "price": {
-    "last": 51.34,
-    "open": 50.98,
-    "prev_close": 47.61,
-    "move_day_pct": 7.83,
-    "move_open_close_pct": 0.71,
-    "move_week_pct": 0.98
+    "last": 54.05,
+    "open": 54.05,
+    "prev_close": 51.34,
+    "move_day_pct": 5.28,
+    "move_open_close_pct": 0.0,
+    "move_week_pct": 14.27
   },
   "indicators": {
     "rsi14": {
-      "value": 46.7,
+      "value": 50.8,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -2.484,
-      "signal": -2.532,
-      "hist": 0.048,
-      "hist_prev": -0.193,
-      "read": "Bullish \u2014 MACD above signal"
+      "macd": -2.042,
+      "signal": -2.434,
+      "hist": 0.393,
+      "hist_prev": 0.048,
+      "read": "Bullish \u2014 MACD above signal, momentum building"
     },
     "bollinger_pctb": {
-      "upper": 57.69,
-      "lower": 45.97,
-      "mid": 51.83,
-      "pctb": 0.458,
+      "upper": 57.74,
+      "lower": 45.96,
+      "mid": 51.85,
+      "pctb": 0.686,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 36.39,
-      "read": "36% above its 52-week low"
+      "value": 43.59,
+      "read": "44% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -46.42,
-      "read": "46% below its 52-week high"
+      "value": -43.59,
+      "read": "44% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 64.31,
-      "pct": -20.17,
-      "read": "20% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 64.32,
+      "pct": -15.97,
+      "read": "16% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 3.29,
-      "pct_of_price": 6.42,
+      "value": 3.25,
+      "pct_of_price": 6.02,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.97,
-      "read": "Roughly average volume"
+      "value": 0.01,
+      "read": "Light \u2014 quiet trading"
     },
     "mfi14": {
-      "value": 56.5,
+      "value": 47.2,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 37.64,
   "high_52w": 95.82,
-  "ma50": 58.63,
-  "ma200": 64.31
+  "ma50": 58.11,
+  "ma200": 64.32
 }

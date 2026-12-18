@@ -2,7 +2,7 @@
   "ticker": "TPL",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-16T18:26:04.178443-08:00",
+  "generated_at": "2026-12-17T16:51:39.004420-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -82,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-16",
+  "data_asof": "2026-12-17",
   "price": {
-    "last": 260.48,
-    "open": 257.93,
-    "prev_close": 256.61,
-    "move_day_pct": 1.51,
-    "move_open_close_pct": 0.99,
-    "move_week_pct": -5.16
+    "last": 274.58,
+    "open": 265.62,
+    "prev_close": 260.48,
+    "move_day_pct": 5.41,
+    "move_open_close_pct": 3.37,
+    "move_week_pct": 2.54
   },
   "indicators": {
     "rsi14": {
-      "value": 40.4,
+      "value": 49.0,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -9.756,
-      "signal": -10.738,
-      "hist": 0.982,
-      "hist_prev": 1.003,
-      "read": "Bullish \u2014 MACD above signal"
+      "macd": -8.344,
+      "signal": -10.26,
+      "hist": 1.916,
+      "hist_prev": 0.982,
+      "read": "Bullish \u2014 MACD above signal, momentum building"
     },
     "bollinger_pctb": {
-      "upper": 285.22,
-      "lower": 249.86,
-      "mid": 267.54,
-      "pctb": 0.3,
+      "upper": 283.09,
+      "lower": 250.92,
+      "mid": 267.01,
+      "pctb": 0.735,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 3.84,
-      "read": "Sitting right at its 52-week low"
+      "value": 9.47,
+      "read": "Just off its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -51.48,
-      "read": "51% below its 52-week high"
+      "value": -48.86,
+      "read": "49% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 379.29,
-      "pct": -31.32,
-      "read": "31% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 378.0,
+      "pct": -27.36,
+      "read": "27% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 12.75,
-      "pct_of_price": 4.9,
+      "value": 13.03,
+      "pct_of_price": 4.75,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 1.48,
-      "read": "Above-average volume"
+      "value": 1.27,
+      "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 46.2,
+      "value": 49.6,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 250.84,
   "high_52w": 536.9,
-  "ma50": 300.4,
-  "ma200": 379.29
+  "ma50": 298.99,
+  "ma200": 378.0
 }

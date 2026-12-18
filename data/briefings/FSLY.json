@@ -2,7 +2,7 @@
   "ticker": "FSLY",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-16T18:26:02.284225-08:00",
+  "generated_at": "2026-12-17T16:51:37.834866-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,20 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "This Micron Analyst Is No Longer Bullish; Here Are Top 5 Downgrades For Thursday",
+      "source": "Benzinga",
+      "url": "https://finnhub.io/api/news?id=138b0bf43f5524c2542940ca5b78506dea024d5e7e86bb0ee717d21f2ab2913c",
+      "datetime": 1797500706,
+      "summary": "Analysts downgraded TKO, Akamai, Micron, Fastly and M&amp;T Bank; Micron\u2019s target fell to $860 and M&amp;T\u2019s to $221.50."
+    },
+    {
+      "headline": "Keybanc Downgrades Fastly to Sector Weight",
+      "source": "Benzinga",
+      "url": "https://finnhub.io/api/news?id=bd4f4b6754a2c2fda6046332a62725249f919233253ea3070df2ab2f69d7f323",
+      "datetime": 1797487046,
+      "summary": "Keybanc  analyst Jackson Ader   downgrades Fastly (NASDAQ:FSLY) from Overweight to Sector Weight."
+    },
     {
       "headline": "If You Ran Akamai, What Would You Fix First?",
       "source": "Yahoo",
@@ -43,20 +57,6 @@
       "url": "https://finnhub.io/api/news?id=774219f4e848797e0a089dc7077f5eb93be02e95f6e0945b239cbbed901493ab",
       "datetime": 1797332826,
       "summary": "Cloudflare (NET) stock jumped 4.36% in after-hours trading to $325.11 after Reuters reported on Monday, December 14, that the company signed a seven-year agreement worth more than $8.6 billion with an unnamed U.S. AI company and raised its full-year revenue outlook. The extended-hours surge offers a partial rebound after the stock fell nearly 19% over the prior week from its December 4 closing pea"
-    },
-    {
-      "headline": "Fastly Is A Coiled Spring (Technical Analysis)",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=7fbc5fe0d75840b7feb94a113b886ee7193c9fe70fae83d2a788d4454dae6b7d",
-      "datetime": 1797322500,
-      "summary": "The bull case for Fastly: shares are back at $17 long-term support, echoing a chart that reached $30 after a 38% post-earnings drop."
-    },
-    {
-      "headline": "Fastly Named a 2026 Gartner\u00ae Peer Insights\u2122 Customers\u2019 Choice for Cloud Web Application and API Protection for the Eighth Consecutive Year",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=143c8ab977a6aff10c21c07b2b429e058b5959fe942e5e43812c77156739b48a",
-      "datetime": 1797253200,
-      "summary": "SAN FRANCISCO, December 14, 2026--Fastly, Inc. (NASDAQ: FSLY), a leader in global edge cloud platforms, today announced it has been recognized as a Customers\u2019 Choice in the 2026 Gartner\u00ae Peer Insights\u2122 Voice of the Customer for Cloud Web Application and API Protection (WAAP), making Fastly the only vendor to be named with this distinction eight years in a row. The recognition is based on verified "
     }
   ],
   "filings": [
@@ -82,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-16",
+  "data_asof": "2026-12-17",
   "price": {
-    "last": 19.68,
-    "open": 19.26,
-    "prev_close": 18.81,
-    "move_day_pct": 4.63,
-    "move_open_close_pct": 2.18,
-    "move_week_pct": 0.82
+    "last": 19.86,
+    "open": 20.06,
+    "prev_close": 19.68,
+    "move_day_pct": 0.91,
+    "move_open_close_pct": -1.0,
+    "move_week_pct": 10.03
   },
   "indicators": {
     "rsi14": {
-      "value": 53.9,
+      "value": 54.5,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -0.149,
-      "signal": -0.462,
-      "hist": 0.313,
-      "hist_prev": 0.259,
+      "macd": -0.029,
+      "signal": -0.375,
+      "hist": 0.346,
+      "hist_prev": 0.313,
       "read": "Bullish \u2014 MACD above signal, momentum building"
     },
     "bollinger_pctb": {
-      "upper": 20.85,
-      "lower": 14.81,
-      "mid": 17.83,
+      "upper": 21.08,
+      "lower": 14.78,
+      "mid": 17.93,
       "pctb": 0.806,
       "read": "Near the upper band"
     },
     "pct_from_52w_low": {
-      "value": 147.24,
-      "read": "147% above its 52-week low"
+      "value": 149.5,
+      "read": "150% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -41.25,
+      "value": -40.72,
       "read": "41% below its 52-week high"
     },
     "price_vs_ma200": {
       "ma200": 22.23,
-      "pct": -11.47,
+      "pct": -10.66,
       "read": "11% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 1.62,
-      "pct_of_price": 8.22,
+      "value": 1.58,
+      "pct_of_price": 7.93,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.68,
+      "value": 0.91,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 59.1,
+      "value": 61.4,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 7.96,
   "high_52w": 33.5,
-  "ma50": 20.31,
+  "ma50": 20.2,
   "ma200": 22.23
 }

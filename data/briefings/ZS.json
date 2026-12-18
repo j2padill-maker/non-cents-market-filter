@@ -2,7 +2,7 @@
   "ticker": "ZS",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-16T18:25:58.340832-08:00",
+  "generated_at": "2026-12-17T16:51:35.502458-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,27 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "Five Years of Cyber Spend \u201cJust Became the Budget for the Next Five Months.\u201d Palo Alto Collects First",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=822e31bba8017129a9e48f937e6d9ad48db50d55a9a647532813688fdc711dfa",
+      "datetime": 1797548486,
+      "summary": "Key TakeawaysThe NSA urged organizations on Dec. 2 to upgrade their encryption, eight tech giants including Cloudflare backed the call, and Federated Hermes\u2019 Steve Chiavarone says five years of security spending now has to happen in five months."
+    },
+    {
+      "headline": "Is Zscaler (ZS) Fairly Valued As Its New AI Security Push Scales?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=40d8cc8103ec249fec32079884609a43d9bc2d5e1fa9d4ff288e7c8cdbc91ad3",
+      "datetime": 1797502235,
+      "summary": "Zscaler (ZS) just rolled out a broad set of AI security tools that target one specific problem for enterprises today: how to let AI agents run at scale while still keeping data, identities, and critical systems locked down. Recent trading shows that momentum in Zscaler has been choppy in the very short term, with a 1-day share price return of 1.42% and a 7-day share price return that declined 4.70"
+    },
+    {
+      "headline": "Is Zscaler (ZS) Fully Priced After Its 37% Run Up?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=9ae9a2d7a1c0bc6193c87b6b5094f4165c71f1d2421cd6160f539ab7c0122497",
+      "datetime": 1797498472,
+      "summary": "Zscaler has had a sharp run in recent weeks, and the question for anyone looking at the stock now is whether its current price lines up with the cash it is expected to generate over time. With the market increasingly focused on cyber risks and AI security, the core issue is how much of that story is already embedded in Zscaler\u2019s valuation. Over the past month the share price has climbed 37.4%, whi"
+    },
     {
       "headline": "AI's next gold rush could be in cybersecurity",
       "source": "Yahoo",
@@ -36,27 +57,6 @@
       "url": "https://finnhub.io/api/news?id=05bfcc36f4f8104a484eb34b3d5b328429aaf567b342bc3b0c0156b91b893071",
       "datetime": 1797420636,
       "summary": "Key TakeawaysZscaler fell 10% in a week as the S&P 500 lost 5% and investor Michael Burry disclosed shorts in Palo Alto Networks and CrowdStrike, which is buying Zscaler in an all-stock deal. Each Zscaler share is set to become 1."
-    },
-    {
-      "headline": "Sell Cybersecurity Before The Market Does It For You",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=a0dbd36daca3ded48d59478a3c47977effa13395eea37aa0b5f9e707dfa73e97",
-      "datetime": 1797411559,
-      "summary": "The bear case on cybersecurity: valuations have surged as growth slows; selling costs pressure GAAP profits and acquisitions dilute shareholders."
-    },
-    {
-      "headline": "Cybersecurity Is Defying the Tech Sell-Off: 3 Ways to Play It in 2027",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=4049b8a745ad511d9374ea985d5cbb17160b4bfb24fc39c817bd95aac1c12090",
-      "datetime": 1797348900,
-      "summary": "Cybersecurity stocks like BUG, SentinelOne, and Netskope are surging in late 2026 amid post-quantum encryption warnings, major breaches, and strong earnings, though valuations now exceed analyst price targets."
-    },
-    {
-      "headline": "Qualys shares are trading lower. The company reported its Q4 financial results.",
-      "source": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=3075cf367e73ad83952c644698c0b837b5c761931ac677d069391c6422d1f5c8",
-      "datetime": 1797344231,
-      "summary": ""
     }
   ],
   "filings": [
@@ -82,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-16",
+  "data_asof": "2026-12-17",
   "price": {
-    "last": 262.15,
-    "open": 263.99,
-    "prev_close": 258.48,
-    "move_day_pct": 1.42,
-    "move_open_close_pct": -0.7,
-    "move_week_pct": -4.7
+    "last": 268.91,
+    "open": 267.01,
+    "prev_close": 262.15,
+    "move_day_pct": 2.58,
+    "move_open_close_pct": 0.71,
+    "move_week_pct": 2.51
   },
   "indicators": {
     "rsi14": {
-      "value": 55.8,
+      "value": 58.1,
       "read": "Neutral"
     },
     "macd": {
-      "macd": 12.082,
-      "signal": 13.766,
-      "hist": -1.684,
-      "hist_prev": -1.279,
-      "read": "Bearish \u2014 MACD below signal, momentum building to the downside"
+      "macd": 11.837,
+      "signal": 13.38,
+      "hist": -1.543,
+      "hist_prev": -1.684,
+      "read": "Bearish \u2014 MACD below signal"
     },
     "bollinger_pctb": {
-      "upper": 311.0,
-      "lower": 193.35,
-      "mid": 252.17,
-      "pctb": 0.585,
+      "upper": 309.35,
+      "lower": 202.11,
+      "mid": 255.73,
+      "pctb": 0.623,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 122.07,
-      "read": "122% above its 52-week low"
+      "value": 127.79,
+      "read": "128% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -13.41,
+      "value": -11.18,
       "read": "Modestly below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 175.1,
-      "pct": 49.71,
-      "read": "50% above its 200-day average \u2014 long-term uptrend"
+      "ma200": 175.66,
+      "pct": 53.09,
+      "read": "53% above its 200-day average \u2014 long-term uptrend"
     },
     "atr14": {
-      "value": 16.94,
-      "pct_of_price": 6.46,
+      "value": 16.35,
+      "pct_of_price": 6.08,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.61,
-      "read": "Roughly average volume"
+      "value": 0.48,
+      "read": "Light \u2014 quiet trading"
     },
     "mfi14": {
-      "value": 63.9,
+      "value": 63.6,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 118.05,
   "high_52w": 302.75,
-  "ma50": 232.97,
-  "ma200": 175.1
+  "ma50": 234.07,
+  "ma200": 175.66
 }

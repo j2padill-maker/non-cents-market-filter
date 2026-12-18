@@ -2,7 +2,7 @@
   "ticker": "TER",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-16T18:25:53.266895-08:00",
+  "generated_at": "2026-12-17T16:51:32.193049-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,46 +17,46 @@
   ],
   "news": [
     {
-      "headline": "S&P 500 Top Gainers and Losers in Today's US Session",
+      "headline": "Teradyne (TER) Shares Just Jumped, So What Is Driving Attention Now?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=48d68bd669d3de218687071c301878ab2c047579e50f54ec064c5ccb1a822312",
+      "datetime": 1797545571,
+      "summary": "Teradyne (TER) has just been lifted to a Zacks Rank #1 Strong Buy after analysts raised their earnings estimates, drawing fresh attention to how the automated test specialist is priced today. Recent trading has been punchy, with Teradyne\u2019s share price jumping 9.07% in the last session to close at US$237.69 and adding a 3.95% 7 day share price return, even though the 90 day share price return is do"
+    },
+    {
+      "headline": "Teradyne Stocks Rise 6.17% as AI Chip-Test Demand Rides the Semiconductor Rebound",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=ba8d0c785e9e7a6b8e8f8dd1d5e16a4181339ce6dd65d07ddf3d60c0b4e9bbc1",
+      "datetime": 1797530159,
+      "summary": "The test-equipment maker climbs with chip shares as Asian peer Advantest jumps and new U.S. fabs lift equipment demand."
+    },
+    {
+      "headline": "Musk: \u201cThe Only Solution to Not Going Bankrupt Is Superintelligence Robots.\u201d Tesla\u2019s Optimus Has to Deliver",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=e6ffcb024780c3c4effd2477f1b90d731ff9572a448954d1197be0afb371c62c",
+      "datetime": 1797525543,
+      "summary": "Key TakeawaysElon Musk said \u201cthe only solution to not going bankrupt is superintelligence robots,\u201d putting Tesla\u2019s Optimus at the center of his warnings about America\u2019s debt. Optimus went into production in the third quarter, but Musk doesn\u2019t expect deliveries to outside companies until around the end of 2027."
+    },
+    {
+      "headline": "FORM Gains From Rising Semiconductor Test Complexity: What's Ahead?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=c841fbd6a6a05288251d997fc8c6df98c660510ebcb33820a98bfdda1dc6da59",
+      "datetime": 1797520560,
+      "summary": "FormFactor posts record revenues as more complex chips lift testing demand. Can HBM4 and photonics keep that growth going?"
+    },
+    {
+      "headline": "S&P 500 Premarket Movers: Moderna Leads Gainers, Lennar Leads Losers",
       "source": "ChartMill",
-      "url": "https://finnhub.io/api/news?id=5675a96f0026d1068f0b6c3d7fc4f07ffd9c493e18a7df818cb40ade1ecf59c0",
-      "datetime": 1797451570,
-      "summary": "Jabil leads S&P 500 gainers, up 18.82% to $282.6, while Las Vegas Sands leads decliners, down 5.79% to $34.35, in today's US session."
+      "url": "https://finnhub.io/api/news?id=273568dba3d1da4c4da342bd8a0ca5621b8c3ee4a5c24ddced3806cb46c37a31",
+      "datetime": 1797514572,
+      "summary": "Moderna rises 21.03% in premarket trading and Lennar falls 7.36% among the largest S&P 500 premarket movers before the US market open."
     },
     {
-      "headline": "Is Teradyne (TER) a Buy as Wall Street Analysts Look Optimistic?",
+      "headline": "Top Bank Names AMD, Broadcom and Micron Its Top Chip Stocks for 2027",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=445540f36a0d9d33b7b579e0debbef6497fb72f9577743894bdc6cb7bc1b04a3",
-      "datetime": 1797450461,
-      "summary": "The average brokerage recommendation (ABR) for Teradyne (TER) is equivalent to a Buy. The overly optimistic recommendations of Wall Street analysts make the effectiveness of this highly sought-after metric questionable. So, is it worth buying the stock?"
-    },
-    {
-      "headline": "Teradyne (TER) Upgraded to Strong Buy: Here's What You Should Know",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=d8c6554762bef2c7793bf2db16ef4f554d2ef7a89e980340ff2e219781c6c1bb",
-      "datetime": 1797436807,
-      "summary": "Teradyne (TER) might move higher on growing optimism about its earnings prospects, which is reflected by its upgrade to a Zacks Rank #1 (Strong Buy)."
-    },
-    {
-      "headline": "S&P 500 Premarket Movers: Hardware and Semiconductor Stocks Lead Gainers",
-      "source": "ChartMill",
-      "url": "https://finnhub.io/api/news?id=4ac31cd542ffd3b466f1d105551015969b1625c76d3908b21f904144f0f8a704",
-      "datetime": 1797428158,
-      "summary": "S&P 500 premarket movers: Jabil, AMD, Flex and Seagate lead gainers, while EchoStar, UnitedHealth and Progressive decline before the US open."
-    },
-    {
-      "headline": "3 Robotics Stocks for 2027 as Factories Invest in Smarter Automation",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=5158bd675b150b2caefe4ef6450ba82e3dee2b8fa20064d5211942d8e94307cb",
-      "datetime": 1797423600,
-      "summary": "TER, FANUY and ROK offer exposure to smarter factories as reshoring, labor shortages and AI drive automation demand for 2027."
-    },
-    {
-      "headline": "Cantor Fitzgerald Maintains Overweight on Teradyne, Lowers Price Target to $400",
-      "source": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=e84de4c305f510c0ca4a4f7910cc00c03cf5d74f181e2a6e0651cff65fdcd986",
-      "datetime": 1797407651,
-      "summary": "Cantor Fitzgerald  analyst C.J. Muse   maintains Teradyne (NASDAQ:TER) with a Overweight and lowers the price target from $450 to $400."
+      "url": "https://finnhub.io/api/news?id=32af1b2b9c11cbc66c2e9364038f19b358ad411853f9062b616a86d635d03fa7",
+      "datetime": 1797509769,
+      "summary": "Wall Street Firm Names 10 Semiconductor Stocks to Watch Ahead of a 2027 Recovery"
     }
   ],
   "filings": [
@@ -82,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-16",
+  "data_asof": "2026-12-17",
   "price": {
-    "last": 237.69,
-    "open": 231.86,
-    "prev_close": 217.92,
-    "move_day_pct": 9.07,
-    "move_open_close_pct": 2.51,
-    "move_week_pct": 3.95
+    "last": 255.2,
+    "open": 252.33,
+    "prev_close": 237.69,
+    "move_day_pct": 7.37,
+    "move_open_close_pct": 1.14,
+    "move_week_pct": 20.7
   },
   "indicators": {
     "rsi14": {
-      "value": 49.0,
+      "value": 54.2,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -11.805,
-      "signal": -15.171,
-      "hist": 3.366,
-      "hist_prev": 2.253,
+      "macd": -8.742,
+      "signal": -13.885,
+      "hist": 5.144,
+      "hist_prev": 3.366,
       "read": "Bullish \u2014 MACD above signal, momentum building"
     },
     "bollinger_pctb": {
-      "upper": 252.77,
-      "lower": 202.26,
-      "mid": 227.52,
-      "pctb": 0.701,
-      "read": "Mid-band \u2014 no extreme"
+      "upper": 256.38,
+      "lower": 200.68,
+      "mid": 228.53,
+      "pctb": 0.979,
+      "read": "Near the upper band"
     },
     "pct_from_52w_low": {
-      "value": 28.57,
-      "read": "29% above its 52-week low"
+      "value": 38.04,
+      "read": "38% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -50.82,
-      "read": "51% below its 52-week high"
+      "value": -47.2,
+      "read": "47% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 341.42,
-      "pct": -30.38,
-      "read": "30% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 341.18,
+      "pct": -25.2,
+      "read": "25% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 18.51,
-      "pct_of_price": 7.79,
+      "value": 18.54,
+      "pct_of_price": 7.27,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 1.0,
+      "value": 1.01,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 61.9,
+      "value": 63.3,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 184.87,
   "high_52w": 483.35,
-  "ma50": 273.0,
-  "ma200": 341.42
+  "ma50": 269.88,
+  "ma200": 341.18
 }

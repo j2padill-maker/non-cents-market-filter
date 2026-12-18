@@ -2,7 +2,7 @@
   "ticker": "DDOG",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-16T18:25:40.393358-08:00",
+  "generated_at": "2026-12-17T16:51:24.137785-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,13 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "Oracle, ServiceNow and Snowflake Among Mizuho's Top Software Stock Picks for 2027",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=05b6c20dbba40072941363357f9569dff66aed0d91a47749dd2ac9ca7ca11c14",
+      "datetime": 1797525833,
+      "summary": "Mizuho Sees a Major Software Comeback Ahead as AI Demand Drives Growth"
+    },
     {
       "headline": "Flat Market? Rule Breakers Want Stocks That Ran!",
       "source": "Yahoo",
@@ -31,6 +38,13 @@
       "summary": "Datadog is growing fast and reporting profits, while SentinelOne carries essentially no debt but still posts a net loss."
     },
     {
+      "headline": "Mizuho Maintains Outperform on Datadog, Lowers Price Target to $275",
+      "source": "Benzinga",
+      "url": "https://finnhub.io/api/news?id=c6b0668496799049932d5922eb6e5ce14ea460758d70f9cfdcc7795364c611b1",
+      "datetime": 1797428387,
+      "summary": "Mizuho  analyst Gregg Moskowitz   maintains Datadog (NASDAQ:DDOG) with a Outperform and lowers the price target from $310 to $275."
+    },
+    {
       "headline": "Datadog, Inc. (DDOG) Is a Trending Stock: Facts to Know Before Betting on It",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=db7e338e7ce3089a26e0439ea6130087c32153653cd9373a1ffafe3736464633",
@@ -43,20 +57,6 @@
       "url": "https://finnhub.io/api/news?id=10437af04b2292e6e315a32dda9309595aebba4541bb42bb8041f2eb67babebb",
       "datetime": 1797423183,
       "summary": "Datadog (NasdaqGS: DDOG) has been added to the Russell Top 200 Index and the Russell Top 200 Growth Benchmark. The stock has been removed from multiple Russell Midcap indices as part of the latest index reconstitution. These index moves shift Datadog into a larger market capitalization tier that is tracked by many institutional and passive investors. Datadog's inclusion in the Russell Top 200 and "
-    },
-    {
-      "headline": "6 software stocks to buy for 2027: Mizuho",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=ffa5278b62c25a7f6d2e63e2ec475a536610dddf8ca9e951aa411c5abeca27a4",
-      "datetime": 1797422561,
-      "summary": "Investing.com -- In a new note to clients, Mizuho named Snowflake, ServiceNow, Datadog, Synopsys, Oracle and Twilio as its top software picks for 2027, telling investors that the sector has a good chance of returning to outperformance."
-    },
-    {
-      "headline": "Datadog (DDOG) Gets an Unexpected Ally. What Just Happened?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=a5e82ac213056b637db2c0ec2332c23c328569f8110e607492087daf54cee616",
-      "datetime": 1797398457,
-      "summary": "Datadog Inc. (NASDAQ:DDOG) is one of the 10 Stocks Stealing the Spotlight. Datadog climbed by 6.27 percent on Tuesday to close at $6.27 apiece, as investors appeared to hunt for bargains following last week\u2019s touch to its lowest price this month. Shares of the company touched the $163 level on Friday\u2014its lowest price by far [\u2026]"
     }
   ],
   "filings": [
@@ -82,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-16",
+  "data_asof": "2026-12-17",
   "price": {
-    "last": 186.3,
-    "open": 190.63,
-    "prev_close": 187.03,
-    "move_day_pct": -0.39,
-    "move_open_close_pct": -2.27,
-    "move_week_pct": 0.8
+    "last": 201.23,
+    "open": 192.57,
+    "prev_close": 186.3,
+    "move_day_pct": 8.01,
+    "move_open_close_pct": 4.5,
+    "move_week_pct": 15.38
   },
   "indicators": {
     "rsi14": {
-      "value": 49.9,
+      "value": 56.4,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -5.709,
-      "signal": -9.097,
-      "hist": 3.388,
-      "hist_prev": 3.151,
+      "macd": -3.603,
+      "signal": -7.998,
+      "hist": 4.395,
+      "hist_prev": 3.388,
       "read": "Bullish \u2014 MACD above signal, momentum building"
     },
     "bollinger_pctb": {
-      "upper": 196.6,
-      "lower": 154.16,
-      "mid": 175.38,
-      "pctb": 0.757,
-      "read": "Mid-band \u2014 no extreme"
+      "upper": 200.72,
+      "lower": 153.45,
+      "mid": 177.09,
+      "pctb": 1.011,
+      "read": "Above the upper band \u2014 stretched to the upside"
     },
     "pct_from_52w_low": {
-      "value": 81.55,
-      "read": "82% above its 52-week low"
+      "value": 96.1,
+      "read": "96% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -36.47,
-      "read": "36% below its 52-week high"
+      "value": -31.38,
+      "read": "31% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 207.67,
-      "pct": -10.29,
-      "read": "10% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 208.09,
+      "pct": -3.3,
+      "read": "3% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 13.48,
-      "pct_of_price": 7.23,
+      "value": 13.67,
+      "pct_of_price": 6.79,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.7,
+      "value": 0.97,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 58.7,
+      "value": 60.4,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 102.61,
   "high_52w": 293.26,
-  "ma50": 211.7,
-  "ma200": 207.67
+  "ma50": 210.3,
+  "ma200": 208.09
 }

@@ -2,7 +2,7 @@
   "ticker": "SYM",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-16T18:25:51.321198-08:00",
+  "generated_at": "2026-12-17T16:51:30.987123-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,20 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "INGM vs. SYM: Which Stock Is the Better Value Option?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=be02e73b238ac0c8aef26306cda5dbf4ed2fea0deec61ebda864b33f0e882900",
+      "datetime": 1797522003,
+      "summary": "INGM vs. SYM: Which Stock Is the Better Value Option?"
+    },
+    {
+      "headline": "Is Most-Watched Stock Symbotic Inc. (SYM) Worth Betting on Now?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=30d06b9829afb9552c0d52f1c037a8a161452eded892a0c437b192917c928f9c",
+      "datetime": 1797512402,
+      "summary": "Recently, Zacks.com users have been paying close attention to SYMBOTIC INC (SYM). This makes it worthwhile to examine what the stock has in store."
+    },
     {
       "headline": "Symbotic Inc. (SYM) Stock Sinks As Market Gains: What You Should Know",
       "source": "Yahoo",
@@ -43,20 +57,6 @@
       "url": "https://finnhub.io/api/news?id=062d0342dcd0dab13ade2bd606fd91cbf90d43c9e2375549121aab662a80aa96",
       "datetime": 1797355247,
       "summary": "We just published a list of the 10 AI Stocks to Buy on the Dip and Symbotic Inc. (NASDAQ:SYM) ranked 8th on this list. Worries about how the AI buildout is being paid for have driven a sharp selloff in technology stocks in recent weeks. Investors have questioned the durability and profitability of the trade, [\u2026]"
-    },
-    {
-      "headline": "Symbotic Stock Down 47% Year to Date: Should You Buy the Dip?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=6ade5f59f67ea0083abdf98f031fa7649db8574d803059cad7ce69fdd8bf144b",
-      "datetime": 1797346620,
-      "summary": "SYM has fallen 47% year to date, but its $22.3 billion backlog raises a key question: is the dip worth buying?"
-    },
-    {
-      "headline": "SoftBank Just Set Up a $311 Million Deal Against Its Symbotic Stake",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=31d470323d81b54fa19038f51f6af0a4df5e308056d3e5f166da3da2efa20acf",
-      "datetime": 1797259038,
-      "summary": "SoftBank owns nearly a third of Symbotic and just arranged a quiet financing against those shares, yet the filing leaves its most important numbers blank. One paperwork trail may reveal whether the selling pressure is over."
     }
   ],
   "filings": [
@@ -82,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-16",
+  "data_asof": "2026-12-17",
   "price": {
-    "last": 31.41,
-    "open": 32.25,
-    "prev_close": 31.94,
-    "move_day_pct": -1.66,
-    "move_open_close_pct": -2.6,
-    "move_week_pct": -11.74
+    "last": 32.72,
+    "open": 31.37,
+    "prev_close": 31.41,
+    "move_day_pct": 4.17,
+    "move_open_close_pct": 4.3,
+    "move_week_pct": 2.35
   },
   "indicators": {
     "rsi14": {
-      "value": 36.6,
-      "read": "Oversold"
+      "value": 41.3,
+      "read": "Neutral"
     },
     "macd": {
-      "macd": -1.52,
-      "signal": -0.791,
-      "hist": -0.729,
-      "hist_prev": -0.75,
+      "macd": -1.525,
+      "signal": -0.938,
+      "hist": -0.587,
+      "hist_prev": -0.729,
       "read": "Bearish \u2014 MACD below signal"
     },
     "bollinger_pctb": {
-      "upper": 43.3,
-      "lower": 28.47,
-      "mid": 35.88,
-      "pctb": 0.198,
-      "read": "Near the lower band"
+      "upper": 43.32,
+      "lower": 28.34,
+      "mid": 35.83,
+      "pctb": 0.292,
+      "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 2.21,
-      "read": "Sitting right at its 52-week low"
+      "value": 6.48,
+      "read": "Just off its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -57.11,
-      "read": "57% below its 52-week high"
+      "value": -55.32,
+      "read": "55% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 44.62,
-      "pct": -29.61,
-      "read": "30% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 44.52,
+      "pct": -26.5,
+      "read": "26% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 2.29,
-      "pct_of_price": 7.29,
+      "value": 2.31,
+      "pct_of_price": 7.05,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 1.4,
-      "read": "Above-average volume"
+      "value": 2.13,
+      "read": "Heavy volume \u2014 well above average"
     },
     "mfi14": {
-      "value": 33.1,
+      "value": 37.8,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 30.73,
   "high_52w": 73.23,
-  "ma50": 37.38,
-  "ma200": 44.62
+  "ma50": 37.17,
+  "ma200": 44.52
 }
