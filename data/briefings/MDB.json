@@ -2,7 +2,7 @@
   "ticker": "MDB",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-17T16:51:19.607288-08:00",
+  "generated_at": "2026-12-22T16:56:46.993846-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,11 +17,32 @@
   ],
   "news": [
     {
+      "headline": "Nvidia Shock Has Investors Looking At Okta Datadog And MongoDB Stock",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=9b108689938e392f942ca47f33041d94945882e096541869a4164e270f488969",
+      "datetime": 1797664266,
+      "summary": "Nvidia\u2019s sharp valuation swing from over US$5b to about US$3.4b has jolted investors into rethinking how concentrated their portfolios are around a single AI powerhouse, and whether that concentration is a risk or a chance to reposition. This kind of shock can reshuffle winners. It can also open entry points that do not linger. This article walks through three stocks exposed to the same AI capex s"
+    },
+    {
+      "headline": "3 Software Stocks to Buy for Strong AI Pricing Power Heading Into 2027",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=4e71e4b60c0efbe554e872a828dec7f27ce769efb934dffe2faca31da48c5ada",
+      "datetime": 1797605160,
+      "summary": "AI monetization strategies at Unity, MongoDB and DocuSign could help these software stocks capture more customer spending heading into 2027."
+    },
+    {
       "headline": "Citi\u2019s names preferred software picks after AI summit",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=16ced24902287ad32442852669909bd34dafba6e5fee46eb87d5756f46c57928",
       "datetime": 1797531330,
       "summary": "Investing.com -- Citi analysts have identified their most preferred software and enterprise AI stocks following conversations at the AI Summit New York. The bank\u2019s note to clients highlights a selective software backdrop, with AI spending shifting toward return on investment, cost optimization, and production-scale economics. Here are Citi\u2019s top picks for enterprise AI diffusion into 2027."
+    },
+    {
+      "headline": "Fortinet shares are trading higher after reporting better-than-expected Q4 financial results and Q1 and FY26 outlook. Also, Rosenblatt raised its price target on the stock from $100 to $105.",
+      "source": "Benzinga",
+      "url": "https://finnhub.io/api/news?id=17adf0d15ec4079a9bb0faf5213b615bec6367c802fd3b9c203d6f8ad2dd2679",
+      "datetime": 1797526241,
+      "summary": ""
     },
     {
       "headline": "Is It Worth Investing in MongoDB (MDB) Based on Wall Street's Bullish Views?",
@@ -36,27 +57,6 @@
       "url": "https://finnhub.io/api/news?id=42781f62b78d2871e3dfff96d5d6ab1c2fc7b9e09eaf0d261ee77f03f5353208",
       "datetime": 1797509209,
       "summary": "Today's big story: Is Google\u2019s $1.2 Trillion Off-Balance-Sheet Bill Alarming."
-    },
-    {
-      "headline": "Mizuho Maintains Outperform on MongoDB, Lowers Price Target to $400",
-      "source": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=4e0c200a1452042414f68024da4733369b8bcc4d86d09b3efa559352327b7c7a",
-      "datetime": 1797428434,
-      "summary": "Mizuho  analyst Matthew Broome   maintains MongoDB (NASDAQ:MDB) with a Outperform and lowers the price target from $460 to $400."
-    },
-    {
-      "headline": "Snowflake (SNOW) Is One of AI\u2019s Clearest Software Winners",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=4c70f81c728e3fe2b602f96399b2793e8e131f0b5a5a89dec69ea14f0025ac99",
-      "datetime": 1797283140,
-      "summary": "Snowflake (SNOW) is emerging as one of the clearest software winners, as companies increasingly rely on its platform to manage the data needed to build applications and deploy artificial intelligence (AI) agents. While fears of AI disruption have weighed on traditional software stocks, Snowflake has taken a different path. Shares are up 20.81% this year, compared with declines of 50.68% for Servic"
-    },
-    {
-      "headline": "Snowflake Stock Moves Higher Monday: What's Going On?",
-      "source": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=425c8fe3dcd65bce71a3da8964eb0aeb1fd3dffa07386d679996b38e12a2278e",
-      "datetime": 1797259719,
-      "summary": "Snowflake Inc. (NYSE:SNOW) shares are climbing Monday, bouncing back from Friday&#39;s sell-off as cloud software stocks rebound even with the broader market and the tech sector trading lower."
     }
   ],
   "filings": [
@@ -82,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-17",
+  "data_asof": "2026-12-22",
   "price": {
-    "last": 269.76,
-    "open": 266.41,
-    "prev_close": 259.25,
-    "move_day_pct": 4.05,
-    "move_open_close_pct": 1.26,
-    "move_week_pct": 3.75
+    "last": 282.55,
+    "open": 272.32,
+    "prev_close": 277.38,
+    "move_day_pct": 1.86,
+    "move_open_close_pct": 3.76,
+    "move_week_pct": 9.15
   },
   "indicators": {
     "rsi14": {
-      "value": 42.0,
+      "value": 47.9,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -18.946,
-      "signal": -19.581,
-      "hist": 0.635,
-      "hist_prev": -0.73,
-      "read": "Bullish \u2014 MACD above signal"
+      "macd": -13.507,
+      "signal": -17.459,
+      "hist": 3.952,
+      "hist_prev": 2.861,
+      "read": "Bullish \u2014 MACD above signal, momentum building"
     },
     "bollinger_pctb": {
-      "upper": 336.26,
-      "lower": 228.39,
-      "mid": 282.33,
-      "pctb": 0.384,
+      "upper": 330.73,
+      "lower": 227.4,
+      "mid": 279.06,
+      "pctb": 0.534,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 19.39,
-      "read": "19% above its 52-week low"
+      "value": 25.05,
+      "read": "25% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -42.88,
-      "read": "43% below its 52-week high"
+      "value": -40.17,
+      "read": "40% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 328.31,
-      "pct": -17.83,
-      "read": "18% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 328.43,
+      "pct": -13.97,
+      "read": "14% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 17.23,
-      "pct_of_price": 6.39,
+      "value": 15.78,
+      "pct_of_price": 5.58,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.9,
+      "value": 0.79,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 36.9,
+      "value": 46.3,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 225.95,
   "high_52w": 472.29,
-  "ma50": 323.46,
-  "ma200": 328.31
+  "ma50": 317.3,
+  "ma200": 328.43
 }

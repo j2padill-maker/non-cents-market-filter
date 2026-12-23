@@ -2,7 +2,7 @@
   "ticker": "CGNX",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-17T16:51:28.795064-08:00",
+  "generated_at": "2026-12-22T16:57:06.608829-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,32 +17,25 @@
   ],
   "news": [
     {
+      "headline": "Robotics Stocks\u2019 Narrow Rebound Faces NVDA Earnings Test and a Quality Check",
+      "source": "ChartMill",
+      "url": "https://finnhub.io/api/news?id=e970a6f4902c4f62d7ad2a2bd176c2e3feb7ce379a78750a089c2395bfaaafcd",
+      "datetime": 1797860170,
+      "summary": "Robotics and automation stocks bounce, but gains are selective. NVDA earnings and quality names like TER, CGNX, ROK and ISRG will test the recovery."
+    },
+    {
+      "headline": "3 US Automation Stocks Built for a Slower Labor Force",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=d97996ff3aa60f90a3f0577408eed6a74b4af74a3347d66acccd8cd9f8d9ad59",
+      "datetime": 1797689380,
+      "summary": "A slower growing U.S. population is quietly changing the math for corporate earnings, because fewer workers and weaker migration can cap how far traditional labor driven growth can go. That puts more attention on automation and productivity tools that can help companies do more with fewer people. This article explores three U.S. Automation & Productivity-Enhancing stocks exposed to that demographi"
+    },
+    {
       "headline": "Cognex: Margin Recovery Is Real, But Organic Growth Is The Next Test",
       "source": "SeekingAlpha",
       "url": "https://finnhub.io/api/news?id=6cd942bb9b15957c7c8e52719da816f00724fe4d689f42d225e30853899e6d8e",
       "datetime": 1797417333,
       "summary": ""
-    },
-    {
-      "headline": "Goldman Sachs Maintains Buy on Cognex, Lowers Price Target to $73",
-      "source": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=fcdb7acffcca28b28be7cfd3c3f1419db9d253350ffa7dd1a54501f5088a05d6",
-      "datetime": 1797327510,
-      "summary": "Goldman Sachs  analyst Joe Ritchie   maintains Cognex (NASDAQ:CGNX) with a Buy and lowers the price target from $87 to $73."
-    },
-    {
-      "headline": "Cognex Targets Double-Digit Growth as AI Inspections and RealSense Expand Its Reach",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=683b533cc0373edb060e6fd3b4fc6c1a67acff21394ca59f06e5129c51fab635",
-      "datetime": 1797279137,
-      "summary": "Cognex (NASDAQ:CGNX) is targeting annual organic growth of 10% to 11% through the business cycle, with its RealSense acquisition expected to add at least another 3% of inorganic growth, Chief Financial Officer Dennis Fehr said at Nasdaq\u2019s London conference. Fehr said the machine vision company sees"
-    },
-    {
-      "headline": "Autonomous Inspection Systems Market Forecast to Grow from $7.32 Billion (2026) to $13.16 Billion by 2030, Profiling Siemens, ABB, DJI, Cognex, Honeywell & 15 Other Key Players",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=7fede7d1c0e6b14ee1449ddb3b6f39200c2e0fcdb297a8e022f3ecfc946ae270",
-      "datetime": 1796999220,
-      "summary": "Workplace safety, aging infrastructure and demand for predictive maintenance are driving adoption of inspection robots, drones and AI machine vision, with North America the largest market in 2025 and Asia-Pacific growing fastest.Dublin, Dec. 11, 2026 (GLOBE NEWSWIRE) -- \"Autonomous Inspection Systems Market Report 2026\" has been added to ResearchAndMarkets.com's offering. Autonomous Inspection Sys"
     }
   ],
   "filings": [
@@ -68,63 +61,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-17",
+  "data_asof": "2026-12-22",
   "price": {
-    "last": 49.19,
-    "open": 49.0,
-    "prev_close": 47.37,
-    "move_day_pct": 3.84,
-    "move_open_close_pct": 0.39,
+    "last": 48.64,
+    "open": 48.97,
+    "prev_close": 50.24,
+    "move_day_pct": -3.18,
+    "move_open_close_pct": -0.67,
     "move_week_pct": 6.2
   },
   "indicators": {
     "rsi14": {
-      "value": 49.6,
+      "value": 47.8,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -1.246,
-      "signal": -1.405,
-      "hist": 0.16,
-      "hist_prev": -0.022,
-      "read": "Bullish \u2014 MACD above signal, momentum building"
+      "macd": -0.736,
+      "signal": -1.13,
+      "hist": 0.394,
+      "hist_prev": 0.422,
+      "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 52.32,
-      "lower": 44.19,
-      "mid": 48.25,
-      "pctb": 0.615,
+      "upper": 52.36,
+      "lower": 44.91,
+      "mid": 48.64,
+      "pctb": 0.5,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 38.39,
-      "read": "38% above its 52-week low"
+      "value": 36.01,
+      "read": "36% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -31.86,
-      "read": "32% below its 52-week high"
+      "value": -32.62,
+      "read": "33% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 58.07,
-      "pct": -15.29,
-      "read": "15% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 58.06,
+      "pct": -16.22,
+      "read": "16% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 2.24,
-      "pct_of_price": 4.56,
+      "value": 2.09,
+      "pct_of_price": 4.29,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.96,
+      "value": 0.8,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 49.8,
+      "value": 55.0,
       "read": "Neutral money flow"
     }
   },
-  "low_52w": 35.54,
+  "low_52w": 35.76,
   "high_52w": 72.19,
-  "ma50": 52.09,
-  "ma200": 58.07
+  "ma50": 51.35,
+  "ma200": 58.06
 }

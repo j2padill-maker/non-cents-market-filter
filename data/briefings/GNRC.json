@@ -2,7 +2,7 @@
   "ticker": "GNRC",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-17T16:51:26.613741-08:00",
+  "generated_at": "2026-12-22T16:57:03.709833-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,32 +17,25 @@
   ],
   "news": [
     {
-      "headline": "Pressure Washer Market Forecast to Grow from $3.35 Billion (2026) to $4.48 Billion by 2032, Profiling Techtronic Industries, Stanley Black & Decker, Generac & 7 Other Key Players",
+      "headline": "If You Ran Generac, What Would You Do?",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=43f3c02ab6a9ebac248ae004006f4b69e6c97334e252153b57038cd26fb20f3a",
-      "datetime": 1797365940,
-      "summary": "Cold water models and online sales are set to grow fastest as battery-powered and portable designs widen use across homes, vehicle care and industry, with Asia Pacific the fastest-growing region.Dublin, Dec. 15, 2026 (GLOBE NEWSWIRE) -- \"Pressure Washer Market: Global Forecast to 2032\" has been added to ResearchAndMarkets.com's offering. Pressure Washer Market Set to Reach USD 4.48 Billion by 2032"
+      "url": "https://finnhub.io/api/news?id=cc55a197bbabfedb1e03d75b1d6d4d6d8895fe93867ae246b5faa3422ea3a724",
+      "datetime": 1797871808,
+      "summary": "Generac, the maker of home standby generators, earned about $300 million over the twelve months to September 2026. Its stock is still about a third below where it stood five years ago, counting total return, while the S&P 500 returned about 66% over the same stretch. A rise of about 61% over the past year narrowed that gap but did not close it."
     },
     {
-      "headline": "Amazon Partnership Expansion Drives Generac Holdings\u2019 (GNRC) Late-Quarter Rebound",
+      "headline": "3 Stocks to Buy Before 2027 That Can Power AI Data Centers Without Waiting on the Grid",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=dbc4fe1ad6982273ae150bbe84232ac2acaf8aa64ee20fd1171bb9c2c6f35fda",
-      "datetime": 1797344200,
-      "summary": "Brown Advisory, an investment management company, released its third-quarter 2026 investor letter for \u201cBrown Advisory Large-Cap Growth Strategy.\u201d The letter can be downloaded here. The Strategy outperformed its benchmark during the quarter, returning 3.2%, net of fees, compared to the Russell 1000\u00ae Growth Index, which returned 0.9%. On a YTD basis, the strategy continues to [\u2026]"
+      "url": "https://finnhub.io/api/news?id=cf387b2fcb5903b09d93f6a784f5f660da5bea88c740fd1f426ade3c4330f0f2",
+      "datetime": 1797786182,
+      "summary": "Grid delays are creating robust demand for on-site power, and these three industrial players are scoring major deals."
     },
     {
-      "headline": "Solar Stocks Diverge as Power Infrastructure Leads and Panel Makers Lag",
-      "source": "ChartMill",
-      "url": "https://finnhub.io/api/news?id=7497eb1eb97676b8d48e15a78654017c1789361d8ad4acdeac33852c39a889c5",
-      "datetime": 1797339950,
-      "summary": "Solar stocks stay weak, but leadership shifts to power equipment, storage, utility and infrastructure finance as pure-play manufacturing struggles."
-    },
-    {
-      "headline": "Generac Holdings (NYSE:GNRC): A Decent Value Stock Trading at a Forward Earnings Discount",
-      "source": "ChartMill",
-      "url": "https://finnhub.io/api/news?id=aeda0dde780b9ffc87981d28157e8a03709ad8c45ab9da4e320838da430fe820",
-      "datetime": 1796990477,
-      "summary": "Generac (GNRC) screens as decent value with strong valuation, solid health, and forward growth, though margin and ROIC risks warrant caution."
+      "headline": "Amazon's STMicro Deal: 11 Of 19 Past Suppliers Fell",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=4409c2732636c54f687ad7e0a06c0983b12b6230150680f117f97fe1f62bdd94",
+      "datetime": 1797597017,
+      "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer."
     }
   ],
   "filings": [
@@ -68,63 +61,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-17",
+  "data_asof": "2026-12-22",
   "price": {
-    "last": 227.57,
-    "open": 224.73,
-    "prev_close": 218.45,
-    "move_day_pct": 4.17,
-    "move_open_close_pct": 1.26,
-    "move_week_pct": 11.96
+    "last": 221.53,
+    "open": 222.06,
+    "prev_close": 228.43,
+    "move_day_pct": -3.02,
+    "move_open_close_pct": -0.24,
+    "move_week_pct": 8.03
   },
   "indicators": {
     "rsi14": {
-      "value": 59.2,
+      "value": 54.4,
       "read": "Neutral"
     },
     "macd": {
-      "macd": 3.921,
-      "signal": 4.173,
-      "hist": -0.252,
-      "hist_prev": -1.341,
-      "read": "Bearish \u2014 MACD below signal"
+      "macd": 5.396,
+      "signal": 4.763,
+      "hist": 0.633,
+      "hist_prev": 0.999,
+      "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 237.57,
-      "lower": 190.47,
-      "mid": 214.02,
-      "pctb": 0.788,
+      "upper": 240.22,
+      "lower": 195.78,
+      "mid": 218.0,
+      "pctb": 0.579,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 66.88,
-      "read": "67% above its 52-week low"
+      "value": 62.45,
+      "read": "62% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -23.0,
-      "read": "23% below its 52-week high"
+      "value": -25.04,
+      "read": "25% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 219.74,
-      "pct": 3.56,
-      "read": "4% above its 200-day average \u2014 long-term uptrend"
+      "ma200": 220.0,
+      "pct": 0.7,
+      "read": "1% above its 200-day average \u2014 long-term uptrend"
     },
     "atr14": {
-      "value": 11.44,
-      "pct_of_price": 5.03,
+      "value": 11.2,
+      "pct_of_price": 5.06,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.81,
+      "value": 0.56,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 60.2,
+      "value": 44.8,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 136.37,
   "high_52w": 295.54,
-  "ma50": 203.58,
-  "ma200": 219.74
+  "ma50": 203.88,
+  "ma200": 220.0
 }

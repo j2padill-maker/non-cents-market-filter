@@ -2,7 +2,7 @@
   "ticker": "ISRG",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-17T16:51:29.899877-08:00",
+  "generated_at": "2026-12-22T16:57:08.435453-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,46 +17,46 @@
   ],
   "news": [
     {
-      "headline": "Bruker Wins FDA Clearance for Rapid Bloodstream Infection Test",
+      "headline": "Intuitive Surgical vs. Zimmer Biomet: Which Robotics Stock Wins?",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=08bd4c07851e73cc73ad49341db7c9ca0138414ecd8093c224d88bf2acbfe64f",
-      "datetime": 1797523440,
-      "summary": "BRKR's FDA-cleared Wave system delivers bloodstream infection susceptibility results in as little as 4.5 hours."
+      "url": "https://finnhub.io/api/news?id=020eb6573dd8dead9645cde5c7cbd9064e37962033d1d660b6c64389b0fe318e",
+      "datetime": 1797942780,
+      "summary": "ISRG's faster growth and recurring revenues give it an edge over ZBH, though the two robotics leaders offer distinct investment cases."
     },
     {
-      "headline": "MMSI Stock Climbs 31.5% in 6 Months: What's Driving the Rally?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=9c0521edf09dea32f4dbae9ab10b4d2ef60b8beca0dd0d08591c1a5c6bc83b5d",
-      "datetime": 1797522600,
-      "summary": "Merit Medical gains 31.5% in six months as growth and portfolio expansion fuel momentum, while recalls and margin pressure warrant attention."
+      "headline": "Robotics Stocks\u2019 Narrow Rebound Faces NVDA Earnings Test and a Quality Check",
+      "source": "ChartMill",
+      "url": "https://finnhub.io/api/news?id=e970a6f4902c4f62d7ad2a2bd176c2e3feb7ce379a78750a089c2395bfaaafcd",
+      "datetime": 1797860170,
+      "summary": "Robotics and automation stocks bounce, but gains are selective. NVDA earnings and quality names like TER, CGNX, ROK and ISRG will test the recovery."
     },
     {
-      "headline": "10x Genomics Expands Cancer Research Collaboration With UC San Diego",
+      "headline": "ISRG Invests in AI and Digital Surgery: Can It Boost Revenues?",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=d809e307ac0394a25a999c199845a57dcf7022a92302ddc487430a3a3b0ab0f7",
-      "datetime": 1797521520,
-      "summary": "TXG teams up with UC San Diego to uncover cancer biomarkers, expanding research that could support future precision diagnostics."
+      "url": "https://finnhub.io/api/news?id=26623e0b2505d146d10b201d40400d53196f64e40e956218996dfbaab3879078",
+      "datetime": 1797858360,
+      "summary": "Intuitive Surgical is investing in AI, visualization and Ion programs to expand its robotic surgery ecosystem. Adoption and regulatory progress will shape its revenue potential."
     },
     {
-      "headline": "Is It Worth Investing in Intuitive Surgical (ISRG) Based on Wall Street's Bullish Views?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=5888df969751e40ec9a46469b7ad1e0af5649d3572549afacf230a9b2d59ad7e",
-      "datetime": 1797514203,
-      "summary": "The average brokerage recommendation (ABR) for Intuitive Surgical (ISRG) is equivalent to a Buy. The overly optimistic recommendations of Wall Street analysts make the effectiveness of this highly sought-after metric questionable. So, is it worth buying the stock?"
+      "headline": "Morgan Stanley's David Roman: Medtech is beaten down but there's still buying opportunities",
+      "source": "CNBC",
+      "url": "https://finnhub.io/api/news?id=916893f54d378867cd865ce7133d3c6e76d1ab94f7cac35d4401362823eb6854",
+      "datetime": 1797611985,
+      "summary": "David Roman, Morgan Stanley managing director, joins 'Closing Bell Overtime' to talk opportunities to buy healthcare stocks in the current market."
     },
     {
-      "headline": "3 Medical Device Stocks for 2027 as AI Moves Into More Clinical Uses",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=8e9def9c889e0ebbc3f0ed3a999f155128f2a614f33a8d172c72a5aff7961dfa",
-      "datetime": 1797513000,
-      "summary": "Three medical device stocks pair clinical AI adoption with recurring revenue and reimbursement prospects for 2027."
+      "headline": "My 2027 Outlook: 6 Stocks I Would Buy As The Market Changes",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=95d10d61372c33b40fac7b8bec4acf30dc8fa125c7c8f0a33e87bcde77627b17",
+      "datetime": 1797606153,
+      "summary": "The bull case for six stocks: AI opportunities, durable cash flows and historical valuation discounts; Stryker has $11.7 billion net debt."
     },
     {
-      "headline": "Buy 3 Large-Cap Non-Tech Laggards of 2026 Likely to Rebound in 2027",
+      "headline": "Veeva Systems Stock Up Nearly 19% YTD: Can Its Growth Story Continue?",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=fddc93a6b30a55fc45854165c5e2f33d862090a7458a677210be732bc2e73245",
-      "datetime": 1797510720,
-      "summary": "ISRG, EXPE and STE are three beaten-down large-cap non-tech stocks offering strong earnings prospects and potential upside heading into 2027."
+      "url": "https://finnhub.io/api/news?id=5070b609ddd1b750178f472393616e8da646ed2ba752d56630961e4caffca559",
+      "datetime": 1797605880,
+      "summary": "VEEV's Q3 growth and AI momentum support its outlook, while monetization and product maturity remain key tests."
     }
   ],
   "filings": [
@@ -82,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-17",
+  "data_asof": "2026-12-22",
   "price": {
-    "last": 410.22,
-    "open": 408.2,
-    "prev_close": 407.17,
-    "move_day_pct": 0.75,
-    "move_open_close_pct": 0.49,
-    "move_week_pct": 3.69
+    "last": 431.72,
+    "open": 433.49,
+    "prev_close": 429.9,
+    "move_day_pct": 0.42,
+    "move_open_close_pct": -0.41,
+    "move_week_pct": 7.45
   },
   "indicators": {
     "rsi14": {
-      "value": 45.7,
+      "value": 56.0,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -6.658,
-      "signal": -5.766,
-      "hist": -0.893,
-      "hist_prev": -1.508,
-      "read": "Bearish \u2014 MACD below signal"
+      "macd": -2.279,
+      "signal": -4.759,
+      "hist": 2.48,
+      "hist_prev": 1.492,
+      "read": "Bullish \u2014 MACD above signal, momentum building"
     },
     "bollinger_pctb": {
-      "upper": 436.42,
-      "lower": 393.95,
-      "mid": 415.19,
-      "pctb": 0.383,
-      "read": "Mid-band \u2014 no extreme"
+      "upper": 439.3,
+      "lower": 396.73,
+      "mid": 418.02,
+      "pctb": 0.822,
+      "read": "Near the upper band"
     },
     "pct_from_52w_low": {
-      "value": 23.55,
-      "read": "24% above its 52-week low"
+      "value": 30.03,
+      "read": "30% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -30.81,
-      "read": "31% below its 52-week high"
+      "value": -27.18,
+      "read": "27% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 420.51,
-      "pct": -2.45,
-      "read": "2% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 419.51,
+      "pct": 2.91,
+      "read": "3% above its 200-day average \u2014 long-term uptrend"
     },
     "atr14": {
-      "value": 13.62,
-      "pct_of_price": 3.32,
+      "value": 13.36,
+      "pct_of_price": 3.09,
       "read": "Elevated volatility"
     },
     "rel_volume": {
-      "value": 1.08,
+      "value": 0.86,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 54.2,
+      "value": 71.6,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 332.02,
   "high_52w": 592.85,
-  "ma50": 429.99,
-  "ma200": 420.51
+  "ma50": 430.23,
+  "ma200": 419.51
 }

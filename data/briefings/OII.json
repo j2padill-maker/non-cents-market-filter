@@ -2,7 +2,7 @@
   "ticker": "OII",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-17T16:51:34.278922-08:00",
+  "generated_at": "2026-12-22T16:57:15.541695-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,18 +17,11 @@
   ],
   "news": [
     {
-      "headline": "Expro's $3.5 Billion Subsea Deal Would Give Baker Hughes A 47% Stake",
+      "headline": "Oceaneering International: Best Time To Buy Straw Hats Is In Winter",
       "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=4da96faaedc3259e3abacbae54c3c1c5dc91595f1575cdc8478d75baecde7f4b",
-      "datetime": 1797340649,
-      "summary": "Expro's $3.5 billion SSPS deal would add 1,000-plus subsea trees, but financing costs and dilution pose risks; Baker Hughes would take a 47% stake."
-    },
-    {
-      "headline": "Oceaneering International (OII) Exited Following Q2 Earnings Beat and Stock Appreciation",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=f95e84afb2f3b6047c9ea8c54378d17ca7317600d5ad348bbf92d010ec899396",
-      "datetime": 1797263306,
-      "summary": "Aristotle Capital Boston, LLC, an investment advisor, released its \u201cSmall Cap Equity Strategy\u201d investor letter for the third quarter of 2026. The letter can be downloaded here. During the quarter, U.S. small-cap equities retreated, with the Russell 2000 Index declining 7.23%, as rising Treasury yields, inflation concerns, and renewed enthusiasm for mega-cap technology weighed on [\u2026]"
+      "url": "https://finnhub.io/api/news?id=e3014348af713db40b216e944cb66558fc946d84c56de2c8dcc1c648e488911a",
+      "datetime": 1797847837,
+      "summary": "The bull case for Oceaneering: cyclical profits and losses create chances to buy Treasury stock at depressed prices, an unused strategy."
     }
   ],
   "filings": [
@@ -54,63 +47,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-17",
+  "data_asof": "2026-12-22",
   "price": {
-    "last": 32.11,
-    "open": 32.74,
-    "prev_close": 32.13,
-    "move_day_pct": -0.06,
-    "move_open_close_pct": -1.92,
-    "move_week_pct": -3.95
+    "last": 33.36,
+    "open": 33.41,
+    "prev_close": 33.41,
+    "move_day_pct": -0.15,
+    "move_open_close_pct": -0.15,
+    "move_week_pct": 6.96
   },
   "indicators": {
     "rsi14": {
-      "value": 38.4,
-      "read": "Oversold"
+      "value": 45.9,
+      "read": "Neutral"
     },
     "macd": {
-      "macd": -1.272,
-      "signal": -1.286,
-      "hist": 0.015,
-      "hist_prev": 0.001,
+      "macd": -0.965,
+      "signal": -1.179,
+      "hist": 0.214,
+      "hist_prev": 0.155,
       "read": "Bullish \u2014 MACD above signal, momentum building"
     },
     "bollinger_pctb": {
-      "upper": 35.96,
-      "lower": 30.71,
-      "mid": 33.34,
-      "pctb": 0.266,
+      "upper": 35.94,
+      "lower": 30.91,
+      "mid": 33.42,
+      "pctb": 0.487,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 37.75,
-      "read": "38% above its 52-week low"
+      "value": 38.83,
+      "read": "39% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -40.66,
-      "read": "41% below its 52-week high"
+      "value": -38.35,
+      "read": "38% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 40.62,
-      "pct": -20.95,
-      "read": "21% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 40.59,
+      "pct": -17.81,
+      "read": "18% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 1.35,
-      "pct_of_price": 4.2,
-      "read": "High daily volatility"
+      "value": 1.28,
+      "pct_of_price": 3.83,
+      "read": "Elevated volatility"
     },
     "rel_volume": {
-      "value": 1.33,
-      "read": "Above-average volume"
+      "value": 1.02,
+      "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 56.4,
+      "value": 52.8,
       "read": "Neutral money flow"
     }
   },
-  "low_52w": 23.31,
+  "low_52w": 24.03,
   "high_52w": 54.11,
-  "ma50": 36.98,
-  "ma200": 40.62
+  "ma50": 36.29,
+  "ma200": 40.59
 }

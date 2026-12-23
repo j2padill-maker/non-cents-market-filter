@@ -2,7 +2,7 @@
   "ticker": "BOTZ",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-17T16:51:33.395301-08:00",
+  "generated_at": "2026-12-22T16:57:14.241888-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,109 +17,109 @@
   ],
   "news": [
     {
-      "headline": "Equity Market Outlook Q1 2027",
+      "headline": "The Biggest Investment Themes Of 2026 And What Comes Next In 2027",
       "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=a5a06ef8e5c2418f11b4a2eb7ec58d91f7ae9f676ad3032dac3e7c7f4990d8ad",
-      "datetime": 1797505200,
-      "summary": "AI is moving fast, and that means the investment opportunities within the theme are constantly evolving as well."
+      "url": "https://finnhub.io/api/news?id=e5db848375ae835fc8fffcfcd2b4977313203aed3aa21da2e1b2077cbe7fd7e8",
+      "datetime": 1797957600,
+      "summary": "Artificial intelligence continued to dominate the investment conversation, but as the year progressed, we saw that story become much bigger."
     },
     {
-      "headline": "Anthropic Stock Could End Winning Streak After Clearing a Big Hurdle",
+      "headline": "EXCLUSIVE: As the Chinese Robot Invasion Looms, This CEO Sees a Bigger Opportunity in Software",
+      "source": "Benzinga",
+      "url": "https://finnhub.io/api/news?id=6b03e83f978556e69e01417f3a62b723f4a984802b2c96c3b1543aa5898cc9b6",
+      "datetime": 1797859069,
+      "summary": "MBody AI CEO John Fowler explains why cheaper Chinese robots could create a bigger opportunity for robotics software and fleet management."
+    },
+    {
+      "headline": "EXCLUSIVE: Robot-as-a-Service Could Be a $4 Billion Market by 2030. This CEO Sees a $100 Billion Future",
+      "source": "Benzinga",
+      "url": "https://finnhub.io/api/news?id=86bc80ca20b567f4abbdf4cb95d34cf508c7e6294e47c371e309dfddcb8ce4f9",
+      "datetime": 1797856001,
+      "summary": "MBody AI CEO sees a $100 billion physical AI opportunity as businesses shift from buying robots to subscribing to autonomous workforces."
+    },
+    {
+      "headline": "How To Think About The Robotics Market",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=c02b50491cc0bb23b285f059e99446f1ddfa84cae0aa654f2e66bd1169fd2823",
+      "datetime": 1797845400,
+      "summary": "The robotics industry is at a key inflection point. Many people have little idea what is happening or how big this market could become."
+    },
+    {
+      "headline": "The Zacks Analyst Blog Highlights BOTZ, ROBO, KOID, ROBT, BOTT and XLK",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=d66eeaa320c802acf6749f974a51547952efd03b80b1c014c444b022a95ff264",
-      "datetime": 1797441960,
-      "summary": "Anthropic stock is on pace to snap a three-day winning streak."
+      "url": "https://finnhub.io/api/news?id=31ab26c17805b205d17fdb8b11f12e5e2417b3c5b712d016a72d7752aff09a9d",
+      "datetime": 1797843360,
+      "summary": "Robotics ETFs BOTZ, ROBO, KOID, ROBT and BOTT could benefit from rising humanoid robot adoption, government support and expanding AI-driven automation in 2027."
     },
     {
-      "headline": "Which ETFs Give You ABB Without All Of Its Industrial Risk?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=754021250262a53b3e22c8f3b00ada3d6495a29b1a2c77ce7261c29384532c2d",
-      "datetime": 1797426670,
-      "summary": "You carry ABB\u2019s own business swings directly when you hold the stock by itself. Simply Wall St points out that long periods of weak demand in areas like car making, residential building in China and heavy industries such as pulp and paper could leave ABB with flat or bumpy revenue and more volatile earnings. Owning ABB inside a broader fund spreads that kind of company specific hit across many hol"
-    },
-    {
-      "headline": "Different Bubble, Same Results",
+      "headline": "High Yields, High Quality: Positioning For 2027",
       "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=d3203bfbd1a8afb653ed031d3b1e2bb3eae6e3d7c4123eb167ccca379ca6b827",
-      "datetime": 1797391200,
-      "summary": "The current bubble is, in most aspects, considerably more extreme than the previous five such unsustainable peaks."
-    },
-    {
-      "headline": "Oracle's Order Book Dipped On A Commerce Rule, And Customers Refilled The Hole In Weeks",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=f451fcad245229633dc46f60926ad865b94c96bd229e91d0225a7e9af5cf943b",
-      "datetime": 1797332700,
-      "summary": ""
-    },
-    {
-      "headline": "The Next Phase Of The AI Revolution",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=735e9079a1f135525ade9d59c5fcd75e9aad31b77b487f3f52595cdd4ee6c811",
-      "datetime": 1797264600,
-      "summary": "AI\u00e2\u0080\u0099s transformative potential remains enormous, but with markets already pricing in much of the buildout, the focus is shifting to economic value creation."
+      "url": "https://finnhub.io/api/news?id=b3f1217cabbce1ddea3afa9bd43bdb1257bddac1b1d0f6419a5f0749b96f3e63",
+      "datetime": 1797655500,
+      "summary": "With yields near 25-year highs, bonds can offer meaningful income and cushion, and they could benefit if growth slows."
     }
   ],
   "filings": [],
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-17",
+  "data_asof": "2026-12-22",
   "price": {
-    "last": 30.96,
-    "open": 30.5,
-    "prev_close": 29.8,
-    "move_day_pct": 3.89,
-    "move_open_close_pct": 1.51,
-    "move_week_pct": 6.14
+    "last": 31.31,
+    "open": 31.28,
+    "prev_close": 31.62,
+    "move_day_pct": -0.98,
+    "move_open_close_pct": 0.1,
+    "move_week_pct": 6.71
   },
   "indicators": {
     "rsi14": {
-      "value": 53.0,
+      "value": 54.6,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -0.417,
-      "signal": -0.554,
-      "hist": 0.137,
-      "hist_prev": 0.046,
+      "macd": -0.087,
+      "signal": -0.368,
+      "hist": 0.28,
+      "hist_prev": 0.267,
       "read": "Bullish \u2014 MACD above signal, momentum building"
     },
     "bollinger_pctb": {
-      "upper": 31.87,
-      "lower": 28.0,
-      "mid": 29.94,
-      "pctb": 0.765,
+      "upper": 31.98,
+      "lower": 28.71,
+      "mid": 30.35,
+      "pctb": 0.794,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 13.24,
+      "value": 14.52,
       "read": "Just off its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -25.59,
-      "read": "26% below its 52-week high"
+      "value": -24.75,
+      "read": "25% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 35.34,
-      "pct": -12.39,
-      "read": "12% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 35.27,
+      "pct": -11.23,
+      "read": "11% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 0.8,
-      "pct_of_price": 2.58,
+      "value": 0.75,
+      "pct_of_price": 2.39,
       "read": "Elevated volatility"
     },
     "rel_volume": {
-      "value": 0.9,
+      "value": 0.84,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 72.1,
+      "value": 71.7,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 27.34,
   "high_52w": 41.61,
-  "ma50": 31.59,
-  "ma200": 35.34
+  "ma50": 31.36,
+  "ma200": 35.27
 }

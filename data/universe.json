@@ -1,5 +1,5 @@
 {
- "built": "2026-11-20T19:00:19.838742-08:00",
+ "built": "2026-12-22T16:06:04.476186-08:00",
  "counts": {
   "sp500": 503,
   "nasdaq100": 0,
@@ -113,14 +113,6 @@
   {
    "ticker": "AEP",
    "name": "American Electric Power",
-   "sector": "Utilities",
-   "indexes": [
-    "S&P 500"
-   ]
-  },
-  {
-   "ticker": "AES",
-   "name": "AES Corporation",
    "sector": "Utilities",
    "indexes": [
     "S&P 500"
@@ -3127,6 +3119,14 @@
    ]
   },
   {
+   "ticker": "RKT",
+   "name": "Rocket Companies",
+   "sector": "Financials",
+   "indexes": [
+    "S&P 500"
+   ]
+  },
+  {
    "ticker": "RL",
    "name": "Ralph Lauren Corporation",
    "sector": "Consumer Discretionary",
@@ -3258,6 +3258,14 @@
    "ticker": "SMCI",
    "name": "Supermicro",
    "sector": "Information Technology",
+   "indexes": [
+    "S&P 500"
+   ]
+  },
+  {
+   "ticker": "SN",
+   "name": "SharkNinja",
+   "sector": "Consumer Discretionary",
    "indexes": [
     "S&P 500"
    ]
@@ -3434,14 +3442,6 @@
    "ticker": "TDY",
    "name": "Teledyne Technologies",
    "sector": "Information Technology",
-   "indexes": [
-    "S&P 500"
-   ]
-  },
-  {
-   "ticker": "TECH",
-   "name": "Bio-Techne",
-   "sector": "Health Care",
    "indexes": [
     "S&P 500"
    ]

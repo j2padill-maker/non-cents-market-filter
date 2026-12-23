@@ -2,7 +2,7 @@
   "ticker": "TOELF",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-17T16:51:23.162399-08:00",
+  "generated_at": "2026-12-22T16:56:58.744379-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,6 +17,34 @@
   ],
   "news": [
     {
+      "headline": "Chip Export Bill: The Market Is Wrong To Sell All Chip Stocks Equally",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=bd524f9889d7a18bc76467577e8a154e4277eef6cc3732e2357cf6f8298f0261",
+      "datetime": 1797944456,
+      "summary": "Chip export bill risks vary: equipment makers get roughly 25%-35% of revenue from China; Nvidia's $130B Q4 guidance assumes no China sales."
+    },
+    {
+      "headline": "Asia semiconductor stocks slide on fresh U.S. curbs targeting chip exports",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=1a0d6819c5ac159c1ecefb47b657869c41c905b59123d18011cfcc45f8c28897",
+      "datetime": 1797911704,
+      "summary": "Investing.com-- Asian semiconductor stocks fell on Tuesday after the U.S. House of Representatives unanimously approved sweeping legislation to tighten restrictions on chip exports to China, reviving concerns over technology trade tensions and the outlook for the artificial intelligence sector."
+    },
+    {
+      "headline": "Congress Passes Bills to Curb China's Access to AI Chips",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=cdeeef7eed9761ed7a42652a6014916e8de66b76668751e875cafe4520c4bb54",
+      "datetime": 1797891668,
+      "summary": "Congress passed legislation to restrict China's access to artificial intelligence chips and advanced chipmaking equipment, which will be sent to President Donald Trump to be signed into law.  The measure is made up of three bills. Bloomberg's Mike Shepard reports."
+    },
+    {
+      "headline": "Tokyo Electron Stocks Rise 5.88% as U.S. Fab Plans Brighten Equipment Demand",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=bf52fbc6215ab8cd77df6331a2deb0e6c2b353a3f6b98e29dba50e72b4b91062",
+      "datetime": 1797530190,
+      "summary": "The chip-tool maker gained as TSMC and Samsung outlined new Texas fabs, supporting its call for $210 billion-plus in 2027 fab spending."
+    },
+    {
       "headline": "Asian shares advance, led by tech stocks after Wall Street rallies to its best day in weeks",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=b4c24c967135023398337c473b2919f5b0775cc231b8b6cc1bfb8a6a320b95cb",
@@ -29,97 +57,69 @@
       "url": "https://finnhub.io/api/news?id=4fae468c00c7eaf020934c795f77b9f58125fec2723df544cd806ea6fac4edc2",
       "datetime": 1797447688,
       "summary": "The Arm owner and OpenAI investor led Japanese gainers while the Nikkei 225 closed 0.3% lower."
-    },
-    {
-      "headline": "Asian stocks are mixed after losses in major technology stocks deepen on Wall St",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=a2a02c741043b3a04fdd8b63f7d424e6b13d26dd2dff9423ee641881f586d172",
-      "datetime": 1797395280,
-      "summary": "HONG KONG (AP) \u2014 Asian shares were mixed Wednesday after losses in major technology stocks deepened on Wall Street. futures edged lower and oil prices moved higher."
-    },
-    {
-      "headline": "Semiconductor Grade Single Crystal Furnace Market Report 2026-2032: AI-Enabled Process Control Reshapes Crystal Growth, Profiling PVA TePla, Applied Materials, Tokyo Electron & 9 Other Key Players",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=8e0b42eeeb6368c4f03b3e26ea749d63d5b1eafc3e70dec60833ae6c654e5327",
-      "datetime": 1797344220,
-      "summary": "Furnace buyers are prioritizing thermal uniformity, contamination control and predictive maintenance as wafer capacity and compound-semiconductor production expand.Dublin, Dec. 15, 2026 (GLOBE NEWSWIRE) -- \"Semiconductor Grade Single Crystal Furnace Market - Global Forecast 2026-2032\" has been added to ResearchAndMarkets.com's offering. This market research report examines the semiconductor-grade "
-    },
-    {
-      "headline": "Temporary Wafer Bonding and Debonding System Market Forecast to Grow from $1.26 Billion (2026) to $2.11 Billion by 2032, Profiling EV Group, SUSS MicroTec, Tokyo Electron & 20 Other Key Players",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=3b50f3a9d76cffd2cf27bde13d47ba38207be8661147532fef76cf61e6f070a8",
-      "datetime": 1797343920,
-      "summary": "Wafer thinning, 3D integration and heterogeneous packaging are raising demand for systems that bond and separate thin wafers without damage or contamination.Dublin, Dec. 15, 2026 (GLOBE NEWSWIRE) -- \"Temporary Wafer Bonding And Debonding System Market - Global Forecast 2026-2032\" has been added to ResearchAndMarkets.com's offering. The Temporary Wafer Bonding and Debonding System Market research r"
-    },
-    {
-      "headline": "Wall Street split on ASM: UBS downgrades to Neutral, BofA names it a top pick",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=b2b3004c07de1633f6c534bba28c6e6d39b9fa8b7670f680a4cdc491018c77f4",
-      "datetime": 1797332705,
-      "summary": "Investing.com -- UBS downgraded ASM International to Neutral from Buy on Tuesday, while Bank of America reiterated its Buy rating and named the chip equipment maker its top pick in semiconductor capital equipment."
     }
   ],
   "filings": [],
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-17",
+  "data_asof": "2026-12-21",
   "price": {
-    "last": 54.05,
-    "open": 54.05,
-    "prev_close": 51.34,
-    "move_day_pct": 5.28,
-    "move_open_close_pct": 0.0,
-    "move_week_pct": 14.27
+    "last": 52.08,
+    "open": 51.58,
+    "prev_close": 53.65,
+    "move_day_pct": -2.93,
+    "move_open_close_pct": 0.97,
+    "move_week_pct": 8.7
   },
   "indicators": {
     "rsi14": {
-      "value": 50.8,
+      "value": 47.7,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -2.042,
-      "signal": -2.434,
-      "hist": 0.393,
-      "hist_prev": 0.048,
-      "read": "Bullish \u2014 MACD above signal, momentum building"
+      "macd": -1.514,
+      "signal": -2.121,
+      "hist": 0.606,
+      "hist_prev": 0.608,
+      "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 57.74,
-      "lower": 45.96,
-      "mid": 51.85,
-      "pctb": 0.686,
+      "upper": 57.79,
+      "lower": 46.38,
+      "mid": 52.09,
+      "pctb": 0.499,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 43.59,
-      "read": "44% above its 52-week low"
+      "value": 37.06,
+      "read": "37% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -43.59,
-      "read": "44% below its 52-week high"
+      "value": -45.65,
+      "read": "46% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 64.32,
-      "pct": -15.97,
-      "read": "16% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 64.36,
+      "pct": -19.08,
+      "read": "19% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 3.25,
+      "value": 3.13,
       "pct_of_price": 6.02,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.01,
-      "read": "Light \u2014 quiet trading"
+      "value": 1.11,
+      "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 47.2,
+      "value": 34.6,
       "read": "Neutral money flow"
     }
   },
-  "low_52w": 37.64,
+  "low_52w": 38.0,
   "high_52w": 95.82,
-  "ma50": 58.11,
-  "ma200": 64.32
+  "ma50": 57.12,
+  "ma200": 64.36
 }

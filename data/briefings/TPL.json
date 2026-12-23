@@ -2,7 +2,7 @@
   "ticker": "TPL",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-17T16:51:39.004420-08:00",
+  "generated_at": "2026-12-22T16:57:22.869887-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,49 +17,48 @@
   ],
   "news": [
     {
-      "headline": "Benzinga'a M&A Chatter for Tuesday August 21, 2012",
-      "source": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=479369c880007157712e7d0d63b19d019d402da3825c752efbe1534a5b950a00",
-      "datetime": 1797342168,
+      "headline": "Texas Pacific Land Corporation Announces Passing of Board Member General Donald G. Cook on December 17, 2026",
+      "source": "Fintel",
+      "url": "https://finnhub.io/api/news?id=713779d7d6cad097b282c4fe92250c1065c02886cb756ea84a87a24993838910",
+      "datetime": 1797983338,
       "summary": ""
     },
     {
-      "headline": "Texas Pacific Land: The Price Is Now Worth It",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=9754289e152844afbc20b48cab86da47415b98e89db0b36f5f4f44d8373ed8cf",
-      "datetime": 1797334063,
-      "summary": "I upgrade Texas Pacific Land (TPL) to Buy: the drawdown leaves shares at 31.02 times earnings and a 3.2% free cash flow yield."
-    },
-    {
-      "headline": "Texas Pacific Land (TPL) Positions Land, Water, and Energy Assets to Power Texas Data Center Buildout",
+      "headline": "TPL Announces the Passing of General Donald G. Cook",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=7727677f1cca40a40e71dd3a608529365af8e0b5ac27083c2e9a06812560bb55",
-      "datetime": 1797265324,
-      "summary": "Tran Capital Management\u2019s Q3 2026 investor update reveals a 3.7% net return for its Multi Cap Growth Strategy, raising the year-to-date return to 14.6%. The letter can be downloaded here. This performance occurred amidst a volatile market, with the S&P 500 and Bloomberg U.S. Mid Cap Index seeing fluctuations. The firm remains optimistic about the [\u2026]"
+      "url": "https://finnhub.io/api/news?id=ef9c76316c6db5c47053123fec19a1c4538db3feab616f0ef30441e3b01e7273",
+      "datetime": 1797973500,
+      "summary": "DALLAS, December 22, 2026--TPL ANNOUNCES THE PASSING OF GENERAL DONALD G. COOK"
     },
     {
-      "headline": "65 Dividend Contenders Ranked By Quality Scores (December 2026)",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=c402602fab397d8a36bb809e43b10176601762be5497fc8794839c72d09061fe",
-      "datetime": 1797154200,
-      "summary": "The bull case for 65 Dividend Contenders: 63 rank investment grade, while 37 trade more than 3% below consensus fair value."
-    },
-    {
-      "headline": "Dividend Champion, Contender, And Challenger Highlights: Week Of December 13",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=b3e563a2967f329f6bfd7e6a7b32e2a0b245566c39dbb94e01f2c6abe2f74de7",
-      "datetime": 1797011772,
-      "summary": "Weekly dividend roundup for Dividend Champions, Contenders and Challengers covers dividend changes, upcoming ex-dividend dates and pay dates for December..."
-    },
-    {
-      "headline": "He Collects $96,000 a Year From Permian Basin Oil Royalties at 63 While Drawing Social Security. As a Paycheck, That Would Wipe Out All $32,400 of His Checks; as Passive Mineral Income, It Costs $0",
+      "headline": "Sector Update: Energy Stocks Higher Friday Afternoon",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=68495506a700cbf338c5e0202c022862b6239464827e85c8c77361b9dcaf24d1",
-      "datetime": 1796997851,
-      "summary": "A West Texas landowner draws Social Security while oil royalties pour in, and one distinction in how he owns his minerals could keep or kill every benefit check. Even so, the IRS has its own plans for his money."
+      "url": "https://finnhub.io/api/news?id=6f0c481d9f29dc477ae6b31e158417decd650ae29934617129aba6b5a4b790b9",
+      "datetime": 1797619955,
+      "summary": "Energy stocks gained Friday afternoon, with the NYSE Energy Sector Index rising 2% and the State Str"
+    },
+    {
+      "headline": "Texas Pacific Water Resources LLC Receives Draft Texas Pollutant Discharge Elimination System Permit",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=1828b30f5f084c9cf527104f4dd93942a778d0ac4cd2a9b5e0e0a20c11609992",
+      "datetime": 1797613920,
+      "summary": "DALLAS, December 18, 2026--Texas Pacific Water Resources LLC Receives Draft Texas Pollutant Discharge Elimination System Permit"
+    },
+    {
+      "headline": "INFL: An Inflation ETF Worth Owning Even If Inflation Cools",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=95cac155cf13f7228c480febea23abe61474fb3d97f16660e2a494141827029c",
+      "datetime": 1797592009,
+      "summary": "The bull case for INFL: it returned 8.58% annualized in real terms over five years through September 2026; it lagged inflation in 2022-23."
     }
   ],
   "filings": [
+    {
+      "form": "8-K",
+      "title": "Material event (8-K)",
+      "date": "2026-12-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1811074/000110465926140095/tm2632508d1_8k.htm"
+    },
     {
       "form": "8-K",
       "title": "Material event (8-K)",
@@ -71,74 +70,68 @@
       "title": "Quarterly report (10-Q)",
       "date": "2026-11-04",
       "url": "https://www.sec.gov/Archives/edgar/data/1811074/000181107426000077/tpl-20260930.htm"
-    },
-    {
-      "form": "8-K",
-      "title": "Material event (8-K)",
-      "date": "2026-11-04",
-      "url": "https://www.sec.gov/Archives/edgar/data/1811074/000181107426000075/tpl-20261104.htm"
     }
   ],
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-17",
+  "data_asof": "2026-12-22",
   "price": {
-    "last": 274.58,
-    "open": 265.62,
-    "prev_close": 260.48,
-    "move_day_pct": 5.41,
-    "move_open_close_pct": 3.37,
-    "move_week_pct": 2.54
+    "last": 276.49,
+    "open": 277.9,
+    "prev_close": 276.13,
+    "move_day_pct": 0.13,
+    "move_open_close_pct": -0.51,
+    "move_week_pct": 7.75
   },
   "indicators": {
     "rsi14": {
-      "value": 49.0,
+      "value": 50.2,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -8.344,
-      "signal": -10.26,
-      "hist": 1.916,
-      "hist_prev": 0.982,
+      "macd": -5.075,
+      "signal": -8.174,
+      "hist": 3.098,
+      "hist_prev": 2.854,
       "read": "Bullish \u2014 MACD above signal, momentum building"
     },
     "bollinger_pctb": {
-      "upper": 283.09,
-      "lower": 250.92,
-      "mid": 267.01,
-      "pctb": 0.735,
+      "upper": 284.22,
+      "lower": 252.21,
+      "mid": 268.21,
+      "pctb": 0.759,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 9.47,
+      "value": 10.23,
       "read": "Just off its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -48.86,
-      "read": "49% below its 52-week high"
+      "value": -48.5,
+      "read": "48% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 378.0,
-      "pct": -27.36,
-      "read": "27% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 374.22,
+      "pct": -26.12,
+      "read": "26% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 13.03,
-      "pct_of_price": 4.75,
+      "value": 12.15,
+      "pct_of_price": 4.39,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 1.27,
+      "value": 0.97,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 49.6,
+      "value": 48.5,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 250.84,
   "high_52w": 536.9,
-  "ma50": 298.99,
-  "ma200": 378.0
+  "ma50": 293.87,
+  "ma200": 374.22
 }
