@@ -2,7 +2,7 @@
   "ticker": "SYM",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-22T16:57:10.206995-08:00",
+  "generated_at": "2026-12-28T13:35:34.554436-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,46 +17,46 @@
   ],
   "news": [
     {
+      "headline": "Amazon Is \u201cOne of the Most Underappreciated Robotics Plays.\u201d Goldman\u2019s Cost Math Says Retail Margins Have Room to Run",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=7bca204201e439faeedc160f3ae8caa59a21af0b68dab389ca210d02436781dc",
+      "datetime": 1798374547,
+      "summary": "Key TakeawaysGoldman Sachs estimates automation could cut Amazon\u2019s cost to serve each unit from about $6. 38 today to about $5."
+    },
+    {
+      "headline": "Masayoshi Son\u2019s $25 Trillion AI Bet: 2 Nasdaq Stocks in His Robotics Portfolio",
+      "source": "Benzinga",
+      "url": "https://finnhub.io/api/news?id=2ecf819c540e9fe024b5cf1b8dac9c73a023212ee06e084d45b2420809aa9df6",
+      "datetime": 1798113930,
+      "summary": "Masayoshi Son sees $25 trillion in AI profits by 2040. Here&#39;s a look at two Nasdaq-listed robotics companies in SoftBank&#39;s portfolio."
+    },
+    {
+      "headline": "SYMBOTIC INC (SYM) Down 9% Since Last Earnings Report: Can It Rebound?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=c43dc60375d344c1ac2ec4603102f37927f55b6d59d7b0a2f018d4f4d3fa45c5",
+      "datetime": 1798039803,
+      "summary": "SYMBOTIC INC (SYM) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues."
+    },
+    {
+      "headline": "Symbotic Inc. (SYM) Falls More Steeply Than Broader Market: What Investors Need to Know",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=6088bad05f17fc03232dc4a741c872f5a82be1ca27cd28285f833a496d81690d",
+      "datetime": 1797976805,
+      "summary": "In the most recent trading session, Symbotic Inc. (SYM) closed at $34.04, indicating a -1.1% shift from the previous trading day."
+    },
+    {
+      "headline": "1 New Under-the-Radar Humanoid Robot Stock Just Blew Past Wall Street\u2019s Price Targets",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=ba5192957c8cb28875760f84bff38a8b046df61d41b5fe39898f81270d2d08a3",
+      "datetime": 1797961414,
+      "summary": "Agility Robotics shot past every analyst target in just three sessions, yet its Digit robots barely register on the income statement. Behind the rally sit conditional orders, a looming lockup, and insiders already selling into the surge."
+    },
+    {
       "headline": "Symbotic Stock Has Tumbled\u2014Why Is a Director Buying $3.2 Million in Shares?",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=1cf4c088c9d98e8148994f7fcd04a129d1107cbb400826a7e2c9f22766f53a23",
       "datetime": 1797870600,
       "summary": "Symbotic director Stephen Pagliuca bought $3.2 million in shares as institutional inflows top $812 million, even amid SoftBank selling and insider sales, while revenue and margins improve."
-    },
-    {
-      "headline": "3 US Automation Stocks Built for a Slower Labor Force",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=d97996ff3aa60f90a3f0577408eed6a74b4af74a3347d66acccd8cd9f8d9ad59",
-      "datetime": 1797689380,
-      "summary": "A slower growing U.S. population is quietly changing the math for corporate earnings, because fewer workers and weaker migration can cap how far traditional labor driven growth can go. That puts more attention on automation and productivity tools that can help companies do more with fewer people. This article explores three U.S. Automation & Productivity-Enhancing stocks exposed to that demographi"
-    },
-    {
-      "headline": "Is Symbotic's Walmart Exposure a Concern for Investors?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=0f80b058b3ae7bbaaea98b5ad86dda863556f1030a957e56f9a1e4a27af1e32c",
-      "datetime": 1797604560,
-      "summary": "SYM's Walmart ties offer billions in potential backlog, but heavy customer concentration raises questions about sustainable growth."
-    },
-    {
-      "headline": "Symbotic: Walmart's $6 Billion Expansion Is Impressive, But Upside Is Limited",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=e69de9c9f9758fcd0971ff2f4379ddee38ec63223e550cdbad6ef25da3e6454f",
-      "datetime": 1797571314,
-      "summary": "Symbotic's projected FY2028 revenue of $4.65 billion and Walmart's $6 billion commitment are set against Walmart's 87% share of Symbotic's FY2026 revenue."
-    },
-    {
-      "headline": "INGM vs. SYM: Which Stock Is the Better Value Option?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=be02e73b238ac0c8aef26306cda5dbf4ed2fea0deec61ebda864b33f0e882900",
-      "datetime": 1797522003,
-      "summary": "INGM vs. SYM: Which Stock Is the Better Value Option?"
-    },
-    {
-      "headline": "Is Most-Watched Stock Symbotic Inc. (SYM) Worth Betting on Now?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=30d06b9829afb9552c0d52f1c037a8a161452eded892a0c437b192917c928f9c",
-      "datetime": 1797512402,
-      "summary": "Recently, Zacks.com users have been paying close attention to SYMBOTIC INC (SYM). This makes it worthwhile to examine what the stock has in store."
     }
   ],
   "filings": [
@@ -82,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-22",
+  "data_asof": "2026-12-28",
   "price": {
-    "last": 34.03,
-    "open": 34.0,
-    "prev_close": 34.42,
-    "move_day_pct": -1.13,
-    "move_open_close_pct": 0.09,
-    "move_week_pct": 6.54
+    "last": 33.23,
+    "open": 33.34,
+    "prev_close": 34.07,
+    "move_day_pct": -2.47,
+    "move_open_close_pct": -0.33,
+    "move_week_pct": -2.44
   },
   "indicators": {
     "rsi14": {
-      "value": 45.8,
+      "value": 43.6,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -1.174,
-      "signal": -1.097,
-      "hist": -0.076,
-      "hist_prev": -0.188,
-      "read": "Bearish \u2014 MACD below signal"
+      "macd": -1.015,
+      "signal": -1.073,
+      "hist": 0.058,
+      "hist_prev": 0.057,
+      "read": "Bullish \u2014 MACD above signal, momentum building"
     },
     "bollinger_pctb": {
-      "upper": 43.18,
-      "lower": 28.81,
-      "mid": 35.99,
-      "pctb": 0.363,
+      "upper": 42.44,
+      "lower": 28.22,
+      "mid": 35.33,
+      "pctb": 0.352,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 10.74,
+      "value": 8.14,
       "read": "Just off its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -53.53,
-      "read": "54% below its 52-week high"
+      "value": -54.62,
+      "read": "55% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 44.27,
-      "pct": -23.13,
-      "read": "23% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 44.02,
+      "pct": -24.51,
+      "read": "25% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 2.2,
-      "pct_of_price": 6.45,
+      "value": 1.98,
+      "pct_of_price": 5.96,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 1.0,
+      "value": 0.63,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 33.0,
+      "value": 35.5,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 30.73,
   "high_52w": 73.23,
-  "ma50": 36.71,
-  "ma200": 44.27
+  "ma50": 36.36,
+  "ma200": 44.02
 }

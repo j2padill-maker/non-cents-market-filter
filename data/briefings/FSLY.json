@@ -2,7 +2,7 @@
   "ticker": "FSLY",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-22T16:57:21.089900-08:00",
+  "generated_at": "2026-12-28T13:35:44.040841-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,6 +17,13 @@
   ],
   "news": [
     {
+      "headline": "Fastly vs. SentinelOne: Which Cloud Tech Stock Is a Better Buy for 2027?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=2a3be4f0d4f92b381ee23c03f6af938d6ef744b55342a68367aefa365b4b9071",
+      "datetime": 1798044361,
+      "summary": "Fastly posted 22% revenue growth in the 12 months ended Sept. 30, while SentinelOne reported 21% growth over its latest twelve months."
+    },
+    {
       "headline": "Why Aggressive Growth Investors May Want To Consider Fastly",
       "source": "SeekingAlpha",
       "url": "https://finnhub.io/api/news?id=2cbd739e4fd3435d7122ab9a255efe11db9b0fad4505cbb922f45eeb8b90969b",
@@ -29,34 +36,6 @@
       "url": "https://finnhub.io/api/news?id=1857c87ac1576c13770dafc1fb96e2dd1bde37ad7de67ae2d283aff8b4ed1460",
       "datetime": 1797872401,
       "summary": "Two very different tech platforms, one for design and one for cloud security, both posted revenue figures that investors are now weighing closely."
-    },
-    {
-      "headline": "Missed the Cybersecurity Rally? Bank of America Names 7 Stocks to Buy in a 'New Golden Age'",
-      "source": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=4add88f45f27b3493f62831d3984c08349a1ea2c1f54755ba77eb9284e2d6092",
-      "datetime": 1797597966,
-      "summary": "Cybersecurity stocks are having their best year ever. Bank of America rates CrowdStrike, Palo Alto and 5 others Buy as the CIBR ETF tops the S&amp;P 500."
-    },
-    {
-      "headline": "EU Says 'ENISA, the EU CSIRTs Network and Europol note the continued evolution of the cybersecurity threat landscape across the European Union, including the increased number of cyber incidents and vulnerability exploitations, as well as developments in the use of artificial intelligence to support and automate malicious cyber activities.'",
-      "source": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=4e2821dee30933462d85232321a855c0e909db8a2e718da6da68fadb2bab03e9",
-      "datetime": 1797595987,
-      "summary": "https://www.enisa.europa.eu/news/joint-statement-on-the-increased-level-of-cyber-threat-activities-across-the-union"
-    },
-    {
-      "headline": "Is Fastly (FSLY) Priced For Too Much Future Cash Flow?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=0bdeac31ea265d9c686a497c98ab6de5a29ec0a2422363f9698a30f8360da862",
-      "datetime": 1797592123,
-      "summary": "Fastly has been on a powerful run in 2026, and a share price near US$19.86 puts fresh attention on a simple question for investors. Do the company\u2019s current and future cash flows support where the stock trades today, or has sentiment moved faster than the underlying economics of the business. Fastly is up 94.9% year to date, which puts a lot of weight on the idea that its cash generation can event"
-    },
-    {
-      "headline": "AMD, Under Armour downgraded: Wall Street's top analyst calls",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=b54ab9e2524d3ab07e65488e36a4d660947f471af488ed94cd704d5f76f32c24",
-      "datetime": 1797519399,
-      "summary": "AMD, Under Armour downgraded: Wall Street's top analyst calls"
     }
   ],
   "filings": [
@@ -82,63 +61,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-22",
+  "data_asof": "2026-12-28",
   "price": {
-    "last": 20.47,
-    "open": 20.63,
-    "prev_close": 20.71,
-    "move_day_pct": -1.16,
-    "move_open_close_pct": -0.78,
-    "move_week_pct": 8.83
+    "last": 20.32,
+    "open": 19.99,
+    "prev_close": 20.34,
+    "move_day_pct": -0.1,
+    "move_open_close_pct": 1.65,
+    "move_week_pct": -4.02
   },
   "indicators": {
     "rsi14": {
-      "value": 55.8,
+      "value": 54.8,
       "read": "Neutral"
     },
     "macd": {
-      "macd": 0.357,
-      "signal": -0.053,
-      "hist": 0.41,
-      "hist_prev": 0.443,
+      "macd": 0.452,
+      "signal": 0.188,
+      "hist": 0.264,
+      "hist_prev": 0.32,
       "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 21.84,
-      "lower": 15.45,
-      "mid": 18.65,
-      "pctb": 0.786,
+      "upper": 21.75,
+      "lower": 16.88,
+      "mid": 19.32,
+      "pctb": 0.706,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 157.16,
-      "read": "157% above its 52-week low"
+      "value": 155.28,
+      "read": "155% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -38.9,
+      "value": -39.34,
       "read": "39% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 22.23,
-      "pct": -7.92,
+      "ma200": 22.18,
+      "pct": -8.39,
       "read": "8% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 1.47,
-      "pct_of_price": 7.2,
+      "value": 1.32,
+      "pct_of_price": 6.49,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.5,
-      "read": "Light \u2014 quiet trading"
+      "value": 0.56,
+      "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 64.2,
+      "value": 58.7,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 7.96,
   "high_52w": 33.5,
-  "ma50": 19.83,
-  "ma200": 22.23
+  "ma50": 19.51,
+  "ma200": 22.18
 }

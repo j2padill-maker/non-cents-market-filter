@@ -2,7 +2,7 @@
   "ticker": "MDB",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-22T16:56:46.993846-08:00",
+  "generated_at": "2026-12-28T13:34:22.458123-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,46 +17,25 @@
   ],
   "news": [
     {
-      "headline": "Nvidia Shock Has Investors Looking At Okta Datadog And MongoDB Stock",
+      "headline": "How Low Can MongoDB Stock Go From Here?",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=9b108689938e392f942ca47f33041d94945882e096541869a4164e270f488969",
-      "datetime": 1797664266,
-      "summary": "Nvidia\u2019s sharp valuation swing from over US$5b to about US$3.4b has jolted investors into rethinking how concentrated their portfolios are around a single AI powerhouse, and whether that concentration is a risk or a chance to reposition. This kind of shock can reshuffle winners. It can also open entry points that do not linger. This article walks through three stocks exposed to the same AI capex s"
+      "url": "https://finnhub.io/api/news?id=d968042a82b055b872e11fa605ea4c54406c0dbe450684af0b273dc31abd3b18",
+      "datetime": 1798129225,
+      "summary": "If you own MongoDB stock, your shares ended Wednesday about 40% below their highest close of the past year, set in August, in a year when the S&P 500 rose. A market-wide sell-off would come on top of that fall. So how far did MongoDB fall when the whole market turned, and how long did it take to come back."
     },
     {
-      "headline": "3 Software Stocks to Buy for Strong AI Pricing Power Heading Into 2027",
+      "headline": "MongoDB Gains Large Enterprise Customers: Can It Sustain Growth?",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=4e71e4b60c0efbe554e872a828dec7f27ce769efb934dffe2faca31da48c5ada",
-      "datetime": 1797605160,
-      "summary": "AI monetization strategies at Unity, MongoDB and DocuSign could help these software stocks capture more customer spending heading into 2027."
+      "url": "https://finnhub.io/api/news?id=5c72f3c9917a227a5dbe0fb9071e595e7eb15f0c21e9216cfcfe3a8f19d8ead9",
+      "datetime": 1798036380,
+      "summary": "MDB's record additions of seven-figure customers and expanding Atlas adoption strengthen its enterprise growth prospects."
     },
     {
-      "headline": "Citi\u2019s names preferred software picks after AI summit",
+      "headline": "3 Beaten-Down Stocks for 2027 With an Earnings Turnaround to Watch",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=16ced24902287ad32442852669909bd34dafba6e5fee46eb87d5756f46c57928",
-      "datetime": 1797531330,
-      "summary": "Investing.com -- Citi analysts have identified their most preferred software and enterprise AI stocks following conversations at the AI Summit New York. The bank\u2019s note to clients highlights a selective software backdrop, with AI spending shifting toward return on investment, cost optimization, and production-scale economics. Here are Citi\u2019s top picks for enterprise AI diffusion into 2027."
-    },
-    {
-      "headline": "Fortinet shares are trading higher after reporting better-than-expected Q4 financial results and Q1 and FY26 outlook. Also, Rosenblatt raised its price target on the stock from $100 to $105.",
-      "source": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=17adf0d15ec4079a9bb0faf5213b615bec6367c802fd3b9c203d6f8ad2dd2679",
-      "datetime": 1797526241,
-      "summary": ""
-    },
-    {
-      "headline": "Is It Worth Investing in MongoDB (MDB) Based on Wall Street's Bullish Views?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=3e1f8bf368fcd01ebfaf4c6d4b3f45834c7e507ff426cc90a752ca23e9c32e79",
-      "datetime": 1797514204,
-      "summary": "According to the average brokerage recommendation (ABR), one should invest in MongoDB (MDB). It is debatable whether this highly sought-after metric is effective because Wall Street analysts' recommendations tend to be overly optimistic. Would it be worth investing in the stock?"
-    },
-    {
-      "headline": "Is MongoDB's Record Operating Margin Still Improving?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=42781f62b78d2871e3dfff96d5d6ab1c2fc7b9e09eaf0d261ee77f03f5353208",
-      "datetime": 1797509209,
-      "summary": "Today's big story: Is Google\u2019s $1.2 Trillion Off-Balance-Sheet Bill Alarming."
+      "url": "https://finnhub.io/api/news?id=04174c1d372805073904e7911aa1a02bb2b7e8383920379264f3b6869c679700",
+      "datetime": 1798033740,
+      "summary": "Ameresco, MongoDB and Planet Labs have slumped, but higher earnings estimates point to possible 2027 turnarounds."
     }
   ],
   "filings": [
@@ -82,63 +61,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-22",
+  "data_asof": "2026-12-28",
   "price": {
-    "last": 282.55,
-    "open": 272.32,
-    "prev_close": 277.38,
-    "move_day_pct": 1.86,
-    "move_open_close_pct": 3.76,
-    "move_week_pct": 9.15
+    "last": 282.14,
+    "open": 279.3,
+    "prev_close": 282.11,
+    "move_day_pct": 0.01,
+    "move_open_close_pct": 1.02,
+    "move_week_pct": 4.35
   },
   "indicators": {
     "rsi14": {
-      "value": 47.9,
+      "value": 47.7,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -13.507,
-      "signal": -17.459,
-      "hist": 3.952,
-      "hist_prev": 2.861,
+      "macd": -8.956,
+      "signal": -13.875,
+      "hist": 4.919,
+      "hist_prev": 4.853,
       "read": "Bullish \u2014 MACD above signal, momentum building"
     },
     "bollinger_pctb": {
-      "upper": 330.73,
-      "lower": 227.4,
-      "mid": 279.06,
-      "pctb": 0.534,
+      "upper": 317.11,
+      "lower": 231.44,
+      "mid": 274.27,
+      "pctb": 0.592,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 25.05,
+      "value": 24.87,
       "read": "25% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -40.17,
+      "value": -40.26,
       "read": "40% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 328.43,
-      "pct": -13.97,
+      "ma200": 328.65,
+      "pct": -14.15,
       "read": "14% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 15.78,
-      "pct_of_price": 5.58,
+      "value": 13.8,
+      "pct_of_price": 4.89,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.79,
-      "read": "Roughly average volume"
+      "value": 0.42,
+      "read": "Light \u2014 quiet trading"
     },
     "mfi14": {
-      "value": 46.3,
+      "value": 72.3,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 225.95,
   "high_52w": 472.29,
-  "ma50": 317.3,
-  "ma200": 328.43
+  "ma50": 312.31,
+  "ma200": 328.65
 }

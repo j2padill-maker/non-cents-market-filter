@@ -2,7 +2,7 @@
   "ticker": "BOTZ",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-22T16:57:14.241888-08:00",
+  "generated_at": "2026-12-28T13:35:37.236579-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,6 +17,34 @@
   ],
   "news": [
     {
+      "headline": "BOTZ Vs. ROBO: Same Theme, Two Very Different Funds",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=e6eb90760f21aa5fd16e6d8834bba0790ec332baab4057dc57d909b3d530c9b7",
+      "datetime": 1798434734,
+      "summary": ""
+    },
+    {
+      "headline": "2027 Sustainable Investment Trends",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=d3df05648d7bd036f04f3e632394e4e1907d96674a6727334b388d680c80c01f",
+      "datetime": 1798411800,
+      "summary": "Energy security & affordability are reinforcing electrification, renewables and grid investment, while higher yields, pricing pressure & supply chain costs could constrain investor returns."
+    },
+    {
+      "headline": "Solving For 2027: 5 Themes Shaping The Investment Outlook",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=29649226bf09662ec9911dbd075c919b6eb994fbeb62a8ad46927739d615e02a",
+      "datetime": 1798113000,
+      "summary": "Shannon Saccocia, Chief Investment Officer - Wealth, and Maya Bhandari, Co-Chief Investment Officer of Multi-Asset Strategies, discuss the themes driving Neuberger\u00e2\u0080\u0099s Solving for 2027 outlook"
+    },
+    {
+      "headline": "Risks To The U.S. Economic Recovery",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=9f437ff167fc4370b4fd76f4d3cd9206df501cb0a940d7849901d5bfb7d30cd5",
+      "datetime": 1797969900,
+      "summary": "The consensus economic forecast suggests that we will have a continued moderate economic recovery in 2027, rather than a recession or a boom."
+    },
+    {
       "headline": "The Biggest Investment Themes Of 2026 And What Comes Next In 2027",
       "source": "SeekingAlpha",
       "url": "https://finnhub.io/api/news?id=e5db848375ae835fc8fffcfcd2b4977313203aed3aa21da2e1b2077cbe7fd7e8",
@@ -29,97 +57,69 @@
       "url": "https://finnhub.io/api/news?id=6b03e83f978556e69e01417f3a62b723f4a984802b2c96c3b1543aa5898cc9b6",
       "datetime": 1797859069,
       "summary": "MBody AI CEO John Fowler explains why cheaper Chinese robots could create a bigger opportunity for robotics software and fleet management."
-    },
-    {
-      "headline": "EXCLUSIVE: Robot-as-a-Service Could Be a $4 Billion Market by 2030. This CEO Sees a $100 Billion Future",
-      "source": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=86bc80ca20b567f4abbdf4cb95d34cf508c7e6294e47c371e309dfddcb8ce4f9",
-      "datetime": 1797856001,
-      "summary": "MBody AI CEO sees a $100 billion physical AI opportunity as businesses shift from buying robots to subscribing to autonomous workforces."
-    },
-    {
-      "headline": "How To Think About The Robotics Market",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=c02b50491cc0bb23b285f059e99446f1ddfa84cae0aa654f2e66bd1169fd2823",
-      "datetime": 1797845400,
-      "summary": "The robotics industry is at a key inflection point. Many people have little idea what is happening or how big this market could become."
-    },
-    {
-      "headline": "The Zacks Analyst Blog Highlights BOTZ, ROBO, KOID, ROBT, BOTT and XLK",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=31ab26c17805b205d17fdb8b11f12e5e2417b3c5b712d016a72d7752aff09a9d",
-      "datetime": 1797843360,
-      "summary": "Robotics ETFs BOTZ, ROBO, KOID, ROBT and BOTT could benefit from rising humanoid robot adoption, government support and expanding AI-driven automation in 2027."
-    },
-    {
-      "headline": "High Yields, High Quality: Positioning For 2027",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=b3f1217cabbce1ddea3afa9bd43bdb1257bddac1b1d0f6419a5f0749b96f3e63",
-      "datetime": 1797655500,
-      "summary": "With yields near 25-year highs, bonds can offer meaningful income and cushion, and they could benefit if growth slows."
     }
   ],
   "filings": [],
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-22",
+  "data_asof": "2026-12-28",
   "price": {
-    "last": 31.31,
-    "open": 31.28,
-    "prev_close": 31.62,
-    "move_day_pct": -0.98,
-    "move_open_close_pct": 0.1,
-    "move_week_pct": 6.71
+    "last": 31.47,
+    "open": 31.18,
+    "prev_close": 31.89,
+    "move_day_pct": -1.32,
+    "move_open_close_pct": 0.93,
+    "move_week_pct": 1.32
   },
   "indicators": {
     "rsi14": {
-      "value": 54.6,
+      "value": 54.9,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -0.087,
-      "signal": -0.368,
-      "hist": 0.28,
-      "hist_prev": 0.267,
-      "read": "Bullish \u2014 MACD above signal, momentum building"
+      "macd": 0.12,
+      "signal": -0.154,
+      "hist": 0.275,
+      "hist_prev": 0.301,
+      "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 31.98,
-      "lower": 28.71,
-      "mid": 30.35,
-      "pctb": 0.794,
+      "upper": 32.33,
+      "lower": 28.94,
+      "mid": 30.63,
+      "pctb": 0.747,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 14.52,
-      "read": "Just off its 52-week low"
+      "value": 15.11,
+      "read": "15% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -24.75,
-      "read": "25% below its 52-week high"
+      "value": -24.37,
+      "read": "24% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 35.27,
-      "pct": -11.23,
+      "ma200": 35.2,
+      "pct": -10.6,
       "read": "11% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 0.75,
-      "pct_of_price": 2.39,
+      "value": 0.72,
+      "pct_of_price": 2.29,
       "read": "Elevated volatility"
     },
     "rel_volume": {
-      "value": 0.84,
+      "value": 0.65,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 71.7,
+      "value": 68.7,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 27.34,
   "high_52w": 41.61,
-  "ma50": 31.36,
-  "ma200": 35.27
+  "ma50": 31.2,
+  "ma200": 35.2
 }

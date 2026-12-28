@@ -2,7 +2,7 @@
   "ticker": "ISRG",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-22T16:57:08.435453-08:00",
+  "generated_at": "2026-12-28T13:35:33.090440-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,46 +17,46 @@
   ],
   "news": [
     {
-      "headline": "Intuitive Surgical vs. Zimmer Biomet: Which Robotics Stock Wins?",
+      "headline": "Own Boston Scientific For Growth? Plan On Waiting",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=020eb6573dd8dead9645cde5c7cbd9064e37962033d1d660b6c64389b0fe318e",
-      "datetime": 1797942780,
-      "summary": "ISRG's faster growth and recurring revenues give it an edge over ZBH, though the two robotics leaders offer distinct investment cases."
+      "url": "https://finnhub.io/api/news?id=f963bb38467d70a23d5875bbe16dd27deb19c8189a2d2346fce748365bf06283",
+      "datetime": 1798481403,
+      "summary": "Most people who own Boston Scientific bought it as a fast-growing heart-device maker. A year ago management was talking up WATCHMAN, an implant that lowers stroke risk for people with an irregular heartbeat, which grew an \"outstanding\" 35% in the quarter that ended in September 2025. On its October 28, 2026 call, it no longer did. We think the case for the stock now sits with the rest of the compa"
     },
     {
-      "headline": "Robotics Stocks\u2019 Narrow Rebound Faces NVDA Earnings Test and a Quality Check",
-      "source": "ChartMill",
-      "url": "https://finnhub.io/api/news?id=e970a6f4902c4f62d7ad2a2bd176c2e3feb7ce379a78750a089c2395bfaaafcd",
-      "datetime": 1797860170,
-      "summary": "Robotics and automation stocks bounce, but gains are selective. NVDA earnings and quality names like TER, CGNX, ROK and ISRG will test the recovery."
-    },
-    {
-      "headline": "ISRG Invests in AI and Digital Surgery: Can It Boost Revenues?",
+      "headline": "Why Intuitive Surgical Is Choosing Volume Over Price",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=26623e0b2505d146d10b201d40400d53196f64e40e956218996dfbaab3879078",
-      "datetime": 1797858360,
-      "summary": "Intuitive Surgical is investing in AI, visualization and Ion programs to expand its robotic surgery ecosystem. Adoption and regulatory progress will shape its revenue potential."
+      "url": "https://finnhub.io/api/news?id=f25f409303d39555075627604b1c56240fb1bae742715c742f2868a804d4aa12",
+      "datetime": 1798481403,
+      "summary": "You may think of Intuitive Surgical as a robot maker that earns twice, because hospitals buy a da Vinci surgical system and then keep buying the instruments each operation uses. You pay a high price for the stock, about 52 times its earnings over the past year, against about 22 for the S&P 500. Yet on its October call, management made the case for lowering what hospitals pay for some of those inst"
     },
     {
-      "headline": "Morgan Stanley's David Roman: Medtech is beaten down but there's still buying opportunities",
-      "source": "CNBC",
-      "url": "https://finnhub.io/api/news?id=916893f54d378867cd865ce7133d3c6e76d1ab94f7cac35d4401362823eb6854",
-      "datetime": 1797611985,
-      "summary": "David Roman, Morgan Stanley managing director, joins 'Closing Bell Overtime' to talk opportunities to buy healthcare stocks in the current market."
-    },
-    {
-      "headline": "My 2027 Outlook: 6 Stocks I Would Buy As The Market Changes",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=95d10d61372c33b40fac7b8bec4acf30dc8fa125c7c8f0a33e87bcde77627b17",
-      "datetime": 1797606153,
-      "summary": "The bull case for six stocks: AI opportunities, durable cash flows and historical valuation discounts; Stryker has $11.7 billion net debt."
-    },
-    {
-      "headline": "Veeva Systems Stock Up Nearly 19% YTD: Can Its Growth Story Continue?",
+      "headline": "ISRG Faces ASC Competition: Can Its Ecosystem Protect Market Leadership?",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=5070b609ddd1b750178f472393616e8da646ed2ba752d56630961e4caffca559",
-      "datetime": 1797605880,
-      "summary": "VEEV's Q3 growth and AI momentum support its outlook, while monetization and product maturity remain key tests."
+      "url": "https://finnhub.io/api/news?id=de913981b6c8bdd268b16fade813e1c7c99438dcb93a03bdba71b63769f16550",
+      "datetime": 1798463520,
+      "summary": "As modular robots target outpatient surgery, can ISRG defend its ASC leadership through its installed base, lower-cost XiR system and service ecosystem?"
+    },
+    {
+      "headline": "The 3 Best Healthcare Stocks to Buy With $500 Right Now",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=d41e299b4df17880a4a2f3c8741c20501142bb23d62cbb4434f91450f1cdec1c",
+      "datetime": 1798383002,
+      "summary": "These three healthcare companies combine growth and stability for long-term investing."
+    },
+    {
+      "headline": "2 Beaten-Down Healthcare Stocks to Buy for 2027 and Beyond",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=7a08857f4e2c42299c0ff705a653f568b40376e89c9a533bb5878f38168c84a2",
+      "datetime": 1798347902,
+      "summary": "Don\u2019t overlook these companies because of recent obstacles."
+    },
+    {
+      "headline": "A $9.4 Billion Fund Bought These 3 Stocks Last Quarter",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=b56f92d0f36440268c451d3dbb6505383dee1cee2a01646f483178a0fb0f8880",
+      "datetime": 1798263593,
+      "summary": "Key TakeawaysA $9. 4 billion fund opened new positions in Synopsys and Intuitive Surgical in the third quarter and nearly tripled its stake in Stryker."
     }
   ],
   "filings": [
@@ -82,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-22",
+  "data_asof": "2026-12-28",
   "price": {
-    "last": 431.72,
-    "open": 433.49,
-    "prev_close": 429.9,
-    "move_day_pct": 0.42,
-    "move_open_close_pct": -0.41,
-    "move_week_pct": 7.45
+    "last": 436.4,
+    "open": 437.5,
+    "prev_close": 438.28,
+    "move_day_pct": -0.43,
+    "move_open_close_pct": -0.25,
+    "move_week_pct": 4.53
   },
   "indicators": {
     "rsi14": {
-      "value": 56.0,
+      "value": 57.7,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -2.279,
-      "signal": -4.759,
-      "hist": 2.48,
-      "hist_prev": 1.492,
+      "macd": 1.798,
+      "signal": -2.031,
+      "hist": 3.829,
+      "hist_prev": 3.799,
       "read": "Bullish \u2014 MACD above signal, momentum building"
     },
     "bollinger_pctb": {
-      "upper": 439.3,
-      "lower": 396.73,
-      "mid": 418.02,
-      "pctb": 0.822,
+      "upper": 442.7,
+      "lower": 395.22,
+      "mid": 418.96,
+      "pctb": 0.867,
       "read": "Near the upper band"
     },
     "pct_from_52w_low": {
-      "value": 30.03,
-      "read": "30% above its 52-week low"
+      "value": 31.44,
+      "read": "31% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -27.18,
-      "read": "27% below its 52-week high"
+      "value": -26.39,
+      "read": "26% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 419.51,
-      "pct": 2.91,
-      "read": "3% above its 200-day average \u2014 long-term uptrend"
+      "ma200": 418.77,
+      "pct": 4.21,
+      "read": "4% above its 200-day average \u2014 long-term uptrend"
     },
     "atr14": {
-      "value": 13.36,
-      "pct_of_price": 3.09,
+      "value": 11.64,
+      "pct_of_price": 2.67,
       "read": "Elevated volatility"
     },
     "rel_volume": {
-      "value": 0.86,
-      "read": "Roughly average volume"
+      "value": 0.5,
+      "read": "Light \u2014 quiet trading"
     },
     "mfi14": {
-      "value": 71.6,
+      "value": 77.3,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 332.02,
   "high_52w": 592.85,
-  "ma50": 430.23,
-  "ma200": 419.51
+  "ma50": 431.04,
+  "ma200": 418.77
 }

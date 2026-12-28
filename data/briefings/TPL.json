@@ -2,7 +2,7 @@
   "ticker": "TPL",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-22T16:57:22.869887-08:00",
+  "generated_at": "2026-12-28T13:35:45.285682-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,6 +17,34 @@
   ],
   "news": [
     {
+      "headline": "Strength Seen in XPLR Infrastructure (XIFR): Can Its 95.6% Jump Turn into More Strength?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=3447860647efafe037104b6016cc6743b7b39d47dee57eafe15850a3a73ebdf1",
+      "datetime": 1798447500,
+      "summary": "XPLR Infrastructure (XIFR) saw its shares surge in the last session with trading volume being higher than average. The latest trend in earnings estimate revisions may not translate into further price increase in the near term."
+    },
+    {
+      "headline": "The Best Investing Advice I Ever Got - 4 Stocks I'd Buy",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=00bb85710be69573d77f2aa7d6d7df8edfbed0519a4a166eb7a2fb38af202e5b",
+      "datetime": 1798183800,
+      "summary": "I will give you three of Murray Stahl's lessons that shaped my portfolio the most and give the stocks I\u00e2\u0080\u0099d buy today because of these lessons."
+    },
+    {
+      "headline": "Is Texas Pacific Land Stock Underperforming the Dow?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=127871a831a47d6efded0018733131202c5867cbb850f00564d86496be306854",
+      "datetime": 1798118318,
+      "summary": "Texas Pacific Land has significantly underperformed the broader market amid valuation concerns and commodity exposure, while analysts remain moderately bullish on its prospects."
+    },
+    {
+      "headline": "The Highest Quality Dividend Growth Stocks In December 2026",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=510488a3002899df8457f67f850afd20833016877e40c05975d200532f644fbe",
+      "datetime": 1798106413,
+      "summary": "Dividend growth stocks: 34 of 765 scored at least 6 on all nine quality factors, down from 37 in June; LRCX alone scored at least 8 on every factor."
+    },
+    {
       "headline": "Texas Pacific Land Corporation Announces Passing of Board Member General Donald G. Cook on December 17, 2026",
       "source": "Fintel",
       "url": "https://finnhub.io/api/news?id=713779d7d6cad097b282c4fe92250c1065c02886cb756ea84a87a24993838910",
@@ -29,27 +57,6 @@
       "url": "https://finnhub.io/api/news?id=ef9c76316c6db5c47053123fec19a1c4538db3feab616f0ef30441e3b01e7273",
       "datetime": 1797973500,
       "summary": "DALLAS, December 22, 2026--TPL ANNOUNCES THE PASSING OF GENERAL DONALD G. COOK"
-    },
-    {
-      "headline": "Sector Update: Energy Stocks Higher Friday Afternoon",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=6f0c481d9f29dc477ae6b31e158417decd650ae29934617129aba6b5a4b790b9",
-      "datetime": 1797619955,
-      "summary": "Energy stocks gained Friday afternoon, with the NYSE Energy Sector Index rising 2% and the State Str"
-    },
-    {
-      "headline": "Texas Pacific Water Resources LLC Receives Draft Texas Pollutant Discharge Elimination System Permit",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=1828b30f5f084c9cf527104f4dd93942a778d0ac4cd2a9b5e0e0a20c11609992",
-      "datetime": 1797613920,
-      "summary": "DALLAS, December 18, 2026--Texas Pacific Water Resources LLC Receives Draft Texas Pollutant Discharge Elimination System Permit"
-    },
-    {
-      "headline": "INFL: An Inflation ETF Worth Owning Even If Inflation Cools",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=95cac155cf13f7228c480febea23abe61474fb3d97f16660e2a494141827029c",
-      "datetime": 1797592009,
-      "summary": "The bull case for INFL: it returned 8.58% annualized in real terms over five years through September 2026; it lagged inflation in 2022-23."
     }
   ],
   "filings": [
@@ -75,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-22",
+  "data_asof": "2026-12-28",
   "price": {
-    "last": 276.49,
-    "open": 277.9,
-    "prev_close": 276.13,
-    "move_day_pct": 0.13,
-    "move_open_close_pct": -0.51,
-    "move_week_pct": 7.75
+    "last": 282.13,
+    "open": 277.26,
+    "prev_close": 279.17,
+    "move_day_pct": 1.06,
+    "move_open_close_pct": 1.76,
+    "move_week_pct": 3.35
   },
   "indicators": {
     "rsi14": {
-      "value": 50.2,
+      "value": 54.0,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -5.075,
-      "signal": -8.174,
-      "hist": 3.098,
-      "hist_prev": 2.854,
+      "macd": -2.315,
+      "signal": -5.728,
+      "hist": 3.413,
+      "hist_prev": 3.251,
       "read": "Bullish \u2014 MACD above signal, momentum building"
     },
     "bollinger_pctb": {
-      "upper": 284.22,
-      "lower": 252.21,
-      "mid": 268.21,
-      "pctb": 0.759,
-      "read": "Mid-band \u2014 no extreme"
+      "upper": 285.98,
+      "lower": 256.71,
+      "mid": 271.34,
+      "pctb": 0.869,
+      "read": "Near the upper band"
     },
     "pct_from_52w_low": {
-      "value": 10.23,
+      "value": 12.48,
       "read": "Just off its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -48.5,
-      "read": "48% below its 52-week high"
+      "value": -47.45,
+      "read": "47% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 374.22,
-      "pct": -26.12,
-      "read": "26% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 370.58,
+      "pct": -23.87,
+      "read": "24% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 12.15,
-      "pct_of_price": 4.39,
-      "read": "High daily volatility"
+      "value": 11.16,
+      "pct_of_price": 3.95,
+      "read": "Elevated volatility"
     },
     "rel_volume": {
-      "value": 0.97,
+      "value": 0.59,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 48.5,
+      "value": 52.0,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 250.84,
   "high_52w": 536.9,
-  "ma50": 293.87,
-  "ma200": 374.22
+  "ma50": 289.26,
+  "ma200": 370.58
 }

@@ -2,7 +2,7 @@
   "ticker": "TER",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-22T16:57:12.229175-08:00",
+  "generated_at": "2026-12-28T13:35:35.973403-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,46 +17,46 @@
   ],
   "news": [
     {
-      "headline": "Teradyne (TER) Dips More Than Broader Market: What You Should Know",
+      "headline": "MKSI vs. TER: Which Stock Is the Better Value Option?",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=252984ef5069acbcb729ee1ca44a5a65d3bf89acec96728434632921eaa7fc41",
-      "datetime": 1797977705,
-      "summary": "In the latest trading session, Teradyne (TER) closed at $223.92, marking a -8.35% move from the previous day."
+      "url": "https://finnhub.io/api/news?id=ecf2d865cc0db244b44cc5d4fa4bd7be16b35fc1909b80bd34f4f4cfc266e5e1",
+      "datetime": 1798472402,
+      "summary": "MKSI vs. TER: Which Stock Is the Better Value Option?"
     },
     {
-      "headline": "Applied Materials Stock: Are You Really Overpaying?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=d5b76192c484e31cf7cc9b974f904699f88c2a792129252848ae012f780dbe8d",
-      "datetime": 1797968403,
-      "summary": "Applied Materials stock has lost nearly half its value since late June, yet it still looks expensive. At Monday's close of $317.75, you pay about 23 times adjusted earnings over the past year, a profit measure that leaves out unusual items and adds back stock pay after tax. That is a lot to pay for one year of profit, but this business is growing fast, and the price reads differently once you look"
-    },
-    {
-      "headline": "S&P 500 Premarket Movers: Gilead and Energy Stocks Rise, Chip Equipment Shares Fall",
+      "headline": "Chip Earnings Face a Breadth Test as Semiconductor Rebound Stays Selective",
       "source": "ChartMill",
-      "url": "https://finnhub.io/api/news?id=974b8d68eef80022ce4fdc6f1db6be73b4827ca3d231d4148dfdd1a8a24917ad",
-      "datetime": 1797946576,
-      "summary": "Premarket S&P 500 movers include Gilead Sciences and energy stocks advancing, while semiconductor equipment and optical shares decline."
+      "url": "https://finnhub.io/api/news?id=5d28f3b5fcefa1cbeea30faf89b0e0854084a7a372c6ea2cb15427e64a39f50b",
+      "datetime": 1798464973,
+      "summary": "Semiconductor earnings will test whether the rebound is broadening beyond AI leaders, with AVGO, MRVL, AMD, TER and QCOM in focus as growth and momentum diverge."
     },
     {
-      "headline": "Top Wide-Moat Stocks to Invest in for Sustainable Growth",
+      "headline": "US Stock Market Today: S&P 500 Futures Slip As Higher Yields Temper Risk Appetite",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=ac52bef093030e88f4877bc6bf9e0bdbc3040412036540b04c16ee9f2c114dbb",
-      "datetime": 1797944640,
-      "summary": "TER, EL, DIS and CDNS use strong moats to fend off rivals and deliver consistent returns amid market shifts."
+      "url": "https://finnhub.io/api/news?id=64e6fc9cc55add56436d04b15b3ec24cde2d6865733953f981e317868cdf5396",
+      "datetime": 1798463252,
+      "summary": "The Morning Bull - US Market Morning Update Monday, Dec, 28 2026 US stocks are set for a softer open, with the US Market tone shaped mainly by interest rates. A slight uptick in borrowing costs is pressuring index futures after a strong finish to last week. The 10 year Treasury yield is at 5.04%, while the 30 year mortgage rate sits at 7.21%. Those levels keep the focus on how restrictive policy s"
     },
     {
-      "headline": "3 AI Hardware Stocks With Lower China Exposure After US Chip Export Curbs",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=ab46dcf88fbcd09a6e8dd4de14e339b815e507cbc39e5265f6d36093572f3f8a",
-      "datetime": 1797941499,
-      "summary": "Washington is tightening the screws on advanced chip exports to China, and the first reaction has been a sharp rethink of where risk really sits in semiconductor and AI hardware stocks. That sort of shock often creates pricing gaps. Some shares absorb too much fear, while others keep pricing in a smooth ride. This article spotlights 3 stocks exposed to the latest export-control headlines and expla"
+      "headline": "What Moved Markets This Week",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=7c13dc8fc69bd9d7163fed8244d0165c5eecf321712d12fc73f4129a5dd337eb",
+      "datetime": 1798267450,
+      "summary": ""
     },
     {
-      "headline": "Best Growth Stocks to Buy for December 22nd",
+      "headline": "\u201cI\u2019m Going to Sign It\u201d: Trump Folds on the China Chip Bill He Said Was Crashing Chip Stocks",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=e698e5e78f220f25e7908fd8347e9220a8cae64eb51808f4ba2c98878d9c82b7",
-      "datetime": 1797937740,
-      "summary": "VRT, WWW and TER made it to the Zacks Rank #1 (Strong Buy) growth stocks list on December 22, 2026."
+      "url": "https://finnhub.io/api/news?id=c9318f938749825521ed5ff6c362af0c7da829e986477d9ac5e5130de34a2552",
+      "datetime": 1798201035,
+      "summary": "Two days after warning the bill could sink chip stocks, the president promised to sign it anyway. Yet NVIDIA climbed while equipment makers slid, and one clause leaves Trump quietly in control of how much China still gets."
+    },
+    {
+      "headline": "Teradyne (TER) Stock May Trade At A Premium On Robotics Profit News",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=98a8edfa2ce8bc7b2a14158d2ee8df82734ed9652b9780a556a55a550a97ab11",
+      "datetime": 1798182546,
+      "summary": "Teradyne has climbed a long way over the past few years, and the question now is whether the current US$220.35 share price is properly anchored to the cash flows the company can generate. After that kind of run, price action alone does not tell you if the cash coming off the business still lines up with what the market is paying. Over the past 3 years the stock has gained 101.6%, which puts a lot "
     }
   ],
   "filings": [
@@ -82,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-22",
+  "data_asof": "2026-12-28",
   "price": {
-    "last": 223.92,
-    "open": 228.82,
-    "prev_close": 244.31,
-    "move_day_pct": -8.35,
-    "move_open_close_pct": -2.14,
-    "move_week_pct": 2.75
+    "last": 228.06,
+    "open": 217.4,
+    "prev_close": 220.35,
+    "move_day_pct": 3.5,
+    "move_open_close_pct": 4.91,
+    "move_week_pct": -7.1
   },
   "indicators": {
     "rsi14": {
-      "value": 44.6,
+      "value": 46.5,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -6.194,
-      "signal": -10.155,
-      "hist": 3.961,
-      "hist_prev": 5.465,
+      "macd": -6.556,
+      "signal": -8.416,
+      "hist": 1.86,
+      "hist_prev": 2.036,
       "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 258.23,
-      "lower": 203.65,
-      "mid": 230.94,
-      "pctb": 0.371,
+      "upper": 257.16,
+      "lower": 207.37,
+      "mid": 232.26,
+      "pctb": 0.416,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 15.9,
-      "read": "16% above its 52-week low"
+      "value": 18.04,
+      "read": "18% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -53.67,
-      "read": "54% below its 52-week high"
+      "value": -52.82,
+      "read": "53% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 340.38,
-      "pct": -34.21,
-      "read": "34% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 339.31,
+      "pct": -32.79,
+      "read": "33% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 18.07,
-      "pct_of_price": 8.07,
+      "value": 16.56,
+      "pct_of_price": 7.26,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 1.06,
+      "value": 0.78,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 43.4,
+      "value": 44.9,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 193.21,
   "high_52w": 483.35,
-  "ma50": 260.46,
-  "ma200": 340.38
+  "ma50": 252.31,
+  "ma200": 339.31
 }
