@@ -2,7 +2,7 @@
   "ticker": "AVGO",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-28T13:35:42.745154-08:00",
+  "generated_at": "2026-12-28T16:45:52.733254-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,20 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "SITM Stock's Dip Pays Only If The Cash Follows",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=aa30236d9f23f5bdf0206f6efea092e704eeb72a4bba3cf6d8c9bf9e06309598",
+      "datetime": 1798498397,
+      "summary": "Buying SiTime after a sharp fall has usually paid off, so a slip from its December high can look like another chance. The stock closed at about $158 on December 24, about 10% below its December 17 close. SiTime's past falls paid off while its sales were growing, and its sales are growing faster now than at any time in its record back to 2019. What a buyer has to count on today is the cash catching"
+    },
+    {
+      "headline": "What Does Broadcom (AVGO) Joining AI Infrastructure Talks Mean As Debt Risk Rises?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=3868bfe2a1579db5ea1960a2896ac5db7223cd3454caa15ca5f59c231ddbcb4b",
+      "datetime": 1798488460,
+      "summary": "Broadcom (NasdaqGS:AVGO) joined Digital Infrastructure World and the Open Compute Project Foundation on a new collaboration focused on megawatt scale AI infrastructure deployments. The partnership involves Broadcom contributing networking and connectivity expertise to help define reference designs for large scale AI data center builds. Credit default swap contracts tied to debt issued by AI focuse"
+    },
     {
       "headline": "Warren Buffett Wanted a Moat. This $12 Billion ETF Owns Only Companies Morningstar Says Have One, and Has Averaged About 13.8% a Year Since 2012",
       "source": "Yahoo",
@@ -43,20 +57,6 @@
       "url": "https://finnhub.io/api/news?id=4ff7ec4c09cdf57b0e71f0963341ca823c3e3e7a4470676c4dd20c7cf288169f",
       "datetime": 1798482378,
       "summary": "Key TakeawaysNvidia (NVDA) generated $148. 7 billion in trailing free cash flow, compared with $136."
-    },
-    {
-      "headline": "Retired With $1 Million? What The Cuba Strike Could Do To Your Savings",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=2bcad6d2116f71b9a4b348268ecd514a88eab870e9f61e2b7c85e3ee468f492c",
-      "datetime": 1798480525,
-      "summary": "You live on your savings, and the U.S. just bombed a military site in the Port of Havana. Should you worry? The strike alone is not much of a reason. We checked what $1 million in stocks and bonds did after the last seven major U.S. strikes on a foreign government. A month later, it was worth more in six of those seven cases."
-    },
-    {
-      "headline": "AMD CEO Lisa Su Sold $16 Million of Stock Earlier This Month. Shares Are Still Up 120% This Year Despite a 7% Weekly Slide",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=0b5b23edb0007c0b125296e8391429f5ad4b26ac71ef5eef16d7c0cdc1ac459f",
-      "datetime": 1798480417,
-      "summary": "AMD's CEO cashed out just before a Washington-driven chip selloff hit, yet the real story may be how far the stock has outrun its rivals and what the bears see hiding beneath the headline gains."
     }
   ],
   "filings": [
@@ -129,7 +129,7 @@
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.44,
+      "value": 0.46,
       "read": "Light \u2014 quiet trading"
     },
     "mfi14": {

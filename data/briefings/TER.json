@@ -2,7 +2,7 @@
   "ticker": "TER",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-28T13:35:35.973403-08:00",
+  "generated_at": "2026-12-28T16:45:48.982638-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -133,7 +133,7 @@
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 44.9,
+      "value": 45.0,
       "read": "Neutral money flow"
     }
   },

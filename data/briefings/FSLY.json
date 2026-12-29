@@ -2,7 +2,7 @@
   "ticker": "FSLY",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-28T13:35:44.040841-08:00",
+  "generated_at": "2026-12-28T16:45:53.910160-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -29,13 +29,6 @@
       "url": "https://finnhub.io/api/news?id=2cbd739e4fd3435d7122ab9a255efe11db9b0fad4505cbb922f45eeb8b90969b",
       "datetime": 1797924452,
       "summary": "The bull case for Fastly: security reached 22% of revenue and outgrew other services, with 20% revenue growth and positive free cash flow."
-    },
-    {
-      "headline": "Figma vs. Fastly: Which Cloud Platform Has the Better Revenue Trend?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=1857c87ac1576c13770dafc1fb96e2dd1bde37ad7de67ae2d283aff8b4ed1460",
-      "datetime": 1797872401,
-      "summary": "Two very different tech platforms, one for design and one for cloud security, both posted revenue figures that investors are now weighing closely."
     }
   ],
   "filings": [

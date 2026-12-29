@@ -2,7 +2,7 @@
   "ticker": "ZS",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-28T13:35:41.473975-08:00",
+  "generated_at": "2026-12-28T16:45:51.747600-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,20 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "Why CrowdStrike Stock (CRWD) Could Stall Despite Strong Demand",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=030f95c7ed3cfc1677e665f2d835ed5bd4b705af6f95b704964445a70535a14b",
+      "datetime": 1798489980,
+      "summary": "CrowdStrike (CRWD) stock could stall in 2027, in my view, as its rich valuation leaves little room for upside despite growing demand for the cybersecurity leader\u2019s software. Companies already paying CrowdStrike to defend against attacks powered by artificial intelligence (AI) are now turning to it to monitor their own AI tools, backed by the November 2026 launch of the AI Kill Switch in Falcon Gua"
+    },
+    {
+      "headline": "Cybersecurity ETFs to Buy Before 2027 as AI Chaos Reshapes Threat Landscape",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=a8f572c2b97ea199c57dfaf2215c302657c5392720af45e1b4789592a8dee1d1",
+      "datetime": 1798464060,
+      "summary": "AI-driven cyberattacks are surging fast. Discover four top cybersecurity ETFs poised for long-term growth heading into 2027."
+    },
     {
       "headline": "Tech Sector Outlook: 2026 Was Merely A Warning",
       "source": "SeekingAlpha",
@@ -43,20 +57,6 @@
       "url": "https://finnhub.io/api/news?id=680797ec541f673aba3d7fa05969a5e54b7326c49df10573a06222477f5a038d",
       "datetime": 1798293144,
       "summary": "Palo Alto just crossed $500 and cybersecurity stocks have doubled in a year, yet one veteran investor sees a reckoning built into the industry's fat margins. Which vendor is most exposed, and which looks safest if the price war starts?"
-    },
-    {
-      "headline": "Zscaler Is Up 31% in 2026. CrowdStrike\u2019s 129% Gain Now Decides the Rest",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=bb9eb8470b33332747c8e98ea641d930a408394c50c2d48b26ea97e1e2183912",
-      "datetime": 1798226415,
-      "summary": "Key TakeawaysZscaler stock is up 31. 2% in 2026, while CrowdStrike, which agreed to buy it in an all-stock deal, is up 129."
-    },
-    {
-      "headline": "\u201cLike Y2K Every Single Day\u201d: Cloudflare Gained 38% in a Month to a New High. Take Profits, or Buy More?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=f16dcf38cd846959f98f43ed91fe3cb650c34ca454df693bffd5a9660674b623",
-      "datetime": 1798197075,
-      "summary": "Key TakeawaysCloudflare stock is up 38% in the past month to a new 52-week high, after a run of AI cyber warnings and a seven-year AI deal worth more than $8. 6 billion."
     }
   ],
   "filings": [

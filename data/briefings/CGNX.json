@@ -2,7 +2,7 @@
   "ticker": "CGNX",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-28T13:35:31.787968-08:00",
+  "generated_at": "2026-12-28T16:45:45.880725-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -15,15 +15,7 @@
     "rel_volume",
     "mfi14"
   ],
-  "news": [
-    {
-      "headline": "Robotics Stocks\u2019 Narrow Rebound Faces NVDA Earnings Test and a Quality Check",
-      "source": "ChartMill",
-      "url": "https://finnhub.io/api/news?id=e970a6f4902c4f62d7ad2a2bd176c2e3feb7ce379a78750a089c2395bfaaafcd",
-      "datetime": 1797860170,
-      "summary": "Robotics and automation stocks bounce, but gains are selective. NVDA earnings and quality names like TER, CGNX, ROK and ISRG will test the recovery."
-    }
-  ],
+  "news": [],
   "filings": [
     {
       "form": "8-K",

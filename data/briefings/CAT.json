@@ -2,7 +2,7 @@
   "ticker": "CAT",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-28T13:35:47.015740-08:00",
+  "generated_at": "2026-12-28T16:45:56.402070-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -129,11 +129,11 @@
       "read": "Elevated volatility"
     },
     "rel_volume": {
-      "value": 0.49,
-      "read": "Light \u2014 quiet trading"
+      "value": 0.61,
+      "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 58.7,
+      "value": 58.2,
       "read": "Neutral money flow"
     }
   },

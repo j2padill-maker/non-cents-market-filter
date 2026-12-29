@@ -2,7 +2,7 @@
   "ticker": "BOTZ",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-28T13:35:37.236579-08:00",
+  "generated_at": "2026-12-28T16:45:50.050796-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -50,13 +50,6 @@
       "url": "https://finnhub.io/api/news?id=e5db848375ae835fc8fffcfcd2b4977313203aed3aa21da2e1b2077cbe7fd7e8",
       "datetime": 1797957600,
       "summary": "Artificial intelligence continued to dominate the investment conversation, but as the year progressed, we saw that story become much bigger."
-    },
-    {
-      "headline": "EXCLUSIVE: As the Chinese Robot Invasion Looms, This CEO Sees a Bigger Opportunity in Software",
-      "source": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=6b03e83f978556e69e01417f3a62b723f4a984802b2c96c3b1543aa5898cc9b6",
-      "datetime": 1797859069,
-      "summary": "MBody AI CEO John Fowler explains why cheaper Chinese robots could create a bigger opportunity for robotics software and fleet management."
     }
   ],
   "filings": [],

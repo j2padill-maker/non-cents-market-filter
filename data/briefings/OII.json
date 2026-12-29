@@ -2,7 +2,7 @@
   "ticker": "OII",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-28T13:35:39.688478-08:00",
+  "generated_at": "2026-12-28T16:45:50.665631-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -15,15 +15,7 @@
     "rel_volume",
     "mfi14"
   ],
-  "news": [
-    {
-      "headline": "Oceaneering International: Best Time To Buy Straw Hats Is In Winter",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=e3014348af713db40b216e944cb66558fc946d84c56de2c8dcc1c648e488911a",
-      "datetime": 1797847837,
-      "summary": "The bull case for Oceaneering: cyclical profits and losses create chances to buy Treasury stock at depressed prices, an unused strategy."
-    }
-  ],
+  "news": [],
   "filings": [
     {
       "form": "8-K",
