@@ -2,7 +2,7 @@
   "ticker": "GNRC",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-28T16:45:43.827419-08:00",
+  "generated_at": "2026-12-30T11:10:16.061555-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,6 +17,34 @@
   ],
   "news": [
     {
+      "headline": "Wall Street's year-end momentum loss, Cyber risks afoot, Meta's AI Chief in hot water",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=34a57b17f4089892249b31fc2386a14174ef58a6bb2526be7fcb8fba85a35bb5",
+      "datetime": 1798643110,
+      "summary": "Yahoo Finance Executive Editor Brian Sozzi details why Wyoming has declared a state of emergency and mobilized the National Guard following a cyberattack that crippled state systems. Plus, Meta (META) Chief AI officer Alexandr Wang has found himself in hot water this week after audio of remarks from a private retreat was leaked to The New York Times, in which the executive used offensive language "
+    },
+    {
+      "headline": "Generac Holdings (GNRC) Upgraded to Buy: What Does It Mean for the Stock?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=7bf05b59380aaeaddcb77e2bf091c4595d1208a29a59a090bf2581da359a4a0b",
+      "datetime": 1798560004,
+      "summary": "Generac Holdings (GNRC) has been upgraded to a Zacks Rank #2 (Buy), reflecting growing optimism about the company's earnings prospects. This might drive the stock higher in the near term."
+    },
+    {
+      "headline": "Are Industrial Products Stocks Lagging  Generac Holdings (GNRC) This Year?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=56f11243a920c37067fc9fdf2beb067f4795fc8f0df895e59d927e5c2fb92b73",
+      "datetime": 1798551603,
+      "summary": "Here is how Generac Holdings (GNRC) and Powell Industries (POWL) have performed compared to their sector so far this year."
+    },
+    {
+      "headline": "Solar Stocks\u2019 Selective Rebound Shifts Leadership to Grid Equipment, Power Generation and Infrastructure Financing",
+      "source": "ChartMill",
+      "url": "https://finnhub.io/api/news?id=bd8ffc1f9559ed2c79fdb1aa82dcee16c66ae5d0ee4083d0a328196d385ec1f9",
+      "datetime": 1798551363,
+      "summary": "Solar stocks show selective recovery in grid equipment, generation and infrastructure finance, not a broad rally; focus on cash flow and balance sheets."
+    },
+    {
       "headline": "Generac Stock At $240: Is The Storm A Reason?",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=b0645246cbb9a103d0a342b91e93444636099d04dec65da349af395a15bac62f",
@@ -29,34 +57,6 @@
       "url": "https://finnhub.io/api/news?id=6245dbf2367a2bc1fba2fbcd364dfb880edd1e5cd46a211009ae4b58012fffb6",
       "datetime": 1798456216,
       "summary": "Generac has outperformed the broader market on rising AI data center and backup power demand, strong earnings growth, and an improved outlook."
-    },
-    {
-      "headline": "Company News for Dec 28, 2026",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=237416fe1e4012a47c9c4586cc10b526a5b740c9b7dbba0f87321df883343041",
-      "datetime": 1798441680,
-      "summary": "Companies In The Article Are:XIFR,ARES,GNRC,GSHD and COIN"
-    },
-    {
-      "headline": "Generac (GNRC) Stock May Be 11% Undervalued Following AI Backup Power Demand",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=f6f8568508167bf30e1274c139245fd007c5a81a00fd7983dee4ee7e9c667f2d",
-      "datetime": 1798380405,
-      "summary": "Generac Holdings has ridden a powerful backup power story into the AI era, and the stock\u2019s strong multiyear return now puts a sharper spotlight on whether its cash flows are strong enough to support today\u2019s share price. With the business increasingly tied to data center reliability, investors are asking how much of that future cash generation is already reflected in the current valuation. Over the"
-    },
-    {
-      "headline": "Stock Market Today: Santa Rally Starts With a Trade Truce, but Trump Says He'll Sign the Chip Export Bill Anyway",
-      "source": "ChartMill",
-      "url": "https://finnhub.io/api/news?id=37080193fbdfaff336c8b8514951a31833f50f26a1940ec24c840241df9e06ce",
-      "datetime": 1798275922,
-      "summary": "Wall Street closed higher on Christmas Eve after the US-China trade truce was extended to July. Chip stocks slipped as Trump said he'll sign the export bill, and China answered on Christmas Day. Plus: Ares buys XPLR and Altria closes in on Imperial Brands."
-    },
-    {
-      "headline": "\u201cThe Bulk Power Overhang Is Over\u201d: Why Generac Stock Keeps Surging",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=e59d5da0dc9a90348f5e0031d68c72f458ba7657a56584d1bfeed3d87e25da50",
-      "datetime": 1798221769,
-      "summary": "A Washington proposal just lifted Generac to its best close in months, but the rally hides a margin squeeze and a steep valuation gap. Two checkpoints will decide whether the data center boom delivers or disappoints."
     }
   ],
   "filings": [
@@ -82,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-28",
+  "data_asof": "2026-12-30",
   "price": {
-    "last": 242.21,
-    "open": 236.99,
-    "prev_close": 239.55,
-    "move_day_pct": 1.11,
-    "move_open_close_pct": 2.2,
-    "move_week_pct": 4.11
+    "last": 236.75,
+    "open": 239.1,
+    "prev_close": 239.06,
+    "move_day_pct": -0.97,
+    "move_open_close_pct": -0.98,
+    "move_week_pct": 6.87
   },
   "indicators": {
     "rsi14": {
-      "value": 63.5,
-      "read": "Firm \u2014 approaching overbought"
+      "value": 59.7,
+      "read": "Neutral"
     },
     "macd": {
-      "macd": 7.623,
-      "signal": 5.717,
-      "hist": 1.906,
-      "hist_prev": 1.354,
-      "read": "Bullish \u2014 MACD above signal, momentum building"
+      "macd": 8.18,
+      "signal": 6.589,
+      "hist": 1.59,
+      "hist_prev": 1.898,
+      "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 245.17,
-      "lower": 199.36,
-      "mid": 222.26,
-      "pctb": 0.935,
-      "read": "Near the upper band"
+      "upper": 248.07,
+      "lower": 199.04,
+      "mid": 223.55,
+      "pctb": 0.769,
+      "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 77.61,
-      "read": "78% above its 52-week low"
+      "value": 73.61,
+      "read": "74% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -18.04,
-      "read": "18% below its 52-week high"
+      "value": -19.89,
+      "read": "20% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 220.4,
-      "pct": 9.9,
-      "read": "10% above its 200-day average \u2014 long-term uptrend"
+      "ma200": 220.77,
+      "pct": 7.24,
+      "read": "7% above its 200-day average \u2014 long-term uptrend"
     },
     "atr14": {
-      "value": 10.98,
-      "pct_of_price": 4.53,
+      "value": 10.37,
+      "pct_of_price": 4.38,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.89,
-      "read": "Roughly average volume"
+      "value": 0.21,
+      "read": "Light \u2014 quiet trading"
     },
     "mfi14": {
-      "value": 62.9,
+      "value": 59.2,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 136.37,
   "high_52w": 295.54,
-  "ma50": 205.8,
-  "ma200": 220.4
+  "ma50": 207.6,
+  "ma200": 220.77
 }

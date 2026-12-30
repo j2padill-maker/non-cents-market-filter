@@ -2,7 +2,7 @@
   "ticker": "TOELF",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-28T16:45:40.693850-08:00",
+  "generated_at": "2026-12-30T11:10:10.543125-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,6 +17,20 @@
   ],
   "news": [
     {
+      "headline": "AI chip equipment leaders: fundamentals and valuations across regions",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=71fd33eac98e08ccfd6378a7395dfc8c879d68288f35a7edb85db1f02a777d11",
+      "datetime": 1798579004,
+      "summary": "Investing.com -- Chip stocks have de-rated sharply, but the AI demand story has not been abandoned. Every large name in the screens is down roughly 15\u201350% over 3 months. Three forces explain it."
+    },
+    {
+      "headline": "World shares advance despite losses in US technology stocks after strikes on Cuba",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=9052227b1a27c0b50adb403a68d850d8aacc8a1958419712585d871497a5ae01",
+      "datetime": 1798517855,
+      "summary": "HONG KONG (AP) \u2014 World shares were mostly higher Tuesday, despite losses in technology stocks on Wall Street following U. strikes on Cuba\u2019s drone and missile program."
+    },
+    {
       "headline": "Asian shares are mixed after chip stocks sank on Wall Street",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=dc3fa51527f3b26c65ae02ab2189e32160be50739c3a72e8295dda03e51dd1f1",
@@ -29,97 +43,69 @@
       "url": "https://finnhub.io/api/news?id=0c650051ad62ab0d4bb26f37f6a36fbe3d084e29e799bd255a43912b1169bd3a",
       "datetime": 1797997109,
       "summary": "Investing.com-- Asian stocks were mixed on Wednesday as investors weighed the potential impact of sweeping new U.S. restrictions on advanced artificial intelligence chips, while awaiting key U.S. inflation data that could influence expectations for Federal Reserve interest rates in 2027."
-    },
-    {
-      "headline": "AI chip curbs passed by Congress, SpaceX lands Starship booster, Nike ends deal with Durant",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=15aa8e0e2123cf05dbe4a3ef98423810e193ecfdc801a122ba2dd5e9de2d2f77",
-      "datetime": 1797950334,
-      "summary": "The 8:30 hosts Jake Conley, Julie Hyman, and Pras Subramanian break down the Export Controls Modernization Act and provisions of the MATCH Act that could tighten restrictions on semiconductor manufacturing equipment exports and on China's access to US-based cloud computing services. Plus, SpaceX's (SPCX) Starship Flight 16 and the launch tower arms have successfully caught the Super Heavy booster."
-    },
-    {
-      "headline": "House targets China's access to US chips and cloud services",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=ce7cc34cc941e51adcf3460186ee26fb99d903dc2e087c062cfb8cf29272d948",
-      "datetime": 1797949292,
-      "summary": "The House unanimously passed bipartisan legislation in a 331-0 vote aimed at curbing China's access to US technology and AI capabilities. The 8:30 hosts Jake Conley, Julie Hyman, and Pras Subramanian break down the Export Controls Modernization Act and provisions of the MATCH Act that could tighten restrictions on semiconductor manufacturing equipment exports and on China's access to US-based clou"
-    },
-    {
-      "headline": "Chip Export Bill: The Market Is Wrong To Sell All Chip Stocks Equally",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=bd524f9889d7a18bc76467577e8a154e4277eef6cc3732e2357cf6f8298f0261",
-      "datetime": 1797944456,
-      "summary": "Chip export bill risks vary: equipment makers get roughly 25%-35% of revenue from China; Nvidia's $130B Q4 guidance assumes no China sales."
-    },
-    {
-      "headline": "Asia semiconductor stocks slide on fresh U.S. curbs targeting chip exports",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=1a0d6819c5ac159c1ecefb47b657869c41c905b59123d18011cfcc45f8c28897",
-      "datetime": 1797911704,
-      "summary": "Investing.com-- Asian semiconductor stocks fell on Tuesday after the U.S. House of Representatives unanimously approved sweeping legislation to tighten restrictions on chip exports to China, reviving concerns over technology trade tensions and the outlook for the artificial intelligence sector."
     }
   ],
   "filings": [],
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-28",
+  "data_asof": "2026-12-30",
   "price": {
-    "last": 50.02,
-    "open": 49.61,
-    "prev_close": 50.29,
-    "move_day_pct": -0.54,
-    "move_open_close_pct": 0.83,
-    "move_week_pct": -6.77
+    "last": 49.49,
+    "open": 50.94,
+    "prev_close": 48.78,
+    "move_day_pct": 1.46,
+    "move_open_close_pct": -2.85,
+    "move_week_pct": -0.46
   },
   "indicators": {
     "rsi14": {
-      "value": 44.9,
+      "value": 44.5,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -1.51,
-      "signal": -1.78,
-      "hist": 0.27,
-      "hist_prev": 0.308,
+      "macd": -1.545,
+      "signal": -1.701,
+      "hist": 0.156,
+      "hist_prev": 0.165,
       "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 57.38,
-      "lower": 46.1,
-      "mid": 51.74,
-      "pctb": 0.348,
+      "upper": 56.41,
+      "lower": 45.83,
+      "mid": 51.12,
+      "pctb": 0.346,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 23.69,
-      "read": "24% above its 52-week low"
+      "value": 20.36,
+      "read": "20% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -47.8,
+      "value": -48.35,
       "read": "48% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 64.38,
-      "pct": -22.31,
-      "read": "22% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 64.4,
+      "pct": -23.15,
+      "read": "23% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 2.68,
-      "pct_of_price": 5.35,
+      "value": 2.61,
+      "pct_of_price": 5.27,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.02,
+      "value": 0.01,
       "read": "Light \u2014 quiet trading"
     },
     "mfi14": {
-      "value": 40.4,
+      "value": 32.5,
       "read": "Neutral money flow"
     }
   },
-  "low_52w": 40.44,
+  "low_52w": 41.12,
   "high_52w": 95.82,
-  "ma50": 55.39,
-  "ma200": 64.38
+  "ma50": 54.76,
+  "ma200": 64.4
 }

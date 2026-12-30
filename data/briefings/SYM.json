@@ -2,7 +2,7 @@
   "ticker": "SYM",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-28T16:45:47.892896-08:00",
+  "generated_at": "2026-12-30T11:10:22.636743-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,20 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "Symbotic Inc. (SYM) Falls More Steeply Than Broader Market: What Investors Need to Know",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=71ed3dd35e676f576a2f5b55148ab61cf544e0d836290b6b4d3a721639ef5905",
+      "datetime": 1798581605,
+      "summary": "In the most recent trading session, Symbotic Inc. (SYM) closed at $32.71, indicating a -1.56% shift from the previous trading day."
+    },
+    {
+      "headline": "Walmart Is \u201cBasically Now a Tech Company,\u201d Says Marissa Mayer. Its 3% Net Margin Doesn\u2019t Look Like One Yet",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=9c0e5cd551b4cac4707a0c89d6e9552b955f7c4ff84cce3274ea8647f2846513",
+      "datetime": 1798523437,
+      "summary": "Key TakeawaysWalmart director and former Yahoo CEO Marissa Mayer called Walmart \u201cbasically now a tech company,\u201d pointing to its automated fulfillment centers. Walmart supplied about 87% of Symbotic\u2019s revenue last fiscal year."
+    },
     {
       "headline": "Amazon Is \u201cOne of the Most Underappreciated Robotics Plays.\u201d Goldman\u2019s Cost Math Says Retail Margins Have Room to Run",
       "source": "Yahoo",
@@ -36,23 +50,15 @@
       "url": "https://finnhub.io/api/news?id=c43dc60375d344c1ac2ec4603102f37927f55b6d59d7b0a2f018d4f4d3fa45c5",
       "datetime": 1798039803,
       "summary": "SYMBOTIC INC (SYM) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues."
-    },
-    {
-      "headline": "Symbotic Inc. (SYM) Falls More Steeply Than Broader Market: What Investors Need to Know",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=6088bad05f17fc03232dc4a741c872f5a82be1ca27cd28285f833a496d81690d",
-      "datetime": 1797976805,
-      "summary": "In the most recent trading session, Symbotic Inc. (SYM) closed at $34.04, indicating a -1.1% shift from the previous trading day."
-    },
-    {
-      "headline": "1 New Under-the-Radar Humanoid Robot Stock Just Blew Past Wall Street\u2019s Price Targets",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=ba5192957c8cb28875760f84bff38a8b046df61d41b5fe39898f81270d2d08a3",
-      "datetime": 1797961414,
-      "summary": "Agility Robotics shot past every analyst target in just three sessions, yet its Digit robots barely register on the income statement. Behind the rally sit conditional orders, a looming lockup, and insiders already selling into the surge."
     }
   ],
   "filings": [
+    {
+      "form": "8-K",
+      "title": "Material event (8-K)",
+      "date": "2026-12-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1837240/000183724026000055/sym-20261222.htm"
+    },
     {
       "form": "8-K",
       "title": "Material event (8-K)",
@@ -64,74 +70,68 @@
       "title": "Annual report (10-K)",
       "date": "2026-11-23",
       "url": "https://www.sec.gov/Archives/edgar/data/1837240/000183724026000049/sym-20260926.htm"
-    },
-    {
-      "form": "8-K",
-      "title": "Material event (8-K)",
-      "date": "2026-11-23",
-      "url": "https://www.sec.gov/Archives/edgar/data/1837240/000183724026000047/sym-20261123.htm"
     }
   ],
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-28",
+  "data_asof": "2026-12-30",
   "price": {
-    "last": 33.23,
-    "open": 33.34,
-    "prev_close": 34.07,
-    "move_day_pct": -2.47,
-    "move_open_close_pct": -0.33,
-    "move_week_pct": -2.44
+    "last": 32.01,
+    "open": 32.46,
+    "prev_close": 32.71,
+    "move_day_pct": -2.16,
+    "move_open_close_pct": -1.4,
+    "move_week_pct": -5.95
   },
   "indicators": {
     "rsi14": {
-      "value": 43.6,
-      "read": "Neutral"
+      "value": 39.8,
+      "read": "Oversold"
     },
     "macd": {
-      "macd": -1.015,
-      "signal": -1.073,
-      "hist": 0.058,
-      "hist_prev": 0.057,
-      "read": "Bullish \u2014 MACD above signal, momentum building"
+      "macd": -1.092,
+      "signal": -1.07,
+      "hist": -0.021,
+      "hist_prev": 0.032,
+      "read": "Bearish \u2014 MACD below signal"
     },
     "bollinger_pctb": {
-      "upper": 42.44,
-      "lower": 28.22,
-      "mid": 35.33,
-      "pctb": 0.352,
+      "upper": 40.78,
+      "lower": 28.21,
+      "mid": 34.5,
+      "pctb": 0.302,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 8.14,
-      "read": "Just off its 52-week low"
+      "value": 4.15,
+      "read": "Sitting right at its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -54.62,
-      "read": "55% below its 52-week high"
+      "value": -56.3,
+      "read": "56% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 44.02,
-      "pct": -24.51,
-      "read": "25% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 43.84,
+      "pct": -27.0,
+      "read": "27% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 1.98,
-      "pct_of_price": 5.96,
+      "value": 1.88,
+      "pct_of_price": 5.86,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.63,
-      "read": "Roughly average volume"
+      "value": 0.37,
+      "read": "Light \u2014 quiet trading"
     },
     "mfi14": {
-      "value": 35.5,
+      "value": 35.8,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 30.73,
   "high_52w": 73.23,
-  "ma50": 36.36,
-  "ma200": 44.02
+  "ma50": 36.1,
+  "ma200": 43.84
 }

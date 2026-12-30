@@ -2,7 +2,7 @@
   "ticker": "CGNX",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-28T16:45:45.880725-08:00",
+  "generated_at": "2026-12-30T11:10:18.998039-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -39,63 +39,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-28",
+  "data_asof": "2026-12-30",
   "price": {
-    "last": 49.18,
-    "open": 48.27,
-    "prev_close": 48.78,
-    "move_day_pct": 0.82,
-    "move_open_close_pct": 1.89,
-    "move_week_pct": -0.3
+    "last": 47.86,
+    "open": 49.31,
+    "prev_close": 48.99,
+    "move_day_pct": -2.31,
+    "move_open_close_pct": -2.93,
+    "move_week_pct": -1.6
   },
   "indicators": {
     "rsi14": {
-      "value": 49.7,
+      "value": 45.0,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -0.51,
-      "signal": -0.862,
-      "hist": 0.352,
-      "hist_prev": 0.349,
-      "read": "Bullish \u2014 MACD above signal, momentum building"
+      "macd": -0.483,
+      "signal": -0.72,
+      "hist": 0.237,
+      "hist_prev": 0.332,
+      "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 52.37,
-      "lower": 45.39,
-      "mid": 48.88,
-      "pctb": 0.543,
+      "upper": 51.71,
+      "lower": 45.52,
+      "mid": 48.62,
+      "pctb": 0.378,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 37.52,
-      "read": "38% above its 52-week low"
+      "value": 33.83,
+      "read": "34% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -31.87,
-      "read": "32% below its 52-week high"
+      "value": -33.7,
+      "read": "34% below its 52-week high"
     },
     "price_vs_ma200": {
       "ma200": 58.04,
-      "pct": -15.27,
-      "read": "15% below its 200-day average \u2014 long-term downtrend"
+      "pct": -17.54,
+      "read": "18% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 1.85,
-      "pct_of_price": 3.75,
+      "value": 1.77,
+      "pct_of_price": 3.7,
       "read": "Elevated volatility"
     },
     "rel_volume": {
-      "value": 0.54,
-      "read": "Roughly average volume"
+      "value": 0.21,
+      "read": "Light \u2014 quiet trading"
     },
     "mfi14": {
-      "value": 58.1,
+      "value": 60.9,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 35.76,
   "high_52w": 72.19,
-  "ma50": 50.83,
+  "ma50": 50.59,
   "ma200": 58.04
 }

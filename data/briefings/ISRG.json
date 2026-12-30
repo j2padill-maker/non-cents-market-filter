@@ -2,7 +2,7 @@
   "ticker": "ISRG",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-28T16:45:46.962589-08:00",
+  "generated_at": "2026-12-30T11:10:20.824403-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,13 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "Truist\u2019s Top MedTech Picks for 2027",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=c23f69722796d65fca10942507f124d556b8d838988320ba3ffa9666a9870f1e",
+      "datetime": 1798644443,
+      "summary": "Investing.com -- Truist has released its 2027 MedTech Outlook, identifying the medical technology sector as better positioned to attract capital inflows after a difficult 2026. The sector fell 11% last year, underperforming both the broader market and the Healthcare index, which gained 16%."
+    },
     {
       "headline": "Own Boston Scientific For Growth? Plan On Waiting",
       "source": "Yahoo",
@@ -50,13 +57,6 @@
       "url": "https://finnhub.io/api/news?id=7a08857f4e2c42299c0ff705a653f568b40376e89c9a533bb5878f38168c84a2",
       "datetime": 1798347902,
       "summary": "Don\u2019t overlook these companies because of recent obstacles."
-    },
-    {
-      "headline": "A $9.4 Billion Fund Bought These 3 Stocks Last Quarter",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=b56f92d0f36440268c451d3dbb6505383dee1cee2a01646f483178a0fb0f8880",
-      "datetime": 1798263593,
-      "summary": "Key TakeawaysA $9. 4 billion fund opened new positions in Synopsys and Intuitive Surgical in the third quarter and nearly tripled its stake in Stryker."
     }
   ],
   "filings": [
@@ -82,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-28",
+  "data_asof": "2026-12-30",
   "price": {
-    "last": 436.4,
-    "open": 437.5,
-    "prev_close": 438.28,
-    "move_day_pct": -0.43,
-    "move_open_close_pct": -0.25,
-    "move_week_pct": 4.53
+    "last": 428.98,
+    "open": 433.78,
+    "prev_close": 432.49,
+    "move_day_pct": -0.81,
+    "move_open_close_pct": -1.11,
+    "move_week_pct": -0.64
   },
   "indicators": {
     "rsi14": {
-      "value": 57.7,
+      "value": 52.8,
       "read": "Neutral"
     },
     "macd": {
-      "macd": 1.798,
-      "signal": -2.031,
-      "hist": 3.829,
-      "hist_prev": 3.799,
-      "read": "Bullish \u2014 MACD above signal, momentum building"
+      "macd": 2.279,
+      "signal": -0.485,
+      "hist": 2.765,
+      "hist_prev": 3.416,
+      "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 442.7,
-      "lower": 395.22,
-      "mid": 418.96,
-      "pctb": 0.867,
-      "read": "Near the upper band"
+      "upper": 444.2,
+      "lower": 395.34,
+      "mid": 419.77,
+      "pctb": 0.688,
+      "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 31.44,
-      "read": "31% above its 52-week low"
+      "value": 29.2,
+      "read": "29% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -26.39,
-      "read": "26% below its 52-week high"
+      "value": -27.64,
+      "read": "28% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 418.77,
-      "pct": 4.21,
-      "read": "4% above its 200-day average \u2014 long-term uptrend"
+      "ma200": 418.3,
+      "pct": 2.55,
+      "read": "3% above its 200-day average \u2014 long-term uptrend"
     },
     "atr14": {
-      "value": 11.64,
-      "pct_of_price": 2.67,
+      "value": 10.99,
+      "pct_of_price": 2.56,
       "read": "Elevated volatility"
     },
     "rel_volume": {
-      "value": 0.5,
+      "value": 0.25,
       "read": "Light \u2014 quiet trading"
     },
     "mfi14": {
-      "value": 77.3,
+      "value": 76.7,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 332.02,
   "high_52w": 592.85,
-  "ma50": 431.04,
-  "ma200": 418.77
+  "ma50": 431.07,
+  "ma200": 418.3
 }

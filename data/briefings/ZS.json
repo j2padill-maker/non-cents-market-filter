@@ -2,7 +2,7 @@
   "ticker": "ZS",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-28T16:45:51.747600-08:00",
+  "generated_at": "2026-12-30T11:10:29.583106-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,6 +17,34 @@
   ],
   "news": [
     {
+      "headline": "3 Software Stocks Riding Rising Demand For AI Compliance Tools",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=bebeef9000ff7184fbc0e9833fbb88b6eca23c9626fb5f0d31703ded72b058b9",
+      "datetime": 1798572012,
+      "summary": "AI chiefs heading to Capitol Hill in February are likely to attract more than TV cameras. When Congress leans into AI safety, large tech platforms may face rising compliance pressure, and the companies that help manage risk, governance and monitoring start to look much more important. This article unpacks that shift and walks through three stocks exposed to this regulatory story that investors may"
+    },
+    {
+      "headline": "CrowdStrike Stock Has Soared 128% in 2026. Here\u2019s Where It Could Be by the End of 2027",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=e3d0f0b6477139324d94b3c08c2855204a253f584cf1f2944c5250134d508aa7",
+      "datetime": 1798565599,
+      "summary": "CrowdStrike more than doubled this year, yet analysts have stopped chasing it while a $43.9 billion Zscaler bet looms. What would the stock need to deliver to justify a 211x earnings multiple and keep climbing?"
+    },
+    {
+      "headline": "Cloudflare's Speedup Is Real, The Price Is The Risk",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=e7d76695503c9e00d54f7fd94697392ff62e2d8d714a5f1b0116d97b1ae2c615",
+      "datetime": 1798542021,
+      "summary": "If you are looking at Cloudflare now, you see a stock that nearly doubled over the past year, and you may worry that you have missed it. The business has kept speeding up, so the run is not just excitement. The harder part is the price, because buyers today are paying for years more of fast growth from a company that still loses money under standard accounting rules."
+    },
+    {
+      "headline": "Opinion: Security Stocks Go \u201cUp 100% Next Year,\u201d per SaaStr\u2019s Jason Lemkin. Palo Alto Holders Shouldn\u2019t Count On It",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=2c28f9b7c259a0c0f13e8aa803656def01744894c267c1c8b4c418fec17e6ec9",
+      "datetime": 1798524625,
+      "summary": "Key TakeawaysSaaStr founder Jason Lemkin predicted on 20VC that security stocks will be up 100% in 2027, with $12 billion to $20 billion tuck-in deals becoming normal. Palo Alto Networks trades at 114x forward earnings, nearly double its five-year average."
+    },
+    {
       "headline": "Why CrowdStrike Stock (CRWD) Could Stall Despite Strong Demand",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=030f95c7ed3cfc1677e665f2d835ed5bd4b705af6f95b704964445a70535a14b",
@@ -24,39 +52,11 @@
       "summary": "CrowdStrike (CRWD) stock could stall in 2027, in my view, as its rich valuation leaves little room for upside despite growing demand for the cybersecurity leader\u2019s software. Companies already paying CrowdStrike to defend against attacks powered by artificial intelligence (AI) are now turning to it to monitor their own AI tools, backed by the November 2026 launch of the AI Kill Switch in Falcon Gua"
     },
     {
-      "headline": "Cybersecurity ETFs to Buy Before 2027 as AI Chaos Reshapes Threat Landscape",
+      "headline": "Why 2027 Could Be a Big Year for These 3 Cybersecurity Stocks",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=a8f572c2b97ea199c57dfaf2215c302657c5392720af45e1b4789592a8dee1d1",
-      "datetime": 1798464060,
-      "summary": "AI-driven cyberattacks are surging fast. Discover four top cybersecurity ETFs poised for long-term growth heading into 2027."
-    },
-    {
-      "headline": "Tech Sector Outlook: 2026 Was Merely A Warning",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=0e8037df2fa0cefb7d9a59b01828445501d9f65051fa03207182206cab06dfa6",
-      "datetime": 1798454328,
-      "summary": "2027 investing outlook stresses valuation discipline; neocloud operating cash flow covered less than 30% of capex, while debt funded much of the rest."
-    },
-    {
-      "headline": "457 Reasons to Buy CrowdStrike Stock in 2027",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=58a396f70630d274f321d118c91a3e2b28722103acb7c0ea4878a771daf041fa",
-      "datetime": 1798401924,
-      "summary": "CrowdStrike has seen an increase AI-assisted cyberattack cases in 2026. Here's what record growth, the Zscaler deal, and new AI tools could mean for CRWD stock in 2027."
-    },
-    {
-      "headline": "Zscaler Stock Trades $5 Below CrowdStrike\u2019s Offer. Free Money or a Trap?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=afabf9fa441394f9c92b2a8a0f4fb3b40d42730939d0d969f3610d7506414174",
-      "datetime": 1798294064,
-      "summary": "CrowdStrike has promised to swap its shares for Zscaler's at a fixed ratio, yet the market still prices a discount. Who actually collects that gap, and what could turn a small edge into a painful loss?"
-    },
-    {
-      "headline": "\u201cCompete Each Other Into the Stone Age\u201d: Josh Brown\u2019s Warning for Cybersecurity Stocks",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=680797ec541f673aba3d7fa05969a5e54b7326c49df10573a06222477f5a038d",
-      "datetime": 1798293144,
-      "summary": "Palo Alto just crossed $500 and cybersecurity stocks have doubled in a year, yet one veteran investor sees a reckoning built into the industry's fat margins. Which vendor is most exposed, and which looks safest if the price war starts?"
+      "url": "https://finnhub.io/api/news?id=9eaf2cb21ef3d7e1ae65444079b4ff4cc6e5fc2cb9424c6cf0e4d35eebe8dcf0",
+      "datetime": 1798467600,
+      "summary": "AI-driven demand is fueling cybersecurity growth and consolidation, with Palo Alto Networks, CrowdStrike, and Fortinet pursuing platformization strategies and major acquisitions to expand services."
     }
   ],
   "filings": [
@@ -82,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-28",
+  "data_asof": "2026-12-30",
   "price": {
-    "last": 289.85,
-    "open": 287.9,
-    "prev_close": 289.42,
-    "move_day_pct": 0.15,
-    "move_open_close_pct": 0.68,
-    "move_week_pct": 1.9
+    "last": 305.17,
+    "open": 302.0,
+    "prev_close": 293.71,
+    "move_day_pct": 3.9,
+    "move_open_close_pct": 1.05,
+    "move_week_pct": 7.93
   },
   "indicators": {
     "rsi14": {
-      "value": 64.0,
+      "value": 69.2,
       "read": "Firm \u2014 approaching overbought"
     },
     "macd": {
-      "macd": 14.212,
-      "signal": 13.719,
-      "hist": 0.493,
-      "hist_prev": 0.545,
-      "read": "Bullish \u2014 MACD above signal"
+      "macd": 15.323,
+      "signal": 14.151,
+      "hist": 1.172,
+      "hist_prev": 0.556,
+      "read": "Bullish \u2014 MACD above signal, momentum building"
     },
     "bollinger_pctb": {
-      "upper": 304.26,
-      "lower": 246.01,
-      "mid": 275.14,
-      "pctb": 0.753,
-      "read": "Mid-band \u2014 no extreme"
+      "upper": 309.67,
+      "lower": 248.66,
+      "mid": 279.16,
+      "pctb": 0.926,
+      "read": "Near the upper band"
     },
     "pct_from_52w_low": {
-      "value": 145.53,
-      "read": "146% above its 52-week low"
+      "value": 158.51,
+      "read": "159% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -4.26,
-      "read": "Modestly below its 52-week high"
+      "value": 0.0,
+      "read": "At or near its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 179.51,
-      "pct": 61.47,
-      "read": "61% above its 200-day average \u2014 long-term uptrend"
+      "ma200": 180.96,
+      "pct": 68.64,
+      "read": "69% above its 200-day average \u2014 long-term uptrend"
     },
     "atr14": {
-      "value": 14.09,
-      "pct_of_price": 4.86,
+      "value": 14.12,
+      "pct_of_price": 4.63,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.2,
+      "value": 0.42,
       "read": "Light \u2014 quiet trading"
     },
     "mfi14": {
-      "value": 55.2,
+      "value": 59.4,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 118.05,
-  "high_52w": 302.75,
-  "ma50": 241.55,
-  "ma200": 179.51
+  "high_52w": 305.17,
+  "ma50": 245.13,
+  "ma200": 180.96
 }

@@ -2,7 +2,7 @@
   "ticker": "AVGO",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-28T16:45:52.733254-08:00",
+  "generated_at": "2026-12-30T11:10:31.336903-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,46 +17,46 @@
   ],
   "news": [
     {
-      "headline": "SITM Stock's Dip Pays Only If The Cash Follows",
+      "headline": "\u2018We Now Have Over 1.2M Blackwells, of Which 1M Are GB300s, Operational,\u2019 Says Elon Musk. NVIDIA Is Down 26% This Year. Here\u2019s What It Means for a 62-Year-Old With $200,000 in NVIDIA",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=aa30236d9f23f5bdf0206f6efea092e704eeb72a4bba3cf6d8c9bf9e06309598",
-      "datetime": 1798498397,
-      "summary": "Buying SiTime after a sharp fall has usually paid off, so a slip from its December high can look like another chance. The stock closed at about $158 on December 24, about 10% below its December 17 close. SiTime's past falls paid off while its sales were growing, and its sales are growing faster now than at any time in its record back to 2019. What a buyer has to count on today is the cash catching"
+      "url": "https://finnhub.io/api/news?id=ac96c2c46defb59443adcfa64ed78a1dbd0272ddd3a015c13cc3bbf7248ac627",
+      "datetime": 1798653152,
+      "summary": "One of the largest AI chip fleets on the planet runs on hardware from NVIDIA (NASDAQ:NVDA), yet NVIDIA stock has spent 2026 falling. SpaceX (NASDAQ:SPCX) founder Elon Musk wrote on X on December 30, \"No, we now have over 1.2M Blackwells, of which 1M are GB300s, operational.\" Musk was replying to a post that estimated [\u2026]"
     },
     {
-      "headline": "What Does Broadcom (AVGO) Joining AI Infrastructure Talks Mean As Debt Risk Rises?",
+      "headline": "Broadcom-Oracle Chip Financing Deal May Add Pressure on Nvidia, Wedbush Says",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=3868bfe2a1579db5ea1960a2896ac5db7223cd3454caa15ca5f59c231ddbcb4b",
-      "datetime": 1798488460,
-      "summary": "Broadcom (NasdaqGS:AVGO) joined Digital Infrastructure World and the Open Compute Project Foundation on a new collaboration focused on megawatt scale AI infrastructure deployments. The partnership involves Broadcom contributing networking and connectivity expertise to help define reference designs for large scale AI data center builds. Credit default swap contracts tied to debt issued by AI focuse"
+      "url": "https://finnhub.io/api/news?id=e0d0a20c001052702547c5cb38f8c80973c6f75dd4ec85bf83e28229be7b7cef",
+      "datetime": 1798650677,
+      "summary": "Broadcom's (AVGO) reported agreement to finance an Oracle (ORCL) data center project for OpenAI coul"
     },
     {
-      "headline": "Warren Buffett Wanted a Moat. This $12 Billion ETF Owns Only Companies Morningstar Says Have One, and Has Averaged About 13.8% a Year Since 2012",
+      "headline": "Why Oracle's New Chip Loan Could Point Some Investors To ETFs",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=2efca4c3f8cac4ad8215c61090c2eb8136ddaebccdaab86d800b63779100fb9b",
-      "datetime": 1798486406,
-      "summary": "A fund built on Buffett's favorite idea has drawn billions from investors, yet it has never beaten the plain S&P 500 index fund over any period we checked. So why would a retiree still consider it, and what does it cost to try?"
+      "url": "https://finnhub.io/api/news?id=0fb8d04b059897a3f73da1225f3f84895b3710097d7fdeeeb992123fd1310d14",
+      "datetime": 1798650583,
+      "summary": "You can own Oracle directly or hold it through a fund that owns Oracle alongside many other businesses. Owning a single stock means you feel that company\u2019s specific issues more sharply, such as Simply Wall St\u2019s flags on its high level of debt or its dividend not being well covered by free cash flows. A fund that includes Oracle spreads how much those risks can move your portfolio, and it also soft"
     },
     {
-      "headline": "Prediction: A $10,000 Investment in Broadcom Stock Will Be Worth This Much by Year-End 2027",
+      "headline": "Nvidia, Micron or Broadcom: Where Would $1,000 Go the Furthest?",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=3de22f78a183e863903503a6cea0b01b53d7e278839f0264e1ca516586039c0e",
-      "datetime": 1798483802,
-      "summary": "Broadcom has big upside potential heading into 2027."
+      "url": "https://finnhub.io/api/news?id=0833608ae37fbe758d26387912d8bec9c5ff7204a13ffb65b221c803f5eb88f2",
+      "datetime": 1798650190,
+      "summary": "One AI chip giant has sunk while its rivals have soared, and our price target model rates all three a buy at the same confidence. The real split shows up in how far a $1,000 bet could stretch."
     },
     {
-      "headline": "Is Broadcom Stock a Buy Right Now?",
+      "headline": "Companies Have Shifted to \u201cToken Minimization\u201d on AI Bills, per Dan Niles. That\u2019s Bad News for Nvidia and Anthropic",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=b1da10722c1384ea106b9844d6fbcdebea442ffa0bd0910844691221a6140e60",
-      "datetime": 1798482902,
-      "summary": "The chipmaking and software giant still has a bright future."
+      "url": "https://finnhub.io/api/news?id=6ce8a05faea8ed1cd7bb3f1645e945aadc3d934dc15bf4504622630e3157f155",
+      "datetime": 1798649550,
+      "summary": "Key TakeawaysTech investor Dan Niles says AI users have gone from maximizing their token use to minimizing it, as companies set their 2027 budgets. That\u2019s bad news for Nvidia and Anthropic."
     },
     {
-      "headline": "Nvidia Out-Earned Micron and Broadcom Combined in Free Cash Flow. Memory\u2019s Boom Still Trails Nvidia\u2019s",
+      "headline": "Top Midday Stories: SpaceX Covertly Used Anthropic AI Models to Train Grok; Oracle Arranges to Borrow $15.7 Billion to Buy OpenAI Chips",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=4ff7ec4c09cdf57b0e71f0963341ca823c3e3e7a4470676c4dd20c7cf288169f",
-      "datetime": 1798482378,
-      "summary": "Key TakeawaysNvidia (NVDA) generated $148. 7 billion in trailing free cash flow, compared with $136."
+      "url": "https://finnhub.io/api/news?id=b70fee99680935f4387b3c6107b7121b96d6bcf81360c9990f1ee858f6a23ae2",
+      "datetime": 1798648462,
+      "summary": "All three major US stock indexes were down in late-morning trading Wednesday, as investors look ahea"
     }
   ],
   "filings": [
@@ -82,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-28",
+  "data_asof": "2026-12-30",
   "price": {
-    "last": 404.12,
-    "open": 398.54,
-    "prev_close": 398.38,
-    "move_day_pct": 1.44,
-    "move_open_close_pct": 1.4,
-    "move_week_pct": 3.53
+    "last": 392.86,
+    "open": 399.75,
+    "prev_close": 397.98,
+    "move_day_pct": -1.29,
+    "move_open_close_pct": -1.72,
+    "move_week_pct": 1.01
   },
   "indicators": {
     "rsi14": {
-      "value": 67.8,
+      "value": 62.2,
       "read": "Firm \u2014 approaching overbought"
     },
     "macd": {
-      "macd": 19.149,
-      "signal": 12.563,
-      "hist": 6.587,
-      "hist_prev": 7.14,
+      "macd": 18.786,
+      "signal": 14.885,
+      "hist": 3.901,
+      "hist_prev": 5.388,
       "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 420.63,
-      "lower": 289.39,
-      "mid": 355.01,
-      "pctb": 0.874,
-      "read": "Near the upper band"
+      "upper": 428.9,
+      "lower": 293.71,
+      "mid": 361.3,
+      "pctb": 0.733,
+      "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 38.88,
-      "read": "39% above its 52-week low"
+      "value": 35.01,
+      "read": "35% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -15.64,
-      "read": "16% below its 52-week high"
+      "value": -17.99,
+      "read": "18% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 368.37,
-      "pct": 9.7,
-      "read": "10% above its 200-day average \u2014 long-term uptrend"
+      "ma200": 369.11,
+      "pct": 6.44,
+      "read": "6% above its 200-day average \u2014 long-term uptrend"
     },
     "atr14": {
-      "value": 17.07,
-      "pct_of_price": 4.22,
+      "value": 15.94,
+      "pct_of_price": 4.06,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.46,
+      "value": 0.23,
       "read": "Light \u2014 quiet trading"
     },
     "mfi14": {
-      "value": 88.7,
+      "value": 83.5,
       "read": "Overbought \u2014 money flowing in"
     }
   },
   "low_52w": 290.99,
   "high_52w": 479.05,
-  "ma50": 338.76,
-  "ma200": 368.37
+  "ma50": 341.33,
+  "ma200": 369.11
 }

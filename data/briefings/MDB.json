@@ -2,7 +2,7 @@
   "ticker": "MDB",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-28T16:45:35.855957-08:00",
+  "generated_at": "2026-12-30T11:09:58.878342-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,6 +17,34 @@
   ],
   "news": [
     {
+      "headline": "DDOG Stock Has Rallied 43% \u2014 Analyst Says Datadog\u2019s AI Opportunity Faces A New Challenge Heading Into 2027",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=22f0ef13671a08a2b0f99af3555e1577420b7aae954363f6b66701c3484ece15",
+      "datetime": 1798617149,
+      "summary": "Morningstar cut Datadog\u2019s economic moat, warning that rising competition and autonomous AI agents threaten pricing power."
+    },
+    {
+      "headline": "MongoDB: Accelerating Growth And Profitability - Positioned To Gain From AI Revolution",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=0234a599214457f1dce2a10d0e1392f9cebd4007f15a2e0365e92628705f94ba",
+      "datetime": 1798540598,
+      "summary": "The bull case for MongoDB: Atlas growth held at 29%, with GAAP profitability expected this year and 100\u00e2\u0080\u0093200 basis points of annual margin expansion."
+    },
+    {
+      "headline": "3 US Software Stocks Worth Watching If Lower Rates Lift Growth Valuations",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=eabb2983b678fed851c5d917ff849aa55bbfa1bfd094ef700f07736dc571135d",
+      "datetime": 1798488502,
+      "summary": "AI spending has gone from story to macro driver, reshaping growth, rates, and expectations for what comes next. Now that forecasts point to slower AI investment after 2027 and the prospect of lower yields and Fed cuts, investors face a rare reset moment that could reward patience or punish complacency. This article unpacks that setup and walks through three US growth stocks that look closely tied "
+    },
+    {
+      "headline": "MDB vs. ORCL: Which Stock Is a Better Bet on AI-Driven Database Growth?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=d83fa93ce2306c6c54172c74c081a53715d56048ccf66a80baed15d7bfd20857",
+      "datetime": 1798473480,
+      "summary": "MongoDB and Oracle are gaining from AI-driven database demand, but earnings growth, capital spending and valuation set their investment cases apart."
+    },
+    {
       "headline": "How Low Can MongoDB Stock Go From Here?",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=d968042a82b055b872e11fa605ea4c54406c0dbe450684af0b273dc31abd3b18",
@@ -29,13 +57,6 @@
       "url": "https://finnhub.io/api/news?id=5c72f3c9917a227a5dbe0fb9071e595e7eb15f0c21e9216cfcfe3a8f19d8ead9",
       "datetime": 1798036380,
       "summary": "MDB's record additions of seven-figure customers and expanding Atlas adoption strengthen its enterprise growth prospects."
-    },
-    {
-      "headline": "3 Beaten-Down Stocks for 2027 With an Earnings Turnaround to Watch",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=04174c1d372805073904e7911aa1a02bb2b7e8383920379264f3b6869c679700",
-      "datetime": 1798033740,
-      "summary": "Ameresco, MongoDB and Planet Labs have slumped, but higher earnings estimates point to possible 2027 turnarounds."
     }
   ],
   "filings": [
@@ -61,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-28",
+  "data_asof": "2026-12-30",
   "price": {
-    "last": 282.14,
-    "open": 279.3,
-    "prev_close": 282.11,
-    "move_day_pct": 0.01,
-    "move_open_close_pct": 1.02,
-    "move_week_pct": 4.35
+    "last": 284.2,
+    "open": 283.65,
+    "prev_close": 279.66,
+    "move_day_pct": 1.62,
+    "move_open_close_pct": 0.19,
+    "move_week_pct": 0.58
   },
   "indicators": {
     "rsi14": {
-      "value": 47.7,
+      "value": 49.1,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -8.956,
-      "signal": -13.875,
-      "hist": 4.919,
-      "hist_prev": 4.853,
+      "macd": -6.862,
+      "signal": -11.538,
+      "hist": 4.676,
+      "hist_prev": 4.671,
       "read": "Bullish \u2014 MACD above signal, momentum building"
     },
     "bollinger_pctb": {
-      "upper": 317.11,
-      "lower": 231.44,
-      "mid": 274.27,
-      "pctb": 0.592,
-      "read": "Mid-band \u2014 no extreme"
+      "upper": 289.86,
+      "lower": 248.69,
+      "mid": 269.27,
+      "pctb": 0.863,
+      "read": "Near the upper band"
     },
     "pct_from_52w_low": {
-      "value": 24.87,
-      "read": "25% above its 52-week low"
+      "value": 25.78,
+      "read": "26% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -40.26,
+      "value": -39.83,
       "read": "40% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 328.65,
-      "pct": -14.15,
+      "ma200": 328.83,
+      "pct": -13.57,
       "read": "14% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 13.8,
-      "pct_of_price": 4.89,
+      "value": 13.17,
+      "pct_of_price": 4.63,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.42,
+      "value": 0.3,
       "read": "Light \u2014 quiet trading"
     },
     "mfi14": {
-      "value": 72.3,
+      "value": 69.3,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 225.95,
   "high_52w": 472.29,
-  "ma50": 312.31,
-  "ma200": 328.65
+  "ma50": 309.86,
+  "ma200": 328.83
 }

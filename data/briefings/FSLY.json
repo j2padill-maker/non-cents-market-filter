@@ -2,7 +2,7 @@
   "ticker": "FSLY",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-28T16:45:53.910160-08:00",
+  "generated_at": "2026-12-30T11:10:33.123024-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,18 +17,18 @@
   ],
   "news": [
     {
+      "headline": "3 AI Software Stocks Investors Are Watching As Chip Controls Reshape Demand",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=798929df4eac969a10cce72a702b3033239a74d7ae16c8519f796fb52bbe1530",
+      "datetime": 1798445150,
+      "summary": "Fresh criminal charges against Megaspeed and rising scrutiny on Nvidia\u2019s chip flows to China are forcing investors to rethink how AI infrastructure gets built, funded and supplied. Supply chains are being rewired in real time, and capital tends to follow those shifts. This article walks through three stocks from our Developed-Market AI Infrastructure Enablers screener that appear positively expose"
+    },
+    {
       "headline": "Fastly vs. SentinelOne: Which Cloud Tech Stock Is a Better Buy for 2027?",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=2a3be4f0d4f92b381ee23c03f6af938d6ef744b55342a68367aefa365b4b9071",
       "datetime": 1798044361,
       "summary": "Fastly posted 22% revenue growth in the 12 months ended Sept. 30, while SentinelOne reported 21% growth over its latest twelve months."
-    },
-    {
-      "headline": "Why Aggressive Growth Investors May Want To Consider Fastly",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=2cbd739e4fd3435d7122ab9a255efe11db9b0fad4505cbb922f45eeb8b90969b",
-      "datetime": 1797924452,
-      "summary": "The bull case for Fastly: security reached 22% of revenue and outgrew other services, with 20% revenue growth and positive free cash flow."
     }
   ],
   "filings": [
@@ -54,63 +54,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-28",
+  "data_asof": "2026-12-30",
   "price": {
-    "last": 20.32,
-    "open": 19.99,
-    "prev_close": 20.34,
-    "move_day_pct": -0.1,
-    "move_open_close_pct": 1.65,
-    "move_week_pct": -4.02
+    "last": 21.75,
+    "open": 20.98,
+    "prev_close": 20.31,
+    "move_day_pct": 7.07,
+    "move_open_close_pct": 3.65,
+    "move_week_pct": 6.23
   },
   "indicators": {
     "rsi14": {
-      "value": 54.8,
-      "read": "Neutral"
+      "value": 61.0,
+      "read": "Firm \u2014 approaching overbought"
     },
     "macd": {
-      "macd": 0.452,
-      "signal": 0.188,
-      "hist": 0.264,
-      "hist_prev": 0.32,
-      "read": "Bullish \u2014 MACD above signal"
+      "macd": 0.565,
+      "signal": 0.306,
+      "hist": 0.259,
+      "hist_prev": 0.213,
+      "read": "Bullish \u2014 MACD above signal, momentum building"
     },
     "bollinger_pctb": {
-      "upper": 21.75,
-      "lower": 16.88,
-      "mid": 19.32,
-      "pctb": 0.706,
-      "read": "Mid-band \u2014 no extreme"
+      "upper": 22.08,
+      "lower": 17.2,
+      "mid": 19.64,
+      "pctb": 0.931,
+      "read": "Near the upper band"
     },
     "pct_from_52w_low": {
-      "value": 155.28,
-      "read": "155% above its 52-week low"
+      "value": 173.18,
+      "read": "173% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -39.34,
-      "read": "39% below its 52-week high"
+      "value": -35.09,
+      "read": "35% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 22.18,
-      "pct": -8.39,
-      "read": "8% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 22.15,
+      "pct": -1.83,
+      "read": "2% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 1.32,
-      "pct_of_price": 6.49,
+      "value": 1.35,
+      "pct_of_price": 6.19,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.56,
+      "value": 0.7,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 58.7,
+      "value": 64.9,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 7.96,
   "high_52w": 33.5,
-  "ma50": 19.51,
-  "ma200": 22.18
+  "ma50": 19.44,
+  "ma200": 22.15
 }

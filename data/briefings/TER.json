@@ -2,7 +2,7 @@
   "ticker": "TER",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-28T16:45:48.982638-08:00",
+  "generated_at": "2026-12-30T11:10:24.508486-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,46 +17,46 @@
   ],
   "news": [
     {
-      "headline": "MKSI vs. TER: Which Stock Is the Better Value Option?",
+      "headline": "KLA and Teradyne Are Both Down 55% From Their Highs: Which Is the Better Buy?",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=ecf2d865cc0db244b44cc5d4fa4bd7be16b35fc1909b80bd34f4f4cfc266e5e1",
-      "datetime": 1798472402,
-      "summary": "MKSI vs. TER: Which Stock Is the Better Value Option?"
+      "url": "https://finnhub.io/api/news?id=c6ea13cfc8bd5d44cc6760538d44f12565daa221bf35f771d722d4ff1b074318",
+      "datetime": 1798641638,
+      "summary": "Key TakeawaysKLA (KLAC) closed at $139. 43 on December 29, 54."
     },
     {
-      "headline": "Chip Earnings Face a Breadth Test as Semiconductor Rebound Stays Selective",
+      "headline": "Lam Stock Is Down $16 Since The China Chip Vote. New Tariffs Could Hurt It More",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=abfc40ff9cd5167b16f336c5ea98b3207cbe8f15308f9c16219a7da3de4c8d07",
+      "datetime": 1798635312,
+      "summary": "If you own a chip fund such as SMH, you probably own Lam Research. It makes the machines that make chips, and about a third of its sales come from China. In late December Congress voted to limit chip sales to China. Lam's stock is down $16, or 8%, since the last close before that vote. It closed at $181.22 on Tuesday, December 29."
+    },
+    {
+      "headline": "Stock Market Today: Alphabet Hack (GOOGL), Micron Slide (MU) and a Death Cross (SPY) Weigh on Wall Street",
       "source": "ChartMill",
-      "url": "https://finnhub.io/api/news?id=5d28f3b5fcefa1cbeea30faf89b0e0854084a7a372c6ea2cb15427e64a39f50b",
-      "datetime": 1798464973,
-      "summary": "Semiconductor earnings will test whether the rebound is broadening beyond AI leaders, with AVGO, MRVL, AMD, TER and QCOM in focus as growth and momentum diverge."
+      "url": "https://finnhub.io/api/news?id=137b794b5498ae9d03f45dc452f2bb44c8fa280913db1cb9fdc1b10256b64bee",
+      "datetime": 1798627953,
+      "summary": "Wall Street fell for a second day on December 29. Alphabet disclosed a hack of its Gemini code, Micron lost ground for a seventh session and a weak Treasury auction pushed yields up. Moderna and cybersecurity stocks went the other way."
     },
     {
-      "headline": "US Stock Market Today: S&P 500 Futures Slip As Higher Yields Temper Risk Appetite",
+      "headline": "Teradyne (TER) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=64e6fc9cc55add56436d04b15b3ec24cde2d6865733953f981e317868cdf5396",
-      "datetime": 1798463252,
-      "summary": "The Morning Bull - US Market Morning Update Monday, Dec, 28 2026 US stocks are set for a softer open, with the US Market tone shaped mainly by interest rates. A slight uptick in borrowing costs is pressuring index futures after a strong finish to last week. The 10 year Treasury yield is at 5.04%, while the 30 year mortgage rate sits at 7.21%. Those levels keep the focus on how restrictive policy s"
+      "url": "https://finnhub.io/api/news?id=eba90dcd4fe79bbb800eaf665d33ea24764d77215d952b716f641f60ec8bb49b",
+      "datetime": 1798581605,
+      "summary": "In the closing of the recent trading day, Teradyne (TER) stood at $220.31, denoting a -3.4% move from the preceding trading day."
     },
     {
-      "headline": "What Moved Markets This Week",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=7c13dc8fc69bd9d7163fed8244d0165c5eecf321712d12fc73f4129a5dd337eb",
-      "datetime": 1798267450,
-      "summary": ""
+      "headline": "S&P 500 Top Movers: Today's US Session Gainers and Losers",
+      "source": "ChartMill",
+      "url": "https://finnhub.io/api/news?id=d00bf93e304b6a73ff3f8b9b42661ccd0905a1cd34f6956ae3bdb64b3521a6e7",
+      "datetime": 1798574734,
+      "summary": "S&P 500 top movers in today's US session: Moderna and Okta led gainers, while Reddit and Micron led decliners among index components."
     },
     {
-      "headline": "\u201cI\u2019m Going to Sign It\u201d: Trump Folds on the China Chip Bill He Said Was Crashing Chip Stocks",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=c9318f938749825521ed5ff6c362af0c7da829e986477d9ac5e5130de34a2552",
-      "datetime": 1798201035,
-      "summary": "Two days after warning the bill could sink chip stocks, the president promised to sign it anyway. Yet NVIDIA climbed while equipment makers slid, and one clause leaves Trump quietly in control of how much China still gets."
-    },
-    {
-      "headline": "Teradyne (TER) Stock May Trade At A Premium On Robotics Profit News",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=98a8edfa2ce8bc7b2a14158d2ee8df82734ed9652b9780a556a55a550a97ab11",
-      "datetime": 1798182546,
-      "summary": "Teradyne has climbed a long way over the past few years, and the question now is whether the current US$220.35 share price is properly anchored to the cash flows the company can generate. After that kind of run, price action alone does not tell you if the cash coming off the business still lines up with what the market is paying. Over the past 3 years the stock has gained 101.6%, which puts a lot "
+      "headline": "S&P 500 Gap-Down Stocks in Today's Session",
+      "source": "ChartMill",
+      "url": "https://finnhub.io/api/news?id=8b168431b33ed8ecc2787d5f089c04df64e2b5d4b1c49e06b4e688532df50f6c",
+      "datetime": 1798558535,
+      "summary": "S&P 500 stocks that gapped lower and traded down today include TER, RDDT, VTRS, NCLH, MU, DG, RL, INVH, PODD and BSX, with session declines ranging from 3.17% to 1.67%."
     }
   ],
   "filings": [
@@ -82,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-28",
+  "data_asof": "2026-12-30",
   "price": {
-    "last": 228.06,
-    "open": 217.4,
-    "prev_close": 220.35,
-    "move_day_pct": 3.5,
-    "move_open_close_pct": 4.91,
-    "move_week_pct": -7.1
+    "last": 217.62,
+    "open": 221.73,
+    "prev_close": 220.31,
+    "move_day_pct": -1.22,
+    "move_open_close_pct": -1.85,
+    "move_week_pct": -2.81
   },
   "indicators": {
     "rsi14": {
-      "value": 46.5,
+      "value": 43.2,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -6.556,
-      "signal": -8.416,
-      "hist": 1.86,
-      "hist_prev": 2.036,
+      "macd": -7.257,
+      "signal": -7.937,
+      "hist": 0.68,
+      "hist_prev": 1.235,
       "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 257.16,
-      "lower": 207.37,
-      "mid": 232.26,
-      "pctb": 0.416,
+      "upper": 254.62,
+      "lower": 205.18,
+      "mid": 229.9,
+      "pctb": 0.252,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 18.04,
-      "read": "18% above its 52-week low"
+      "value": 12.64,
+      "read": "Just off its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -52.82,
-      "read": "53% below its 52-week high"
+      "value": -54.98,
+      "read": "55% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 339.31,
-      "pct": -32.79,
-      "read": "33% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 338.58,
+      "pct": -35.72,
+      "read": "36% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 16.56,
-      "pct_of_price": 7.26,
+      "value": 15.36,
+      "pct_of_price": 7.06,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.78,
-      "read": "Roughly average volume"
+      "value": 0.25,
+      "read": "Light \u2014 quiet trading"
     },
     "mfi14": {
-      "value": 45.0,
+      "value": 41.0,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 193.21,
   "high_52w": 483.35,
-  "ma50": 252.31,
-  "ma200": 339.31
+  "ma50": 247.87,
+  "ma200": 338.58
 }
