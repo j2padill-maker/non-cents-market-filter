@@ -2,7 +2,7 @@
   "ticker": "DDOG",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-30T11:10:12.088819-08:00",
+  "generated_at": "2026-12-30T16:46:31.007680-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,13 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "What Do Palantir's Contract Liabilities Reveal About Future Growth?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=5757c856005d26cc78e0f5a72cf171227d9a6d68dee9fdd5676761526c7f2006",
+      "datetime": 1798653000,
+      "summary": "PLTR's contract liabilities are rising even as revenues from its opening balance account for a smaller share of sales. What does this mean for growth?"
+    },
     {
       "headline": "Snowflake Was Left for Dead. Now It\u2019s Up 40% in 2026, and Our Model Sees 46% More",
       "source": "Yahoo",
@@ -50,13 +57,6 @@
       "url": "https://finnhub.io/api/news?id=b6048b109b7135abded7d239f8c5a1a2133bfbff8f5d01d3f5ac498ea636761d",
       "datetime": 1798635312,
       "summary": "It is easy to read Datadog's forecast for the December quarter as a sign that its fast growth is fading, with the stock still about a third below its highest close of the past year. The forecast does call for slower growth, but Datadog built it by counting its largest customer only at the minimum that customer has agreed to spend. So the question for a buyer is how the rest of the business is grow"
-    },
-    {
-      "headline": "1 Glorious Growth Stock Down 33% to Buy Hand Over Fist in January",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=5889b4708dc783232d69013c3f5510d24c7dbf506d98b0697494f46ff5360b92",
-      "datetime": 1798633502,
-      "summary": "This company's expanding portfolio of software products are increasingly important in the artificial intelligence era."
     }
   ],
   "filings": [
@@ -84,56 +84,56 @@
   "status": "ok",
   "data_asof": "2026-12-30",
   "price": {
-    "last": 202.15,
+    "last": 202.44,
     "open": 198.16,
     "prev_close": 195.04,
-    "move_day_pct": 3.65,
-    "move_open_close_pct": 2.01,
-    "move_week_pct": 2.9
+    "move_day_pct": 3.79,
+    "move_open_close_pct": 2.16,
+    "move_week_pct": 3.05
   },
   "indicators": {
     "rsi14": {
-      "value": 56.4,
+      "value": 56.6,
       "read": "Neutral"
     },
     "macd": {
-      "macd": 2.047,
-      "signal": -0.426,
-      "hist": 2.473,
+      "macd": 2.07,
+      "signal": -0.421,
+      "hist": 2.491,
       "hist_prev": 2.444,
       "read": "Bullish \u2014 MACD above signal, momentum building"
     },
     "bollinger_pctb": {
-      "upper": 210.31,
-      "lower": 168.81,
-      "mid": 189.56,
-      "pctb": 0.803,
+      "upper": 210.36,
+      "lower": 168.79,
+      "mid": 189.57,
+      "pctb": 0.81,
       "read": "Near the upper band"
     },
     "pct_from_52w_low": {
-      "value": 97.0,
+      "value": 97.28,
       "read": "97% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -31.07,
+      "value": -30.97,
       "read": "31% below its 52-week high"
     },
     "price_vs_ma200": {
       "ma200": 211.0,
-      "pct": -4.19,
+      "pct": -4.06,
       "read": "4% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
       "value": 10.68,
-      "pct_of_price": 5.28,
+      "pct_of_price": 5.27,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.5,
-      "read": "Light \u2014 quiet trading"
+      "value": 0.79,
+      "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 57.7,
+      "value": 58.6,
       "read": "Neutral money flow"
     }
   },

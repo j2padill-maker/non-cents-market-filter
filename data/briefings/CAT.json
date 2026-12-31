@@ -2,7 +2,7 @@
   "ticker": "CAT",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-30T11:10:36.821173-08:00",
+  "generated_at": "2026-12-30T16:46:50.810715-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,20 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "Caterpillar (CAT) Dips More Than Broader Market: What You Should Know",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=b004e96019877256f4e8b0c3a4625dc3445a4b079dbb8e4ba472f9a447041c4f",
+      "datetime": 1798667103,
+      "summary": "Caterpillar (CAT) concluded the recent trading session at $574.12, signifying a -1.69% move from its prior day's close."
+    },
+    {
+      "headline": "Atlas Energy Solutions Expands Cost Reimbursement Agreement and Upsizes Bridge Facility",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=4def530d38f29b6e910c5203aefd51f3d18bd8980907ac0ac66522af45f5bc68",
+      "datetime": 1798665300,
+      "summary": "AUSTIN, Texas, December 30, 2026--Atlas Energy Solutions Inc. (NYSE: AESI) (\"Atlas\" or the \"Company\") today announced that it has amended one of its previously announced Cost Reimbursement Agreements (\"CRA\") with a leading frontier AI lab to include an additional 328 megawatts of generating capacity, representing the entirety of Atlas\u2019 2027 allocation under the Global Framework Agreement with Cate"
+    },
     {
       "headline": "These 3 Industrial Giants Generate More Cash Than They Need to Cover Their Dividends",
       "source": "Yahoo",
@@ -43,20 +57,6 @@
       "url": "https://finnhub.io/api/news?id=e6876d2201f1da4d4df1db45479375c1743da874d4c7e5660a9abd6521c229d7",
       "datetime": 1798562216,
       "summary": "Key TakeawaysCaterpillar is down 45% from its June 30 high. GE Vernova and Vertiv fell too as investors pulled back from AI-power stocks."
-    },
-    {
-      "headline": "The stock market's geopolitical blind spot may cost it a year-end rally",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=1253f1368b861306f21c33d918b4f3c5e4a6732a8833cc55be1485bd3106c1b1",
-      "datetime": 1798555540,
-      "summary": "Yahoo Finance Executive Editor Brian Sozzi makes the case for why investors shouldn't act surprised when the blowback of geopolitical events \u2014 US airstrikes on Cuba, growing trade tensions with China over chip export controls \u2014 comes back to haunt the market's year-end rally (^DJI, ^IXIC, ^GSPC)."
-    },
-    {
-      "headline": "Why Caterpillar Is More Than A Data-Center Power Stock",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=b6cb448954979fbf6e47caae07e829e55e20ee531bb4fe79c27b5b326cfd6433",
-      "datetime": 1798549816,
-      "summary": "It's easy to think of Caterpillar today as a maker of power equipment for data centers, and that is what management talked up on its October 29 call. Sales of its power-generation equipment to end customers grew 75% in the September quarter, driven by turbines and large engines for data centers, management said. What management no longer emphasizes is the merchandising programs it credited in 2025"
     }
   ],
   "filings": [
@@ -84,56 +84,56 @@
   "status": "ok",
   "data_asof": "2026-12-30",
   "price": {
-    "last": 574.01,
+    "last": 574.12,
     "open": 583.5,
     "prev_close": 584.0,
-    "move_day_pct": -1.71,
-    "move_open_close_pct": -1.63,
-    "move_week_pct": -0.05
+    "move_day_pct": -1.69,
+    "move_open_close_pct": -1.61,
+    "move_week_pct": -0.03
   },
   "indicators": {
     "rsi14": {
-      "value": 48.6,
+      "value": 48.7,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -2.851,
-      "signal": -9.01,
-      "hist": 6.159,
+      "macd": -2.842,
+      "signal": -9.008,
+      "hist": 6.166,
       "hist_prev": 7.473,
       "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 611.05,
+      "upper": 611.06,
       "lower": 524.17,
-      "mid": 567.61,
-      "pctb": 0.574,
+      "mid": 567.62,
+      "pctb": 0.575,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 12.45,
+      "value": 12.47,
       "read": "Just off its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -45.87,
+      "value": -45.86,
       "read": "46% below its 52-week high"
     },
     "price_vs_ma200": {
       "ma200": 779.43,
-      "pct": -26.36,
+      "pct": -26.34,
       "read": "26% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 17.97,
-      "pct_of_price": 3.13,
+      "value": 18.11,
+      "pct_of_price": 3.16,
       "read": "Elevated volatility"
     },
     "rel_volume": {
-      "value": 0.22,
+      "value": 0.45,
       "read": "Light \u2014 quiet trading"
     },
     "mfi14": {
-      "value": 56.4,
+      "value": 55.4,
       "read": "Neutral money flow"
     }
   },

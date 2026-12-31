@@ -2,7 +2,7 @@
   "ticker": "AVGO",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-30T11:10:31.336903-08:00",
+  "generated_at": "2026-12-30T16:46:46.327216-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,46 +17,46 @@
   ],
   "news": [
     {
-      "headline": "\u2018We Now Have Over 1.2M Blackwells, of Which 1M Are GB300s, Operational,\u2019 Says Elon Musk. NVIDIA Is Down 26% This Year. Here\u2019s What It Means for a 62-Year-Old With $200,000 in NVIDIA",
+      "headline": "Oracle Could Borrow $15.7 Billion at 5.5% for OpenAI's Chips",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=ac96c2c46defb59443adcfa64ed78a1dbd0272ddd3a015c13cc3bbf7248ac627",
-      "datetime": 1798653152,
-      "summary": "One of the largest AI chip fleets on the planet runs on hardware from NVIDIA (NASDAQ:NVDA), yet NVIDIA stock has spent 2026 falling. SpaceX (NASDAQ:SPCX) founder Elon Musk wrote on X on December 30, \"No, we now have over 1.2M Blackwells, of which 1M are GB300s, operational.\" Musk was replying to a post that estimated [\u2026]"
+      "url": "https://finnhub.io/api/news?id=17b71ecb686026b29f95cce9ae61cae3339a555392e3bfd15711eb3c9549dba1",
+      "datetime": 1798668459,
+      "summary": "Oracle's quarterly report describes the supplier loan, and none of it had been used by November 30."
     },
     {
-      "headline": "Broadcom-Oracle Chip Financing Deal May Add Pressure on Nvidia, Wedbush Says",
+      "headline": "Hydra Host co-founder thinks OpenAI Jalapeno chip unlikely to dent Nvidia's lead",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=e0d0a20c001052702547c5cb38f8c80973c6f75dd4ec85bf83e28229be7b7cef",
-      "datetime": 1798650677,
-      "summary": "Broadcom's (AVGO) reported agreement to finance an Oracle (ORCL) data center project for OpenAI coul"
+      "url": "https://finnhub.io/api/news?id=2ee94ecfc0574bc3dc461363808d400ccd54d2d5ed62f301cbfaa42effe79966",
+      "datetime": 1798668300,
+      "summary": "Hydra Host co-founder Aaron Ginn joins Yahoo Finance's Deirdre Bosa to discuss Oracle's (ORCL) $15.7 billion borrowing from Broadcom (AVGO), OpenAI's (OPAI.PVT) custom chips, GPU pricing, and the chip export controls bill."
     },
     {
-      "headline": "Why Oracle's New Chip Loan Could Point Some Investors To ETFs",
+      "headline": "OpenAI's chip bet could change its IPO story",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=0fb8d04b059897a3f73da1225f3f84895b3710097d7fdeeeb992123fd1310d14",
-      "datetime": 1798650583,
-      "summary": "You can own Oracle directly or hold it through a fund that owns Oracle alongside many other businesses. Owning a single stock means you feel that company\u2019s specific issues more sharply, such as Simply Wall St\u2019s flags on its high level of debt or its dividend not being well covered by free cash flows. A fund that includes Oracle spreads how much those risks can move your portfolio, and it also soft"
+      "url": "https://finnhub.io/api/news?id=35e40c1ecaf5b3113a0d999021a580061e992bd0488086a6fa53116a6f54969a",
+      "datetime": 1798668235,
+      "summary": "Google (GOOG) showed with Gemini 4 Neon how custom silicon can deliver an edge on cost and pricing, and now OpenAI (OPAI.PVT) wants the same with Jalape\u00f1o. Deirdre Bosa argues the chip may not fix OpenAI's (OPAI.PVT) losses before an IPO, but it could change the narrative. Daniel Newman, CEO of The Futurum Group, joins to discuss the chip race and the Big Tech balance sheets behind it."
     },
     {
-      "headline": "Nvidia, Micron or Broadcom: Where Would $1,000 Go the Furthest?",
+      "headline": "Oracle Is \u201cDone With the Capital Raising\u201d for Four Years, per Jim Lebenthal. That Takes Away the Bears\u2019 Favorite Argument",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=0833608ae37fbe758d26387912d8bec9c5ff7204a13ffb65b221c803f5eb88f2",
-      "datetime": 1798650190,
-      "summary": "One AI chip giant has sunk while its rivals have soared, and our price target model rates all three a buy at the same confidence. The real split shows up in how far a $1,000 bet could stretch."
+      "url": "https://finnhub.io/api/news?id=30f7cf989c36e999f7f66536f4aa4ee38a2b526295bf4047ac7b1f5342fb5319",
+      "datetime": 1798667436,
+      "summary": "Key TakeawaysOracle Corporation (ORCL) says its $20 billion capital raise completes funding for its planned investment cycle through fiscal 2030, excluding debt refinancing. Broadcom (AVGO) reportedly agreed to lend Oracle up to $15."
     },
     {
-      "headline": "Companies Have Shifted to \u201cToken Minimization\u201d on AI Bills, per Dan Niles. That\u2019s Bad News for Nvidia and Anthropic",
+      "headline": "A \u201cShortage of DSP Chips\u201d Is Credo\u2019s Opening Against Marvell\u2019s Estimated 60% to 70% Share",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=6ce8a05faea8ed1cd7bb3f1645e945aadc3d934dc15bf4504622630e3157f155",
-      "datetime": 1798649550,
-      "summary": "Key TakeawaysTech investor Dan Niles says AI users have gone from maximizing their token use to minimizing it, as companies set their 2027 budgets. That\u2019s bad news for Nvidia and Anthropic."
+      "url": "https://finnhub.io/api/news?id=990d9a40af968d5a529ee5bc09a4710e9a9eec707a72838f3d7af8eb09648ab4",
+      "datetime": 1798666598,
+      "summary": "Key TakeawaysCredo Technology (CRDO) has an opening as shortages squeeze a high-end optical DSP market where Marvell Technology (MRVL) holds an estimated 60% to 70% share. Broadcom (AVGO) accounts for another 20% to 30% of the market, while Applied Optoelectronics (AAOI) has qualified two 1."
     },
     {
-      "headline": "Top Midday Stories: SpaceX Covertly Used Anthropic AI Models to Train Grok; Oracle Arranges to Borrow $15.7 Billion to Buy OpenAI Chips",
+      "headline": "Why Broadcom\u2019s $15.7B AI Loan Deserves a Closer Look",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=b70fee99680935f4387b3c6107b7121b96d6bcf81360c9990f1ee858f6a23ae2",
-      "datetime": 1798648462,
-      "summary": "All three major US stock indexes were down in late-morning trading Wednesday, as investors look ahea"
+      "url": "https://finnhub.io/api/news?id=54bae536c0c595d9a26207cd274d237ead91118ad3884348faf03b09fa8d88f7",
+      "datetime": 1798666380,
+      "summary": "Most people who own Broadcom picture its AI chip business simply. A big tech company orders custom chips, Broadcom ships them, and the cash comes in. Broadcom's own annual report complicates that picture. It says that in October the company agreed to lend a customer up to $15.7 billion so that customer could buy its AI racks. Broadcom can afford that loan, but its books already show sales running "
     }
   ],
   "filings": [
@@ -84,61 +84,61 @@
   "status": "ok",
   "data_asof": "2026-12-30",
   "price": {
-    "last": 392.86,
+    "last": 393.69,
     "open": 399.75,
     "prev_close": 397.98,
-    "move_day_pct": -1.29,
-    "move_open_close_pct": -1.72,
-    "move_week_pct": 1.01
+    "move_day_pct": -1.08,
+    "move_open_close_pct": -1.52,
+    "move_week_pct": 1.22
   },
   "indicators": {
     "rsi14": {
-      "value": 62.2,
+      "value": 62.6,
       "read": "Firm \u2014 approaching overbought"
     },
     "macd": {
-      "macd": 18.786,
-      "signal": 14.885,
-      "hist": 3.901,
+      "macd": 18.852,
+      "signal": 14.898,
+      "hist": 3.954,
       "hist_prev": 5.388,
       "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 428.9,
-      "lower": 293.71,
-      "mid": 361.3,
-      "pctb": 0.733,
+      "upper": 429.02,
+      "lower": 293.67,
+      "mid": 361.35,
+      "pctb": 0.739,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 35.01,
+      "value": 35.29,
       "read": "35% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -17.99,
+      "value": -17.82,
       "read": "18% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 369.11,
-      "pct": 6.44,
-      "read": "6% above its 200-day average \u2014 long-term uptrend"
+      "ma200": 369.12,
+      "pct": 6.66,
+      "read": "7% above its 200-day average \u2014 long-term uptrend"
     },
     "atr14": {
-      "value": 15.94,
-      "pct_of_price": 4.06,
+      "value": 16.08,
+      "pct_of_price": 4.08,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.23,
-      "read": "Light \u2014 quiet trading"
+      "value": 0.51,
+      "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 83.5,
+      "value": 81.8,
       "read": "Overbought \u2014 money flowing in"
     }
   },
   "low_52w": 290.99,
   "high_52w": 479.05,
-  "ma50": 341.33,
-  "ma200": 369.11
+  "ma50": 341.35,
+  "ma200": 369.12
 }

@@ -2,7 +2,7 @@
   "ticker": "GNRC",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-30T11:10:16.061555-08:00",
+  "generated_at": "2026-12-30T16:46:34.125463-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -84,61 +84,61 @@
   "status": "ok",
   "data_asof": "2026-12-30",
   "price": {
-    "last": 236.75,
+    "last": 238.77,
     "open": 239.1,
     "prev_close": 239.06,
-    "move_day_pct": -0.97,
-    "move_open_close_pct": -0.98,
-    "move_week_pct": 6.87
+    "move_day_pct": -0.12,
+    "move_open_close_pct": -0.14,
+    "move_week_pct": 7.78
   },
   "indicators": {
     "rsi14": {
-      "value": 59.7,
-      "read": "Neutral"
+      "value": 61.1,
+      "read": "Firm \u2014 approaching overbought"
     },
     "macd": {
-      "macd": 8.18,
-      "signal": 6.589,
-      "hist": 1.59,
+      "macd": 8.341,
+      "signal": 6.621,
+      "hist": 1.719,
       "hist_prev": 1.898,
       "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 248.07,
-      "lower": 199.04,
-      "mid": 223.55,
-      "pctb": 0.769,
-      "read": "Mid-band \u2014 no extreme"
+      "upper": 248.4,
+      "lower": 198.91,
+      "mid": 223.66,
+      "pctb": 0.805,
+      "read": "Near the upper band"
     },
     "pct_from_52w_low": {
-      "value": 73.61,
-      "read": "74% above its 52-week low"
+      "value": 75.09,
+      "read": "75% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -19.89,
-      "read": "20% below its 52-week high"
+      "value": -19.21,
+      "read": "19% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 220.77,
-      "pct": 7.24,
-      "read": "7% above its 200-day average \u2014 long-term uptrend"
+      "ma200": 220.78,
+      "pct": 8.15,
+      "read": "8% above its 200-day average \u2014 long-term uptrend"
     },
     "atr14": {
-      "value": 10.37,
-      "pct_of_price": 4.38,
+      "value": 10.39,
+      "pct_of_price": 4.35,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.21,
-      "read": "Light \u2014 quiet trading"
+      "value": 0.57,
+      "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 59.2,
+      "value": 57.2,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 136.37,
   "high_52w": 295.54,
-  "ma50": 207.6,
-  "ma200": 220.77
+  "ma50": 207.64,
+  "ma200": 220.78
 }

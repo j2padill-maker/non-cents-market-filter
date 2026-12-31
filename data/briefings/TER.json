@@ -2,7 +2,7 @@
   "ticker": "TER",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-30T11:10:24.508486-08:00",
+  "generated_at": "2026-12-30T16:46:40.897377-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,13 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "Teradyne Is Down 55% From Its June High. What Will It Take to Get Back to $480?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=ff7a8eba37be7ceb88a4b2dbbc0163d0c95dfe4ab67f1c698d8dfbecef31611f",
+      "datetime": 1798657603,
+      "summary": "Key TakeawaysTeradyne stock is down 55% from its June 30 high, falling with AI chip-equipment stocks such as Applied Materials and Lam Research. Revenue has held near $1."
+    },
     {
       "headline": "KLA and Teradyne Are Both Down 55% From Their Highs: Which Is the Better Buy?",
       "source": "Yahoo",
@@ -50,13 +57,6 @@
       "url": "https://finnhub.io/api/news?id=d00bf93e304b6a73ff3f8b9b42661ccd0905a1cd34f6956ae3bdb64b3521a6e7",
       "datetime": 1798574734,
       "summary": "S&P 500 top movers in today's US session: Moderna and Okta led gainers, while Reddit and Micron led decliners among index components."
-    },
-    {
-      "headline": "S&P 500 Gap-Down Stocks in Today's Session",
-      "source": "ChartMill",
-      "url": "https://finnhub.io/api/news?id=8b168431b33ed8ecc2787d5f089c04df64e2b5d4b1c49e06b4e688532df50f6c",
-      "datetime": 1798558535,
-      "summary": "S&P 500 stocks that gapped lower and traded down today include TER, RDDT, VTRS, NCLH, MU, DG, RL, INVH, PODD and BSX, with session declines ranging from 3.17% to 1.67%."
     }
   ],
   "filings": [
@@ -84,61 +84,61 @@
   "status": "ok",
   "data_asof": "2026-12-30",
   "price": {
-    "last": 217.62,
+    "last": 217.18,
     "open": 221.73,
     "prev_close": 220.31,
-    "move_day_pct": -1.22,
-    "move_open_close_pct": -1.85,
-    "move_week_pct": -2.81
+    "move_day_pct": -1.42,
+    "move_open_close_pct": -2.05,
+    "move_week_pct": -3.01
   },
   "indicators": {
     "rsi14": {
-      "value": 43.2,
+      "value": 43.1,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -7.257,
-      "signal": -7.937,
-      "hist": 0.68,
+      "macd": -7.293,
+      "signal": -7.945,
+      "hist": 0.652,
       "hist_prev": 1.235,
       "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 254.62,
-      "lower": 205.18,
-      "mid": 229.9,
-      "pctb": 0.252,
+      "upper": 254.64,
+      "lower": 205.11,
+      "mid": 229.87,
+      "pctb": 0.244,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 12.64,
+      "value": 12.41,
       "read": "Just off its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -54.98,
+      "value": -55.07,
       "read": "55% below its 52-week high"
     },
     "price_vs_ma200": {
       "ma200": 338.58,
-      "pct": -35.72,
+      "pct": -35.86,
       "read": "36% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 15.36,
-      "pct_of_price": 7.06,
+      "value": 15.45,
+      "pct_of_price": 7.11,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.25,
-      "read": "Light \u2014 quiet trading"
+      "value": 0.62,
+      "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 41.0,
+      "value": 39.9,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 193.21,
   "high_52w": 483.35,
-  "ma50": 247.87,
+  "ma50": 247.86,
   "ma200": 338.58
 }

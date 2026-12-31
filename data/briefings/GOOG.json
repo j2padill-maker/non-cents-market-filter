@@ -2,7 +2,7 @@
   "ticker": "GOOG",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-30T11:10:38.638793-08:00",
+  "generated_at": "2026-12-30T16:46:52.012359-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,46 +17,46 @@
   ],
   "news": [
     {
-      "headline": "BlackBerry Soars 12% as Google\u2019s Gemini Code Theft Lifts Cyber Stocks: Google Urges \u201cCollective Defense\u201d",
+      "headline": "Rubrik stock hits record high, leaving bullish Wall Street analysts behind",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=6ef6e93aa3130733e9666261361ce5cdf98b88ce0b973208719a6f6e9c545638",
-      "datetime": 1798652850,
-      "summary": "Key TakeawaysBlackBerry shares jumped 12% in a cybersecurity rally after Google said a hacker stole code from two of its Gemini AI models. AvePoint and Rubrik rose about as much on the same news."
+      "url": "https://finnhub.io/api/news?id=9e415166976d14abb9bc5699f1aedbebae2db01b1f4854ebf2ecd374ae5ab117",
+      "datetime": 1798673580,
+      "summary": "The cybersecurity company\u2019s stock has raced past analyst price targets despite expectations for strong revenue growth."
     },
     {
-      "headline": "Wall Street Sees 40% Upside in Amazon. Here\u2019s Why.",
+      "headline": "Gemini Code Theft Triggers Cybersecurity Stock Rally: CRWD, OKTA, FTNT, PANW Longs Up Nearly $1B, Says S3 Partners",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=b6e69eb8702a2f9f77b6eabbeac65deadffefc85884f578dc062bfb4346bb5af",
-      "datetime": 1798651991,
-      "summary": "Amazon is pouring $220 billion into AI buildouts while free cash flow barely registers and its biggest customers lean on two labs. So why do analysts still see a path to a much higher stock price, and what could derail it?"
+      "url": "https://finnhub.io/api/news?id=df3bfcc922777a7808a2691ab09bad73a33b27cb0981d3d54f509f6277d534e3",
+      "datetime": 1798672970,
+      "summary": "Hedge funds have made roughly $6.7 billion in paper profits this December on long positions in ten cybersecurity stocks, including about $1.5 billion on Wednesday, S3 Partners said."
     },
     {
-      "headline": "Anthropic\u2019s Business Uptake Was \u201cVastly Outpacing\u201d OpenAI\u2019s, per Scott Galloway. That\u2019s Great News for Amazon and Alphabet",
+      "headline": "The Biggest Stock Market Losers of 2026 Could Be 2027's Winners. Here Are 3 to Watch.",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=ca8aa759a06468bf945a752d58e003243e6e7e604b502f2b05802c9e2113b7db",
-      "datetime": 1798651558,
-      "summary": "Key TakeawaysScott Galloway said on the Pivot podcast that businesses are adopting Anthropic much faster than OpenAI, and business customers tend to stay and keep paying. Amazon and Alphabet own large stakes in Anthropic and also sell it computing power, so its lead with businesses pays them twice."
+      "url": "https://finnhub.io/api/news?id=2600a106464fb121300d2d43a7e27c868cc78bf0ebd27c25c316bb11d29d24e3",
+      "datetime": 1798672861,
+      "summary": "Nvidia, Alphabet, and Tesla could experience major rebounds."
     },
     {
-      "headline": "Warren Buffett's Successor, Greg Abel, Has Been Betting Big on These 3 Stocks",
+      "headline": "Google Could Match Nvidia's AI Chip Production in 2027",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=41241b328da762fe215f5b54a92f8d48c2f7c3ae4d9d55653c7b44f0bb3c4332",
-      "datetime": 1798651202,
-      "summary": "A new position, a stock that Warren Buffett initiated, and a valuation call, make up a list of three stocks Greg Abel has bet big on."
+      "url": "https://finnhub.io/api/news?id=96259c04d275d1b48b344965929e3c1c2f17cd63a65ee6c0cd3e3a0d5507c71e",
+      "datetime": 1798672510,
+      "summary": "Some of Nvidia's biggest customers are exploring alternatives to its AI processors."
     },
     {
-      "headline": "Billionaire Investor Stanley Druckenmiller Eliminated His Fund's Position in Alphabet and Piled Into a Stock That Is Positioning Itself Like Shopify But for Videogames",
+      "headline": "Nvidia, Microsoft and Alphabet Just Got Major Vote of Confidence From Options Traders",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=26ae9049f2ff268de83ddebacc3a19e80ee3c7427aeb2a4e71fec5688eaa285e",
-      "datetime": 1798650302,
-      "summary": "Druckenmiller is considered one of the best investors ever."
+      "url": "https://finnhub.io/api/news?id=2b0e6f2d1f5bc863d7f37c6716196b4e9739b0251d2c61e5520089a173d9fd85",
+      "datetime": 1798672405,
+      "summary": "Investors Are Betting Big on These 5 Tech Stocks for a 2027 Comeback"
     },
     {
-      "headline": "Update: Market Chatter: FBI to Investigate Cyber Attack Into Google's Gemini AI Testing Environment",
+      "headline": "Google's Quiet AI Chip Surge Puts Nvidia Stock on Alert",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=ce1ae941ca897e280a0df125cdf21a12dda469d32a572c10bb5f5acfb4c2efd0",
-      "datetime": 1798650289,
-      "summary": "(Updates with the company's response in the third paragraph and the latest stock move in the last pa"
+      "url": "https://finnhub.io/api/news?id=47f5989e64997e2f4bd63972fdc4ed2d1f9c7c741fdfa0b77c9a5e7fc03de7f3",
+      "datetime": 1798672216,
+      "summary": "Google's expanding chip business could reshape Nvidia's pricing power."
     }
   ],
   "filings": [
@@ -84,61 +84,61 @@
   "status": "ok",
   "data_asof": "2026-12-30",
   "price": {
-    "last": 277.06,
+    "last": 278.39,
     "open": 281.14,
     "prev_close": 281.75,
-    "move_day_pct": -1.66,
-    "move_open_close_pct": -1.45,
-    "move_week_pct": -3.13
+    "move_day_pct": -1.19,
+    "move_open_close_pct": -0.98,
+    "move_week_pct": -2.67
   },
   "indicators": {
     "rsi14": {
-      "value": 46.3,
+      "value": 47.3,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -1.034,
-      "signal": -2.809,
-      "hist": 1.775,
+      "macd": -0.928,
+      "signal": -2.788,
+      "hist": 1.86,
       "hist_prev": 2.461,
       "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 296.82,
-      "lower": 259.38,
-      "mid": 278.1,
-      "pctb": 0.472,
+      "upper": 296.88,
+      "lower": 259.46,
+      "mid": 278.17,
+      "pctb": 0.506,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 7.01,
+      "value": 7.52,
       "read": "Just off its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -30.43,
+      "value": -30.09,
       "read": "30% below its 52-week high"
     },
     "price_vs_ma200": {
       "ma200": 330.58,
-      "pct": -16.19,
+      "pct": -15.79,
       "read": "16% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 8.12,
+      "value": 8.16,
       "pct_of_price": 2.93,
       "read": "Elevated volatility"
     },
     "rel_volume": {
-      "value": 0.31,
-      "read": "Light \u2014 quiet trading"
+      "value": 0.6,
+      "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 50.6,
+      "value": 49.4,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 258.92,
   "high_52w": 398.23,
-  "ma50": 285.88,
+  "ma50": 285.9,
   "ma200": 330.58
 }

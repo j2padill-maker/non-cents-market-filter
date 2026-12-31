@@ -2,7 +2,7 @@
   "ticker": "ISRG",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-30T11:10:20.824403-08:00",
+  "generated_at": "2026-12-30T16:46:38.285127-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -84,61 +84,61 @@
   "status": "ok",
   "data_asof": "2026-12-30",
   "price": {
-    "last": 428.98,
+    "last": 429.76,
     "open": 433.78,
     "prev_close": 432.49,
-    "move_day_pct": -0.81,
-    "move_open_close_pct": -1.11,
-    "move_week_pct": -0.64
+    "move_day_pct": -0.63,
+    "move_open_close_pct": -0.93,
+    "move_week_pct": -0.45
   },
   "indicators": {
     "rsi14": {
-      "value": 52.8,
+      "value": 53.3,
       "read": "Neutral"
     },
     "macd": {
-      "macd": 2.279,
-      "signal": -0.485,
-      "hist": 2.765,
+      "macd": 2.342,
+      "signal": -0.473,
+      "hist": 2.815,
       "hist_prev": 3.416,
       "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 444.2,
-      "lower": 395.34,
-      "mid": 419.77,
-      "pctb": 0.688,
+      "upper": 444.3,
+      "lower": 395.32,
+      "mid": 419.81,
+      "pctb": 0.703,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 29.2,
+      "value": 29.44,
       "read": "29% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -27.64,
+      "value": -27.51,
       "read": "28% below its 52-week high"
     },
     "price_vs_ma200": {
       "ma200": 418.3,
-      "pct": 2.55,
+      "pct": 2.74,
       "read": "3% above its 200-day average \u2014 long-term uptrend"
     },
     "atr14": {
-      "value": 10.99,
-      "pct_of_price": 2.56,
+      "value": 11.2,
+      "pct_of_price": 2.6,
       "read": "Elevated volatility"
     },
     "rel_volume": {
-      "value": 0.25,
-      "read": "Light \u2014 quiet trading"
+      "value": 0.65,
+      "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 76.7,
+      "value": 74.4,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 332.02,
   "high_52w": 592.85,
-  "ma50": 431.07,
+  "ma50": 431.09,
   "ma200": 418.3
 }

@@ -2,7 +2,7 @@
   "ticker": "FSLY",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-30T11:10:33.123024-08:00",
+  "generated_at": "2026-12-30T16:46:47.685556-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -22,13 +22,6 @@
       "url": "https://finnhub.io/api/news?id=798929df4eac969a10cce72a702b3033239a74d7ae16c8519f796fb52bbe1530",
       "datetime": 1798445150,
       "summary": "Fresh criminal charges against Megaspeed and rising scrutiny on Nvidia\u2019s chip flows to China are forcing investors to rethink how AI infrastructure gets built, funded and supplied. Supply chains are being rewired in real time, and capital tends to follow those shifts. This article walks through three stocks from our Developed-Market AI Infrastructure Enablers screener that appear positively expose"
-    },
-    {
-      "headline": "Fastly vs. SentinelOne: Which Cloud Tech Stock Is a Better Buy for 2027?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=2a3be4f0d4f92b381ee23c03f6af938d6ef744b55342a68367aefa365b4b9071",
-      "datetime": 1798044361,
-      "summary": "Fastly posted 22% revenue growth in the 12 months ended Sept. 30, while SentinelOne reported 21% growth over its latest twelve months."
     }
   ],
   "filings": [
@@ -56,56 +49,56 @@
   "status": "ok",
   "data_asof": "2026-12-30",
   "price": {
-    "last": 21.75,
+    "last": 21.67,
     "open": 20.98,
     "prev_close": 20.31,
-    "move_day_pct": 7.07,
-    "move_open_close_pct": 3.65,
-    "move_week_pct": 6.23
+    "move_day_pct": 6.7,
+    "move_open_close_pct": 3.29,
+    "move_week_pct": 5.86
   },
   "indicators": {
     "rsi14": {
-      "value": 61.0,
+      "value": 60.7,
       "read": "Firm \u2014 approaching overbought"
     },
     "macd": {
-      "macd": 0.565,
-      "signal": 0.306,
-      "hist": 0.259,
+      "macd": 0.559,
+      "signal": 0.305,
+      "hist": 0.254,
       "hist_prev": 0.213,
       "read": "Bullish \u2014 MACD above signal, momentum building"
     },
     "bollinger_pctb": {
-      "upper": 22.08,
-      "lower": 17.2,
+      "upper": 22.06,
+      "lower": 17.21,
       "mid": 19.64,
-      "pctb": 0.931,
+      "pctb": 0.919,
       "read": "Near the upper band"
     },
     "pct_from_52w_low": {
-      "value": 173.18,
-      "read": "173% above its 52-week low"
+      "value": 172.24,
+      "read": "172% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -35.09,
+      "value": -35.31,
       "read": "35% below its 52-week high"
     },
     "price_vs_ma200": {
       "ma200": 22.15,
-      "pct": -1.83,
+      "pct": -2.17,
       "read": "2% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
       "value": 1.35,
-      "pct_of_price": 6.19,
+      "pct_of_price": 6.21,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.7,
+      "value": 1.15,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 64.9,
+      "value": 66.4,
       "read": "Neutral money flow"
     }
   },

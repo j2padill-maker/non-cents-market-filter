@@ -2,7 +2,7 @@
   "ticker": "TPL",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-30T11:10:34.864256-08:00",
+  "generated_at": "2026-12-30T16:46:49.412184-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -70,43 +70,43 @@
   "status": "ok",
   "data_asof": "2026-12-30",
   "price": {
-    "last": 281.06,
+    "last": 280.57,
     "open": 279.44,
     "prev_close": 282.04,
-    "move_day_pct": -0.35,
-    "move_open_close_pct": 0.58,
-    "move_week_pct": 1.65
+    "move_day_pct": -0.52,
+    "move_open_close_pct": 0.4,
+    "move_week_pct": 1.48
   },
   "indicators": {
     "rsi14": {
-      "value": 53.1,
+      "value": 52.7,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -0.924,
-      "signal": -4.091,
-      "hist": 3.167,
+      "macd": -0.963,
+      "signal": -4.099,
+      "hist": 3.136,
       "hist_prev": 3.382,
       "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 288.05,
-      "lower": 256.75,
-      "mid": 272.4,
-      "pctb": 0.777,
+      "upper": 287.97,
+      "lower": 256.78,
+      "mid": 272.38,
+      "pctb": 0.763,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 12.05,
+      "value": 11.85,
       "read": "Just off its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -47.65,
+      "value": -47.74,
       "read": "48% below its 52-week high"
     },
     "price_vs_ma200": {
       "ma200": 368.13,
-      "pct": -23.65,
+      "pct": -23.79,
       "read": "24% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
@@ -115,16 +115,16 @@
       "read": "Elevated volatility"
     },
     "rel_volume": {
-      "value": 0.24,
-      "read": "Light \u2014 quiet trading"
+      "value": 0.57,
+      "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 52.8,
+      "value": 51.5,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 250.84,
   "high_52w": 536.9,
-  "ma50": 286.64,
+  "ma50": 286.63,
   "ma200": 368.13
 }

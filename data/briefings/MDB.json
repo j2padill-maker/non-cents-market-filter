@@ -2,7 +2,7 @@
   "ticker": "MDB",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-30T11:09:58.878342-08:00",
+  "generated_at": "2026-12-30T16:46:26.864097-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -50,13 +50,6 @@
       "url": "https://finnhub.io/api/news?id=d968042a82b055b872e11fa605ea4c54406c0dbe450684af0b273dc31abd3b18",
       "datetime": 1798129225,
       "summary": "If you own MongoDB stock, your shares ended Wednesday about 40% below their highest close of the past year, set in August, in a year when the S&P 500 rose. A market-wide sell-off would come on top of that fall. So how far did MongoDB fall when the whole market turned, and how long did it take to come back."
-    },
-    {
-      "headline": "MongoDB Gains Large Enterprise Customers: Can It Sustain Growth?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=5c72f3c9917a227a5dbe0fb9071e595e7eb15f0c21e9216cfcfe3a8f19d8ead9",
-      "datetime": 1798036380,
-      "summary": "MDB's record additions of seven-figure customers and expanding Atlas adoption strengthen its enterprise growth prospects."
     }
   ],
   "filings": [
@@ -84,61 +77,61 @@
   "status": "ok",
   "data_asof": "2026-12-30",
   "price": {
-    "last": 284.2,
+    "last": 285.37,
     "open": 283.65,
     "prev_close": 279.66,
-    "move_day_pct": 1.62,
-    "move_open_close_pct": 0.19,
-    "move_week_pct": 0.58
+    "move_day_pct": 2.04,
+    "move_open_close_pct": 0.61,
+    "move_week_pct": 1.0
   },
   "indicators": {
     "rsi14": {
-      "value": 49.1,
+      "value": 49.8,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -6.862,
-      "signal": -11.538,
-      "hist": 4.676,
+      "macd": -6.769,
+      "signal": -11.52,
+      "hist": 4.751,
       "hist_prev": 4.671,
       "read": "Bullish \u2014 MACD above signal, momentum building"
     },
     "bollinger_pctb": {
-      "upper": 289.86,
-      "lower": 248.69,
-      "mid": 269.27,
-      "pctb": 0.863,
+      "upper": 290.09,
+      "lower": 248.57,
+      "mid": 269.33,
+      "pctb": 0.886,
       "read": "Near the upper band"
     },
     "pct_from_52w_low": {
-      "value": 25.78,
+      "value": 26.3,
       "read": "26% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -39.83,
+      "value": -39.58,
       "read": "40% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 328.83,
-      "pct": -13.57,
-      "read": "14% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 328.84,
+      "pct": -13.22,
+      "read": "13% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
       "value": 13.17,
-      "pct_of_price": 4.63,
+      "pct_of_price": 4.61,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.3,
-      "read": "Light \u2014 quiet trading"
+      "value": 0.53,
+      "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 69.3,
+      "value": 70.0,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 225.95,
   "high_52w": 472.29,
-  "ma50": 309.86,
-  "ma200": 328.83
+  "ma50": 309.88,
+  "ma200": 328.84
 }

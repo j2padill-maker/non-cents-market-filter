@@ -2,7 +2,7 @@
   "ticker": "NET",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-30T11:10:13.978999-08:00",
+  "generated_at": "2026-12-30T16:46:32.664548-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -84,34 +84,34 @@
   "status": "ok",
   "data_asof": "2026-12-30",
   "price": {
-    "last": 417.29,
+    "last": 417.01,
     "open": 407.76,
     "prev_close": 397.54,
-    "move_day_pct": 4.97,
-    "move_open_close_pct": 2.34,
-    "move_week_pct": 7.38
+    "move_day_pct": 4.9,
+    "move_open_close_pct": 2.27,
+    "move_week_pct": 7.31
   },
   "indicators": {
     "rsi14": {
-      "value": 67.5,
+      "value": 67.4,
       "read": "Firm \u2014 approaching overbought"
     },
     "macd": {
-      "macd": 22.898,
-      "signal": 18.54,
-      "hist": 4.357,
+      "macd": 22.876,
+      "signal": 18.536,
+      "hist": 4.34,
       "hist_prev": 3.813,
       "read": "Bullish \u2014 MACD above signal, momentum building"
     },
     "bollinger_pctb": {
-      "upper": 427.5,
-      "lower": 307.28,
-      "mid": 367.39,
-      "pctb": 0.915,
+      "upper": 427.44,
+      "lower": 307.32,
+      "mid": 367.38,
+      "pctb": 0.913,
       "read": "Near the upper band"
     },
     "pct_from_52w_low": {
-      "value": 160.49,
+      "value": 160.32,
       "read": "160% above its 52-week low"
     },
     "pct_from_52w_high": {
@@ -120,7 +120,7 @@
     },
     "price_vs_ma200": {
       "ma200": 277.7,
-      "pct": 50.26,
+      "pct": 50.17,
       "read": "50% above its 200-day average \u2014 long-term uptrend"
     },
     "atr14": {
@@ -129,16 +129,16 @@
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.6,
+      "value": 0.85,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 53.9,
+      "value": 54.7,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 160.19,
-  "high_52w": 417.29,
+  "high_52w": 417.01,
   "ma50": 325.67,
   "ma200": 277.7
 }

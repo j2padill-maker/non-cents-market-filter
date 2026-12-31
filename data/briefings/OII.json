@@ -2,7 +2,7 @@
   "ticker": "OII",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-30T11:10:27.388681-08:00",
+  "generated_at": "2026-12-30T16:46:43.714399-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -41,56 +41,56 @@
   "status": "ok",
   "data_asof": "2026-12-30",
   "price": {
-    "last": 32.99,
+    "last": 33.06,
     "open": 33.73,
     "prev_close": 33.89,
-    "move_day_pct": -2.67,
-    "move_open_close_pct": -2.21,
-    "move_week_pct": -1.12
+    "move_day_pct": -2.45,
+    "move_open_close_pct": -1.99,
+    "move_week_pct": -0.9
   },
   "indicators": {
     "rsi14": {
-      "value": 43.9,
+      "value": 44.4,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -0.56,
-      "signal": -0.828,
-      "hist": 0.268,
+      "macd": -0.554,
+      "signal": -0.826,
+      "hist": 0.273,
       "hist_prev": 0.317,
       "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
       "upper": 35.7,
-      "lower": 31.09,
-      "mid": 33.39,
-      "pctb": 0.411,
+      "lower": 31.1,
+      "mid": 33.4,
+      "pctb": 0.427,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 37.27,
-      "read": "37% above its 52-week low"
+      "value": 37.58,
+      "read": "38% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -39.04,
+      "value": -38.9,
       "read": "39% below its 52-week high"
     },
     "price_vs_ma200": {
       "ma200": 40.56,
-      "pct": -18.68,
-      "read": "19% below its 200-day average \u2014 long-term downtrend"
+      "pct": -18.49,
+      "read": "18% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 1.09,
-      "pct_of_price": 3.29,
+      "value": 1.1,
+      "pct_of_price": 3.32,
       "read": "Elevated volatility"
     },
     "rel_volume": {
-      "value": 0.19,
-      "read": "Light \u2014 quiet trading"
+      "value": 0.64,
+      "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 57.3,
+      "value": 55.5,
       "read": "Neutral money flow"
     }
   },

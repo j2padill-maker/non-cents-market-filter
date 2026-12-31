@@ -2,7 +2,7 @@
   "ticker": "TOELF",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-30T11:10:10.543125-08:00",
+  "generated_at": "2026-12-30T16:46:30.237652-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -29,20 +29,6 @@
       "url": "https://finnhub.io/api/news?id=9052227b1a27c0b50adb403a68d850d8aacc8a1958419712585d871497a5ae01",
       "datetime": 1798517855,
       "summary": "HONG KONG (AP) \u2014 World shares were mostly higher Tuesday, despite losses in technology stocks on Wall Street following U. strikes on Cuba\u2019s drone and missile program."
-    },
-    {
-      "headline": "Asian shares are mixed after chip stocks sank on Wall Street",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=dc3fa51527f3b26c65ae02ab2189e32160be50739c3a72e8295dda03e51dd1f1",
-      "datetime": 1798003849,
-      "summary": "HONG KONG (AP) \u2014 Asian shares were mixed on Wednesday after stocks related to artificial intelligence sank on Wall Street. futures edged lower and oil prices fell."
-    },
-    {
-      "headline": "Asia stocks mixed as traders weigh U.S. chip curbs, await PCE inflation",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=0c650051ad62ab0d4bb26f37f6a36fbe3d084e29e799bd255a43912b1169bd3a",
-      "datetime": 1797997109,
-      "summary": "Investing.com-- Asian stocks were mixed on Wednesday as investors weighed the potential impact of sweeping new U.S. restrictions on advanced artificial intelligence chips, while awaiting key U.S. inflation data that could influence expectations for Federal Reserve interest rates in 2027."
     }
   ],
   "filings": [],
@@ -51,48 +37,48 @@
   "status": "ok",
   "data_asof": "2026-12-30",
   "price": {
-    "last": 49.49,
+    "last": 48.79,
     "open": 50.94,
     "prev_close": 48.78,
-    "move_day_pct": 1.46,
-    "move_open_close_pct": -2.85,
-    "move_week_pct": -0.46
+    "move_day_pct": 0.02,
+    "move_open_close_pct": -4.22,
+    "move_week_pct": -1.87
   },
   "indicators": {
     "rsi14": {
-      "value": 44.5,
+      "value": 42.9,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -1.545,
-      "signal": -1.701,
-      "hist": 0.156,
+      "macd": -1.601,
+      "signal": -1.712,
+      "hist": 0.111,
       "hist_prev": 0.165,
       "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 56.41,
-      "lower": 45.83,
-      "mid": 51.12,
-      "pctb": 0.346,
+      "upper": 56.43,
+      "lower": 45.74,
+      "mid": 51.09,
+      "pctb": 0.285,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 20.36,
-      "read": "20% above its 52-week low"
+      "value": 18.65,
+      "read": "19% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -48.35,
-      "read": "48% below its 52-week high"
+      "value": -49.08,
+      "read": "49% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 64.4,
-      "pct": -23.15,
-      "read": "23% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 64.39,
+      "pct": -24.23,
+      "read": "24% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
       "value": 2.61,
-      "pct_of_price": 5.27,
+      "pct_of_price": 5.34,
       "read": "High daily volatility"
     },
     "rel_volume": {
@@ -100,12 +86,12 @@
       "read": "Light \u2014 quiet trading"
     },
     "mfi14": {
-      "value": 32.5,
+      "value": 32.6,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 41.12,
   "high_52w": 95.82,
-  "ma50": 54.76,
-  "ma200": 64.4
+  "ma50": 54.75,
+  "ma200": 64.39
 }

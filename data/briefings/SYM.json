@@ -2,7 +2,7 @@
   "ticker": "SYM",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-30T11:10:22.636743-08:00",
+  "generated_at": "2026-12-30T16:46:39.696849-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -43,13 +43,6 @@
       "url": "https://finnhub.io/api/news?id=2ecf819c540e9fe024b5cf1b8dac9c73a023212ee06e084d45b2420809aa9df6",
       "datetime": 1798113930,
       "summary": "Masayoshi Son sees $25 trillion in AI profits by 2040. Here&#39;s a look at two Nasdaq-listed robotics companies in SoftBank&#39;s portfolio."
-    },
-    {
-      "headline": "SYMBOTIC INC (SYM) Down 9% Since Last Earnings Report: Can It Rebound?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=c43dc60375d344c1ac2ec4603102f37927f55b6d59d7b0a2f018d4f4d3fa45c5",
-      "datetime": 1798039803,
-      "summary": "SYMBOTIC INC (SYM) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues."
     }
   ],
   "filings": [
@@ -77,56 +70,56 @@
   "status": "ok",
   "data_asof": "2026-12-30",
   "price": {
-    "last": 32.01,
+    "last": 32.13,
     "open": 32.46,
     "prev_close": 32.71,
-    "move_day_pct": -2.16,
-    "move_open_close_pct": -1.4,
-    "move_week_pct": -5.95
+    "move_day_pct": -1.77,
+    "move_open_close_pct": -1.02,
+    "move_week_pct": -5.58
   },
   "indicators": {
     "rsi14": {
-      "value": 39.8,
-      "read": "Oversold"
+      "value": 40.1,
+      "read": "Neutral"
     },
     "macd": {
-      "macd": -1.092,
-      "signal": -1.07,
-      "hist": -0.021,
+      "macd": -1.082,
+      "signal": -1.068,
+      "hist": -0.013,
       "hist_prev": 0.032,
       "read": "Bearish \u2014 MACD below signal"
     },
     "bollinger_pctb": {
       "upper": 40.78,
-      "lower": 28.21,
+      "lower": 28.23,
       "mid": 34.5,
-      "pctb": 0.302,
+      "pctb": 0.311,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 4.15,
+      "value": 4.56,
       "read": "Sitting right at its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -56.3,
+      "value": -56.12,
       "read": "56% below its 52-week high"
     },
     "price_vs_ma200": {
       "ma200": 43.84,
-      "pct": -27.0,
+      "pct": -26.71,
       "read": "27% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
       "value": 1.88,
-      "pct_of_price": 5.86,
+      "pct_of_price": 5.84,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.37,
-      "read": "Light \u2014 quiet trading"
+      "value": 0.69,
+      "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 35.8,
+      "value": 35.1,
       "read": "Neutral money flow"
     }
   },
