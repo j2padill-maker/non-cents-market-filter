@@ -2,7 +2,7 @@
   "ticker": "SYM",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-30T16:46:39.696849-08:00",
+  "generated_at": "2026-12-31T16:46:34.415028-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,13 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "Symbotic And Why The Walmart Dependency Doesn't Worry Me",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=f08e532bb70f3cef115150d2ad00ab589a1f5b9e861067517538b67ddeb5e62a",
+      "datetime": 1798693133,
+      "summary": "Symbotic's $22.3 billion backlog and profitability progress are encouraging, although a 115.19 forward GAAP P/E leaves substantial growth priced in."
+    },
     {
       "headline": "Symbotic Inc. (SYM) Falls More Steeply Than Broader Market: What Investors Need to Know",
       "source": "Yahoo",
@@ -36,13 +43,6 @@
       "url": "https://finnhub.io/api/news?id=7bca204201e439faeedc160f3ae8caa59a21af0b68dab389ca210d02436781dc",
       "datetime": 1798374547,
       "summary": "Key TakeawaysGoldman Sachs estimates automation could cut Amazon\u2019s cost to serve each unit from about $6. 38 today to about $5."
-    },
-    {
-      "headline": "Masayoshi Son\u2019s $25 Trillion AI Bet: 2 Nasdaq Stocks in His Robotics Portfolio",
-      "source": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=2ecf819c540e9fe024b5cf1b8dac9c73a023212ee06e084d45b2420809aa9df6",
-      "datetime": 1798113930,
-      "summary": "Masayoshi Son sees $25 trillion in AI profits by 2040. Here&#39;s a look at two Nasdaq-listed robotics companies in SoftBank&#39;s portfolio."
     }
   ],
   "filings": [
@@ -68,63 +68,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-30",
+  "data_asof": "2026-12-31",
   "price": {
-    "last": 32.13,
-    "open": 32.46,
-    "prev_close": 32.71,
-    "move_day_pct": -1.77,
-    "move_open_close_pct": -1.02,
-    "move_week_pct": -5.58
+    "last": 30.72,
+    "open": 31.8,
+    "prev_close": 32.13,
+    "move_day_pct": -4.39,
+    "move_open_close_pct": -3.4,
+    "move_week_pct": -8.63
   },
   "indicators": {
     "rsi14": {
-      "value": 40.1,
-      "read": "Neutral"
+      "value": 36.1,
+      "read": "Oversold"
     },
     "macd": {
-      "macd": -1.082,
-      "signal": -1.068,
-      "hist": -0.013,
-      "hist_prev": 0.032,
-      "read": "Bearish \u2014 MACD below signal"
+      "macd": -1.22,
+      "signal": -1.099,
+      "hist": -0.121,
+      "hist_prev": -0.013,
+      "read": "Bearish \u2014 MACD below signal, momentum building to the downside"
     },
     "bollinger_pctb": {
-      "upper": 40.78,
-      "lower": 28.23,
-      "mid": 34.5,
-      "pctb": 0.311,
-      "read": "Mid-band \u2014 no extreme"
+      "upper": 39.2,
+      "lower": 28.63,
+      "mid": 33.91,
+      "pctb": 0.198,
+      "read": "Near the lower band"
     },
     "pct_from_52w_low": {
-      "value": 4.56,
+      "value": 0.0,
       "read": "Sitting right at its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -56.12,
-      "read": "56% below its 52-week high"
+      "value": -58.05,
+      "read": "58% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 43.84,
-      "pct": -26.71,
-      "read": "27% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 43.73,
+      "pct": -29.75,
+      "read": "30% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 1.88,
-      "pct_of_price": 5.84,
+      "value": 1.87,
+      "pct_of_price": 6.09,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.69,
+      "value": 0.67,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 35.1,
+      "value": 39.1,
       "read": "Neutral money flow"
     }
   },
-  "low_52w": 30.73,
+  "low_52w": 30.72,
   "high_52w": 73.23,
-  "ma50": 36.1,
-  "ma200": 43.84
+  "ma50": 35.92,
+  "ma200": 43.73
 }

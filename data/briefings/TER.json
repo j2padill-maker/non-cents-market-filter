@@ -2,7 +2,7 @@
   "ticker": "TER",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-30T16:46:40.897377-08:00",
+  "generated_at": "2026-12-31T16:46:35.474785-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,20 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "VRT Gains From Strong Operating Margin Growth: Can It Beat APH & TER?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=4ef07fb7724d721ad774ca509868fc5dcfce987630751af871f53fbe548e296e",
+      "datetime": 1798725960,
+      "summary": "Vertiv lifts its adjusted operating margin by 290 basis points to 25.2% in the third quarter as higher sales volumes and factory productivity boost profits."
+    },
+    {
+      "headline": "KEYS Record Orders Signal Strong FY27: Can AI Demand Sustain Growth?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=2fe9be7b1fe510cf1fda05f8b8e23e51d4a46e3feab8c5f95b4154ec77581e66",
+      "datetime": 1798719240,
+      "summary": "Keysight's record orders and surging AI bookings support its FY27 growth outlook, but could supply constraints slow the conversion of demand into revenue?"
+    },
     {
       "headline": "Teradyne Is Down 55% From Its June High. What Will It Take to Get Back to $480?",
       "source": "Yahoo",
@@ -43,20 +57,6 @@
       "url": "https://finnhub.io/api/news?id=137b794b5498ae9d03f45dc452f2bb44c8fa280913db1cb9fdc1b10256b64bee",
       "datetime": 1798627953,
       "summary": "Wall Street fell for a second day on December 29. Alphabet disclosed a hack of its Gemini code, Micron lost ground for a seventh session and a weak Treasury auction pushed yields up. Moderna and cybersecurity stocks went the other way."
-    },
-    {
-      "headline": "Teradyne (TER) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=eba90dcd4fe79bbb800eaf665d33ea24764d77215d952b716f641f60ec8bb49b",
-      "datetime": 1798581605,
-      "summary": "In the closing of the recent trading day, Teradyne (TER) stood at $220.31, denoting a -3.4% move from the preceding trading day."
-    },
-    {
-      "headline": "S&P 500 Top Movers: Today's US Session Gainers and Losers",
-      "source": "ChartMill",
-      "url": "https://finnhub.io/api/news?id=d00bf93e304b6a73ff3f8b9b42661ccd0905a1cd34f6956ae3bdb64b3521a6e7",
-      "datetime": 1798574734,
-      "summary": "S&P 500 top movers in today's US session: Moderna and Okta led gainers, while Reddit and Micron led decliners among index components."
     }
   ],
   "filings": [
@@ -82,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-30",
+  "data_asof": "2026-12-31",
   "price": {
-    "last": 217.18,
-    "open": 221.73,
-    "prev_close": 220.31,
-    "move_day_pct": -1.42,
-    "move_open_close_pct": -2.05,
-    "move_week_pct": -3.01
+    "last": 215.25,
+    "open": 216.03,
+    "prev_close": 217.18,
+    "move_day_pct": -0.89,
+    "move_open_close_pct": -0.36,
+    "move_week_pct": -4.92
   },
   "indicators": {
     "rsi14": {
-      "value": 43.1,
+      "value": 42.5,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -7.293,
-      "signal": -7.945,
-      "hist": 0.652,
-      "hist_prev": 1.235,
+      "macd": -7.692,
+      "signal": -7.894,
+      "hist": 0.202,
+      "hist_prev": 0.652,
       "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 254.64,
-      "lower": 205.11,
-      "mid": 229.87,
-      "pctb": 0.244,
+      "upper": 253.58,
+      "lower": 203.59,
+      "mid": 228.59,
+      "pctb": 0.233,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 12.41,
+      "value": 11.41,
       "read": "Just off its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -55.07,
+      "value": -55.47,
       "read": "55% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 338.58,
-      "pct": -35.86,
+      "ma200": 338.16,
+      "pct": -36.35,
       "read": "36% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 15.45,
-      "pct_of_price": 7.11,
+      "value": 14.91,
+      "pct_of_price": 6.93,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.62,
+      "value": 0.65,
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 39.9,
+      "value": 40.9,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 193.21,
   "high_52w": 483.35,
-  "ma50": 247.86,
-  "ma200": 338.58
+  "ma50": 245.44,
+  "ma200": 338.16
 }

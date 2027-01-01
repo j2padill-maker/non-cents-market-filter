@@ -2,7 +2,7 @@
   "ticker": "MDB",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-30T16:46:26.864097-08:00",
+  "generated_at": "2026-12-31T16:46:24.807380-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,6 +17,34 @@
   ],
   "news": [
     {
+      "headline": "Surging Earnings Estimates Signal Upside for MongoDB (MDB) Stock",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=0fedba8de9f9ef1f0034fb49c4a9ea0cce7267c186cadae8590c713110009046",
+      "datetime": 1798734001,
+      "summary": "MongoDB (MDB) shares have started gaining and might continue moving higher in the near term, as indicated by solid earnings estimate revisions."
+    },
+    {
+      "headline": "Why Is MongoDB (MDB) Up 5.4% Since Last Earnings Report?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=36540aed91cb0f94850e49e26d9ac4241cd417b2e1b060a84e29fc30ad0b2c06",
+      "datetime": 1798731003,
+      "summary": "MongoDB (MDB) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues."
+    },
+    {
+      "headline": "Wall Street Analysts Think MongoDB (MDB) Could Surge 45.13%: Read This Before Placing a Bet",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=04901a40eaecc5375c2fe59d487688a339ccce53ffccb95703826cce73c79b00",
+      "datetime": 1798725301,
+      "summary": "The consensus price target hints at a 45.1% upside potential for MongoDB (MDB). While empirical research shows that this sought-after metric is hardly effective, an upward trend in earnings estimate revisions could mean that the stock will witness an upside in the near term."
+    },
+    {
+      "headline": "Snowflake Was Left for Dead. Now It\u2019s Up 40% in 2026, and Our Model Sees 46% More",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=175e349beebe90d0bdbfa537fd3a471fba4760150388ea08a05c521253a92702",
+      "datetime": 1798648383,
+      "summary": "Four straight quarters of accelerating growth pulled Snowflake out of the doghouse, yet a deep GAAP loss and a lofty valuation leave almost no room for error. Does the AI bet justify the price, or is the rally running ahead of reality?"
+    },
+    {
       "headline": "DDOG Stock Has Rallied 43% \u2014 Analyst Says Datadog\u2019s AI Opportunity Faces A New Challenge Heading Into 2027",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=22f0ef13671a08a2b0f99af3555e1577420b7aae954363f6b66701c3484ece15",
@@ -24,32 +52,11 @@
       "summary": "Morningstar cut Datadog\u2019s economic moat, warning that rising competition and autonomous AI agents threaten pricing power."
     },
     {
-      "headline": "MongoDB: Accelerating Growth And Profitability - Positioned To Gain From AI Revolution",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=0234a599214457f1dce2a10d0e1392f9cebd4007f15a2e0365e92628705f94ba",
-      "datetime": 1798540598,
-      "summary": "The bull case for MongoDB: Atlas growth held at 29%, with GAAP profitability expected this year and 100\u00e2\u0080\u0093200 basis points of annual margin expansion."
-    },
-    {
-      "headline": "3 US Software Stocks Worth Watching If Lower Rates Lift Growth Valuations",
+      "headline": "Snowflake Is Up 40% in 2026. Its February Report Has to Show AI Isn\u2019t Eating Its Margins",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=eabb2983b678fed851c5d917ff849aa55bbfa1bfd094ef700f07736dc571135d",
-      "datetime": 1798488502,
-      "summary": "AI spending has gone from story to macro driver, reshaping growth, rates, and expectations for what comes next. Now that forecasts point to slower AI investment after 2027 and the prospect of lower yields and Fed cuts, investors face a rare reset moment that could reward patience or punish complacency. This article unpacks that setup and walks through three US growth stocks that look closely tied "
-    },
-    {
-      "headline": "MDB vs. ORCL: Which Stock Is a Better Bet on AI-Driven Database Growth?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=d83fa93ce2306c6c54172c74c081a53715d56048ccf66a80baed15d7bfd20857",
-      "datetime": 1798473480,
-      "summary": "MongoDB and Oracle are gaining from AI-driven database demand, but earnings growth, capital spending and valuation set their investment cases apart."
-    },
-    {
-      "headline": "How Low Can MongoDB Stock Go From Here?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=d968042a82b055b872e11fa605ea4c54406c0dbe450684af0b273dc31abd3b18",
-      "datetime": 1798129225,
-      "summary": "If you own MongoDB stock, your shares ended Wednesday about 40% below their highest close of the past year, set in August, in a year when the S&P 500 rose. A market-wide sell-off would come on top of that fall. So how far did MongoDB fall when the whole market turned, and how long did it take to come back."
+      "url": "https://finnhub.io/api/news?id=2bc50a49cb079ae9e8582e928aa368cf401edce4a75a216e18db48d68ceb8355",
+      "datetime": 1798613321,
+      "summary": "Key TakeawaysSnowflake stock is up 40. 1% in 2026, while MongoDB is down 30."
     }
   ],
   "filings": [
@@ -75,63 +82,63 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-30",
+  "data_asof": "2026-12-31",
   "price": {
-    "last": 285.37,
-    "open": 283.65,
-    "prev_close": 279.66,
-    "move_day_pct": 2.04,
-    "move_open_close_pct": 0.61,
-    "move_week_pct": 1.0
+    "last": 281.72,
+    "open": 285.37,
+    "prev_close": 285.37,
+    "move_day_pct": -1.28,
+    "move_open_close_pct": -1.28,
+    "move_week_pct": -0.16
   },
   "indicators": {
     "rsi14": {
-      "value": 49.8,
+      "value": 47.7,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -6.769,
-      "signal": -11.52,
-      "hist": 4.751,
-      "hist_prev": 4.671,
-      "read": "Bullish \u2014 MACD above signal, momentum building"
+      "macd": -5.989,
+      "signal": -10.414,
+      "hist": 4.424,
+      "hist_prev": 4.751,
+      "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 290.09,
-      "lower": 248.57,
-      "mid": 269.33,
-      "pctb": 0.886,
-      "read": "Near the upper band"
+      "upper": 291.32,
+      "lower": 248.43,
+      "mid": 269.87,
+      "pctb": 0.776,
+      "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 26.3,
-      "read": "26% above its 52-week low"
+      "value": 24.68,
+      "read": "25% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -39.58,
+      "value": -40.35,
       "read": "40% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 328.84,
-      "pct": -13.22,
-      "read": "13% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 328.89,
+      "pct": -14.34,
+      "read": "14% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 13.17,
-      "pct_of_price": 4.61,
+      "value": 13.03,
+      "pct_of_price": 4.63,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 0.53,
-      "read": "Roughly average volume"
+      "value": 0.48,
+      "read": "Light \u2014 quiet trading"
     },
     "mfi14": {
-      "value": 70.0,
+      "value": 73.4,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 225.95,
   "high_52w": 472.29,
-  "ma50": 309.88,
-  "ma200": 328.84
+  "ma50": 308.19,
+  "ma200": 328.89
 }

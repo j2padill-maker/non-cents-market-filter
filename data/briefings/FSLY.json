@@ -2,7 +2,7 @@
   "ticker": "FSLY",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-30T16:46:47.685556-08:00",
+  "generated_at": "2026-12-31T16:46:40.649839-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,34 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "What Moved BlackBerry Stock On Wednesday?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=12b6d48606baeb595e63b2a0488a48352aae80aeae5b9c1a6c6135353ceb5df6",
+      "datetime": 1798745102,
+      "summary": "BlackBerry stock rose 11.7% on Wednesday, December 30. The S&P 500 fell 0.8% in the same session. The earnings calendar showed no report from the company from December 27 to December 30, and it filed nothing with the SEC on December 30. Its shares were higher that morning as cybersecurity stocks drew attention after code for Google's Gemini AI was stolen from a Google testing environment."
+    },
+    {
+      "headline": "Gen Digital (GEN) Breaks New Ground With Shares at an All-Time High",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=d3a8e9eb597161324d0562007d674dee87236948ff0962049575b0c5eb455626",
+      "datetime": 1798690004,
+      "summary": "Gen Digital Inc. (NASDAQ:GEN) is one of the 10 Stocks Wall Street Is Betting on Ahead of 2027. Gen Digital climbed to a new all-time high on Wednesday, as investors loaded up on shares in cybersecurity stocks following hacking incidents involving Google Gemini and Anthropic. In intraday trading, the stock jumped to its highest price [\u2026]"
+    },
+    {
+      "headline": "Fastly vs. Snowflake: Which Tech Stock Is a Better Buy for 2027?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=ecb087873933f84a4b650a7b3031d9da14edcae43e69b83b5ee2a7cb91c8475f",
+      "datetime": 1798686302,
+      "summary": "Fastly's free cash flow was about $66 million in the fiscal year ended Dec. 31, 2025, while Snowflake's was about $1.1 billion, with stock-based compensation inflating both."
+    },
+    {
+      "headline": "Akamai's $14 Billion In AI Deals Hinges On Timing",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=6f73cee4f801c3c3d129ac53aa5a2e26c1072233452368871a94ce6e2d5e4cac",
+      "datetime": 1798652704,
+      "summary": "The case for owning Akamai Technologies right now starts with its AI cloud business, where it signed more than $14 billion of multiyear contracts in 2026, led by Anthropic. The demand is in hand. What is still open is whether the revenue from those deals arrives on time, because Akamai is already paying for the data center space and equipment to serve them."
+    },
     {
       "headline": "3 AI Software Stocks Investors Are Watching As Chip Controls Reshape Demand",
       "source": "Yahoo",
@@ -47,54 +75,54 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-30",
+  "data_asof": "2026-12-31",
   "price": {
-    "last": 21.67,
-    "open": 20.98,
-    "prev_close": 20.31,
-    "move_day_pct": 6.7,
-    "move_open_close_pct": 3.29,
-    "move_week_pct": 5.86
+    "last": 20.94,
+    "open": 22.49,
+    "prev_close": 21.67,
+    "move_day_pct": -3.37,
+    "move_open_close_pct": -6.87,
+    "move_week_pct": 1.45
   },
   "indicators": {
     "rsi14": {
-      "value": 60.7,
-      "read": "Firm \u2014 approaching overbought"
+      "value": 56.4,
+      "read": "Neutral"
     },
     "macd": {
-      "macd": 0.559,
-      "signal": 0.305,
-      "hist": 0.254,
-      "hist_prev": 0.213,
-      "read": "Bullish \u2014 MACD above signal, momentum building"
+      "macd": 0.576,
+      "signal": 0.359,
+      "hist": 0.217,
+      "hist_prev": 0.254,
+      "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 22.06,
-      "lower": 17.21,
-      "mid": 19.64,
-      "pctb": 0.919,
-      "read": "Near the upper band"
+      "upper": 22.11,
+      "lower": 17.49,
+      "mid": 19.8,
+      "pctb": 0.746,
+      "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 172.24,
-      "read": "172% above its 52-week low"
+      "value": 163.07,
+      "read": "163% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -35.31,
-      "read": "35% below its 52-week high"
+      "value": -37.49,
+      "read": "37% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 22.15,
-      "pct": -2.17,
-      "read": "2% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 22.14,
+      "pct": -5.42,
+      "read": "5% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 1.35,
-      "pct_of_price": 6.21,
+      "value": 1.38,
+      "pct_of_price": 6.58,
       "read": "High daily volatility"
     },
     "rel_volume": {
-      "value": 1.15,
+      "value": 0.85,
       "read": "Roughly average volume"
     },
     "mfi14": {
@@ -104,6 +132,6 @@
   },
   "low_52w": 7.96,
   "high_52w": 33.5,
-  "ma50": 19.44,
-  "ma200": 22.15
+  "ma50": 19.42,
+  "ma200": 22.14
 }

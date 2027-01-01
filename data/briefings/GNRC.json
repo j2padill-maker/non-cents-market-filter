@@ -2,7 +2,7 @@
   "ticker": "GNRC",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-30T16:46:34.125463-08:00",
+  "generated_at": "2026-12-31T16:46:30.562079-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -82,50 +82,50 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-30",
+  "data_asof": "2026-12-31",
   "price": {
-    "last": 238.77,
-    "open": 239.1,
-    "prev_close": 239.06,
-    "move_day_pct": -0.12,
-    "move_open_close_pct": -0.14,
-    "move_week_pct": 7.78
+    "last": 235.59,
+    "open": 236.6,
+    "prev_close": 238.77,
+    "move_day_pct": -1.33,
+    "move_open_close_pct": -0.43,
+    "move_week_pct": 4.65
   },
   "indicators": {
     "rsi14": {
-      "value": 61.1,
-      "read": "Firm \u2014 approaching overbought"
+      "value": 58.8,
+      "read": "Neutral"
     },
     "macd": {
-      "macd": 8.341,
-      "signal": 6.621,
-      "hist": 1.719,
-      "hist_prev": 1.898,
+      "macd": 8.188,
+      "signal": 6.935,
+      "hist": 1.254,
+      "hist_prev": 1.719,
       "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 248.4,
-      "lower": 198.91,
-      "mid": 223.66,
-      "pctb": 0.805,
-      "read": "Near the upper band"
+      "upper": 249.09,
+      "lower": 198.78,
+      "mid": 223.94,
+      "pctb": 0.732,
+      "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 75.09,
-      "read": "75% above its 52-week low"
+      "value": 72.76,
+      "read": "73% above its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -19.21,
-      "read": "19% below its 52-week high"
+      "value": -20.28,
+      "read": "20% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 220.78,
-      "pct": 8.15,
-      "read": "8% above its 200-day average \u2014 long-term uptrend"
+      "ma200": 220.93,
+      "pct": 6.64,
+      "read": "7% above its 200-day average \u2014 long-term uptrend"
     },
     "atr14": {
-      "value": 10.39,
-      "pct_of_price": 4.35,
+      "value": 10.09,
+      "pct_of_price": 4.28,
       "read": "High daily volatility"
     },
     "rel_volume": {
@@ -133,12 +133,12 @@
       "read": "Roughly average volume"
     },
     "mfi14": {
-      "value": 57.2,
+      "value": 59.2,
       "read": "Neutral money flow"
     }
   },
   "low_52w": 136.37,
   "high_52w": 295.54,
-  "ma50": 207.64,
-  "ma200": 220.78
+  "ma50": 208.46,
+  "ma200": 220.93
 }

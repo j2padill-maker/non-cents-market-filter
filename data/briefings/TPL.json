@@ -2,7 +2,7 @@
   "ticker": "TPL",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-30T16:46:49.412184-08:00",
+  "generated_at": "2026-12-31T16:46:42.671964-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -29,20 +29,6 @@
       "url": "https://finnhub.io/api/news?id=00bb85710be69573d77f2aa7d6d7df8edfbed0519a4a166eb7a2fb38af202e5b",
       "datetime": 1798183800,
       "summary": "I will give you three of Murray Stahl's lessons that shaped my portfolio the most and give the stocks I\u00e2\u0080\u0099d buy today because of these lessons."
-    },
-    {
-      "headline": "Is Texas Pacific Land Stock Underperforming the Dow?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=127871a831a47d6efded0018733131202c5867cbb850f00564d86496be306854",
-      "datetime": 1798118318,
-      "summary": "Texas Pacific Land has significantly underperformed the broader market amid valuation concerns and commodity exposure, while analysts remain moderately bullish on its prospects."
-    },
-    {
-      "headline": "The Highest Quality Dividend Growth Stocks In December 2026",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=510488a3002899df8457f67f850afd20833016877e40c05975d200532f644fbe",
-      "datetime": 1798106413,
-      "summary": "Dividend growth stocks: 34 of 765 scored at least 6 on all nine quality factors, down from 37 in June; LRCX alone scored at least 8 on every factor."
     }
   ],
   "filings": [
@@ -68,54 +54,54 @@
   "script_text": null,
   "audio_cached": false,
   "status": "ok",
-  "data_asof": "2026-12-30",
+  "data_asof": "2026-12-31",
   "price": {
-    "last": 280.57,
-    "open": 279.44,
-    "prev_close": 282.04,
-    "move_day_pct": -0.52,
-    "move_open_close_pct": 0.4,
-    "move_week_pct": 1.48
+    "last": 275.18,
+    "open": 280.99,
+    "prev_close": 280.57,
+    "move_day_pct": -1.92,
+    "move_open_close_pct": -2.07,
+    "move_week_pct": -0.22
   },
   "indicators": {
     "rsi14": {
-      "value": 52.7,
+      "value": 48.3,
       "read": "Neutral"
     },
     "macd": {
-      "macd": -0.963,
-      "signal": -4.099,
-      "hist": 3.136,
-      "hist_prev": 3.382,
+      "macd": -0.96,
+      "signal": -3.471,
+      "hist": 2.511,
+      "hist_prev": 3.136,
       "read": "Bullish \u2014 MACD above signal"
     },
     "bollinger_pctb": {
-      "upper": 287.97,
-      "lower": 256.78,
-      "mid": 272.38,
-      "pctb": 0.763,
+      "upper": 288.05,
+      "lower": 256.8,
+      "mid": 272.43,
+      "pctb": 0.588,
       "read": "Mid-band \u2014 no extreme"
     },
     "pct_from_52w_low": {
-      "value": 11.85,
+      "value": 9.71,
       "read": "Just off its 52-week low"
     },
     "pct_from_52w_high": {
-      "value": -47.74,
-      "read": "48% below its 52-week high"
+      "value": -48.75,
+      "read": "49% below its 52-week high"
     },
     "price_vs_ma200": {
-      "ma200": 368.13,
-      "pct": -23.79,
-      "read": "24% below its 200-day average \u2014 long-term downtrend"
+      "ma200": 366.88,
+      "pct": -24.99,
+      "read": "25% below its 200-day average \u2014 long-term downtrend"
     },
     "atr14": {
-      "value": 10.3,
-      "pct_of_price": 3.67,
+      "value": 10.22,
+      "pct_of_price": 3.71,
       "read": "Elevated volatility"
     },
     "rel_volume": {
-      "value": 0.57,
+      "value": 1.04,
       "read": "Roughly average volume"
     },
     "mfi14": {
@@ -125,6 +111,6 @@
   },
   "low_52w": 250.84,
   "high_52w": 536.9,
-  "ma50": 286.63,
-  "ma200": 368.13
+  "ma50": 285.31,
+  "ma200": 366.88
 }
