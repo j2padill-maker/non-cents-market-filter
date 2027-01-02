@@ -2,7 +2,7 @@
   "ticker": "TER",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-31T16:46:35.474785-08:00",
+  "generated_at": "2027-01-01T16:46:42.084093-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,13 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "Micron Alone Would Be the \u201cThird Largest Test Company,\u201d Says Its CEO. Rivals Have a Hard Act to Copy",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=ccfb48cfc07396f0438454bec91903c837e28c2f3888ac0f303c49db3aeab4df",
+      "datetime": 1798809625,
+      "summary": "Key TakeawaysMicron CEO Sanjay Mehrotra says Micron builds its own chip testers and would rank about third as a test company. That matters most in high-bandwidth memory (HBM), where one bad die can ruin a whole stack."
+    },
     {
       "headline": "VRT Gains From Strong Operating Margin Growth: Can It Beat APH & TER?",
       "source": "Yahoo",
@@ -50,13 +57,6 @@
       "url": "https://finnhub.io/api/news?id=abfc40ff9cd5167b16f336c5ea98b3207cbe8f15308f9c16219a7da3de4c8d07",
       "datetime": 1798635312,
       "summary": "If you own a chip fund such as SMH, you probably own Lam Research. It makes the machines that make chips, and about a third of its sales come from China. In late December Congress voted to limit chip sales to China. Lam's stock is down $16, or 8%, since the last close before that vote. It closed at $181.22 on Tuesday, December 29."
-    },
-    {
-      "headline": "Stock Market Today: Alphabet Hack (GOOGL), Micron Slide (MU) and a Death Cross (SPY) Weigh on Wall Street",
-      "source": "ChartMill",
-      "url": "https://finnhub.io/api/news?id=137b794b5498ae9d03f45dc452f2bb44c8fa280913db1cb9fdc1b10256b64bee",
-      "datetime": 1798627953,
-      "summary": "Wall Street fell for a second day on December 29. Alphabet disclosed a hack of its Gemini code, Micron lost ground for a seventh session and a weak Treasury auction pushed yields up. Moderna and cybersecurity stocks went the other way."
     }
   ],
   "filings": [
@@ -85,10 +85,10 @@
   "data_asof": "2026-12-31",
   "price": {
     "last": 215.25,
-    "open": 216.03,
+    "open": 216.17,
     "prev_close": 217.18,
     "move_day_pct": -0.89,
-    "move_open_close_pct": -0.36,
+    "move_open_close_pct": -0.43,
     "move_week_pct": -4.92
   },
   "indicators": {

@@ -2,7 +2,7 @@
   "ticker": "ZS",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-31T16:46:38.471606-08:00",
+  "generated_at": "2027-01-01T16:46:44.570206-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -17,6 +17,27 @@
   ],
   "news": [
     {
+      "headline": "Billionaire Bill Ackman Warns of a \u2018Massive\u2019 Cybersecurity Threat and These 2 Stocks Could Benefit",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=8ad1b0ead90cb079eaa36fcc0c6b744388dbcf8ed300613a638cfdda681fea7d",
+      "datetime": 1798823233,
+      "summary": "After a hacker lifted Gemini code from Alphabet, Bill Ackman demanded a DEFCON 1 response and a crowd-powered defense against agent swarms. Two cybersecurity giants already doubled this year, so the real question is whether they can keep delivering."
+    },
+    {
+      "headline": "The Nasdaq-100 Just Dumped CoreWeave And Smart Money Quietly Rotated Into Profitable AI Software Instead",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=0bd2b6e1b7a0d20012f760cf18d76b4d9d47e267b3b6a923b9e19ce0a233dab3",
+      "datetime": 1798810622,
+      "summary": "CoreWeave posted record growth and still got booted from the Nasdaq-100 within six months. Palantir and CrowdStrike reported the same season and moved the other way. The gap comes down to who pays for AI, and how."
+    },
+    {
+      "headline": "Is CrowdStrike the Overlooked Way to Play the Next Phase of the AI Boom?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=7209edd1e7c070ebc43397fbe1147f2535432262e25462dc81fd3eb9a1d911fe",
+      "datetime": 1798744200,
+      "summary": "CrowdStrike's AI-security revenue is surging, with record ARR growth and a pending $44 billion Zscaler deal, but shares trading near 2,800 times earnings leave little room for error in 2027."
+    },
+    {
       "headline": "The Cybersecurity Rally Can Go A Lot Further In 2027",
       "source": "SeekingAlpha",
       "url": "https://finnhub.io/api/news?id=8a8703005f29d0bd49d9791c04cc0248370b9cdeaca29ea60b3328be87836784",
@@ -24,39 +45,18 @@
       "summary": ""
     },
     {
-      "headline": "My Top Three Tech Stocks For 2027",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=33e0604cceff2f2cc39e62d20eff681c6870f88dde15adecbef17f40a6d94625",
-      "datetime": 1798709831,
-      "summary": "Nvidia, Apple and CrowdStrike pair AI and iPhone catalysts with forward earnings multiples of 9.5x, 36x and nearly 180x amid market risks."
+      "headline": "Why SentinelOne's Losses Matter More Than Its Jump",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=5b7c5a135623ee6702b5f4919594dcf8a032e1924d67cf0687a7db6a7d1fc0b2",
+      "datetime": 1798731923,
+      "summary": "When a stock jumps on a day the market falls, the first place to look is the company itself. SentinelOne rose 7.7% on Wednesday, December 30. The S&P 500 fell 0.8% that day. Yet neither the earnings calendar nor S&P's index announcements showed anything for the company from December 27 to December 30, and it filed nothing with the SEC on December 30. What it had was a good day for cybersecurity st"
     },
     {
-      "headline": "Why Zscaler Stock Now Moves Almost in Step With CrowdStrike",
+      "headline": "Why Is Okta (OKTA) Up 20.8% Since Last Earnings Report?",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=98743be9346c26502e2501b960f58e3ed3382cc45bd420c43131e82fef58736e",
-      "datetime": 1798667415,
-      "summary": "Zscaler rose 6.57%, leaving it close to the roughly $318 a share its all-share deal is worth today."
-    },
-    {
-      "headline": "Sector Update: Tech Stocks Fall Late Afternoon",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=dd5aaf025d048ddbfb4a27cb5670eda811b7807aa9cc5a4f8b9c35601573d5f4",
-      "datetime": 1798664336,
-      "summary": "Tech stocks were lower late Wednesday afternoon, with the State Street Technology Select Sector SPDR"
-    },
-    {
-      "headline": "AI threats send CrowdStrike, Okta, and other cybersecurity stocks higher",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=e8c3d27e07e4a224b14dd88c612829f8793b8be8d03194b988fdd44e8380f8ac",
-      "datetime": 1798657915,
-      "summary": "AI now enables attacks \"on an industrial scale,\" France's prime minister warned. Cybersecurity stocks are jumping."
-    },
-    {
-      "headline": "Cloudflare Doubled in 2026. Now Comes a $2.3 Billion Bill for Its Biggest AI Deal",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=32d2fedfa812eae3a3220b7b0804320c61ffe857e1e396376d81f6c6eddfe957",
-      "datetime": 1798654080,
-      "summary": "Key TakeawaysCloudflare shares are up 100. 9% this year, far ahead of Akamai\u2019s 43."
+      "url": "https://finnhub.io/api/news?id=b00b1f848f7bd6dfb19351592aefb674c760ceb7b6b3ef3c6aa735800530c5a3",
+      "datetime": 1798731004,
+      "summary": "Okta (OKTA) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues."
     }
   ],
   "filings": [
@@ -85,10 +85,10 @@
   "data_asof": "2026-12-31",
   "price": {
     "last": 301.12,
-    "open": 305.58,
+    "open": 305.51,
     "prev_close": 304.39,
     "move_day_pct": -1.07,
-    "move_open_close_pct": -1.46,
+    "move_open_close_pct": -1.44,
     "move_week_pct": 4.83
   },
   "indicators": {

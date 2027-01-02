@@ -2,7 +2,7 @@
   "ticker": "FSLY",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-31T16:46:40.649839-08:00",
+  "generated_at": "2027-01-01T16:46:46.434035-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -78,10 +78,10 @@
   "data_asof": "2026-12-31",
   "price": {
     "last": 20.94,
-    "open": 22.49,
+    "open": 22.53,
     "prev_close": 21.67,
     "move_day_pct": -3.37,
-    "move_open_close_pct": -6.87,
+    "move_open_close_pct": -7.06,
     "move_week_pct": 1.45
   },
   "indicators": {

@@ -2,7 +2,7 @@
   "ticker": "DDOG",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-31T16:46:28.460372-08:00",
+  "generated_at": "2027-01-01T16:46:35.331783-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,13 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "What Makes Datadog (DDOG) a New Buy Stock",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=1afa715db047f3e8f68eb823f5c7e7a76f68579df834ae1e7ba293dddee76c92",
+      "datetime": 1798819203,
+      "summary": "Datadog (DDOG) might move higher on growing optimism about its earnings prospects, which is reflected by its upgrade to a Zacks Rank #2 (Buy)."
+    },
     {
       "headline": "Sector Update: Tech Stocks Fall Late Afternoon",
       "source": "Yahoo",
@@ -50,13 +57,6 @@
       "url": "https://finnhub.io/api/news?id=fa8bcf0288f255bed79672978ffd14aa0e3b5abb52b615f3cfe4d37aa5058aeb",
       "datetime": 1798705283,
       "summary": "Key TakeawaysDatadog stock gained 51. 3% in 2026 through Wednesday, beating rival Dynatrace\u2019s 31% despite a sharp November sell-off."
-    },
-    {
-      "headline": "S&P 500 Top Gainers and Losers in Today's US Session",
-      "source": "ChartMill",
-      "url": "https://finnhub.io/api/news?id=3f59f99fc5f18d1494848243a41558532bedf6971d04d22b1085f282645e7e49",
-      "datetime": 1798661133,
-      "summary": "S&P 500 top gainers and losers in today's US session, led by OKTA at 5.12% and SKYD at -6.05%, with ABT, GEN, CRWD, CEG, RKT and COIN among the listed movers."
     }
   ],
   "filings": [
@@ -85,10 +85,10 @@
   "data_asof": "2026-12-31",
   "price": {
     "last": 200.73,
-    "open": 204.54,
+    "open": 204.6,
     "prev_close": 202.44,
     "move_day_pct": -0.84,
-    "move_open_close_pct": -1.86,
+    "move_open_close_pct": -1.89,
     "move_week_pct": 2.83
   },
   "indicators": {

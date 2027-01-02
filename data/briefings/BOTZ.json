@@ -2,7 +2,7 @@
   "ticker": "BOTZ",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-31T16:46:36.728346-08:00",
+  "generated_at": "2027-01-01T16:46:43.048259-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -38,10 +38,10 @@
   "data_asof": "2026-12-31",
   "price": {
     "last": 30.86,
-    "open": 30.99,
+    "open": 31.0,
     "prev_close": 30.89,
     "move_day_pct": -0.1,
-    "move_open_close_pct": -0.42,
+    "move_open_close_pct": -0.45,
     "move_week_pct": -1.47
   },
   "indicators": {

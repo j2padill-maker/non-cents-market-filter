@@ -2,7 +2,7 @@
   "ticker": "MDB",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-31T16:46:24.807380-08:00",
+  "generated_at": "2027-01-01T16:46:31.648167-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,27 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "How Investors Are Reacting To MongoDB (MDB) Raised Full Year Guidance",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=c7dba196ec3c4a73abfea4673407e9c4e9a9cecee69bd1de118b670bc183f6fd",
+      "datetime": 1798801582,
+      "summary": "MongoDB reported a strong Q3 FY27, with non GAAP EPS of $1.68 and revenue of $781.7 million, and raised full year revenue and margin guidance on the back of solid demand for Atlas and Enterprise Advanced. The company paired upgraded guidance with new AI focused releases like MongoDB 9.0 and Atlas Infinite, plus the Firebolt acquisition and a larger share repurchase plan, underscoring a push to dee"
+    },
+    {
+      "headline": "Does MongoDB (MDB) Trade At A Discount To Future Cash Flow?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=357d3d323f69005cde7d0680807f44c83db74239cc3eeca6b74b6878111d049a",
+      "datetime": 1798797988,
+      "summary": "MongoDB has seen a steep share price reset in recent years, which puts the spotlight squarely on what investors are really paying for, its cash flows or something else. With the stock drifting lower again in 2026, the key issue now is whether the current US$281.72 price has a clear foundation in the cash the business can generate over time. The share price has fallen 34.4% over the past 5 years, w"
+    },
+    {
+      "headline": "Why MongoDB (MDB) Is Back In The Spotlight",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=6bfe96c0244ff9842dcbffd8917696e267e86256dcec53e4dfb7da84453b74e2",
+      "datetime": 1798794552,
+      "summary": "MongoDB (MDB) is back in focus after third quarter fiscal 2027 results topped earnings and revenue estimates, with management lifting full year guidance and outlining higher operating margin expectations. MongoDB\u2019s strong quarter lands after a tough stretch for holders, with the share price down 16.2% over the past 30 days and 21.3% over 90 days, contributing to a 29.5% year to date share price de"
+    },
     {
       "headline": "Surging Earnings Estimates Signal Upside for MongoDB (MDB) Stock",
       "source": "Yahoo",
@@ -36,27 +57,6 @@
       "url": "https://finnhub.io/api/news?id=04901a40eaecc5375c2fe59d487688a339ccce53ffccb95703826cce73c79b00",
       "datetime": 1798725301,
       "summary": "The consensus price target hints at a 45.1% upside potential for MongoDB (MDB). While empirical research shows that this sought-after metric is hardly effective, an upward trend in earnings estimate revisions could mean that the stock will witness an upside in the near term."
-    },
-    {
-      "headline": "Snowflake Was Left for Dead. Now It\u2019s Up 40% in 2026, and Our Model Sees 46% More",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=175e349beebe90d0bdbfa537fd3a471fba4760150388ea08a05c521253a92702",
-      "datetime": 1798648383,
-      "summary": "Four straight quarters of accelerating growth pulled Snowflake out of the doghouse, yet a deep GAAP loss and a lofty valuation leave almost no room for error. Does the AI bet justify the price, or is the rally running ahead of reality?"
-    },
-    {
-      "headline": "DDOG Stock Has Rallied 43% \u2014 Analyst Says Datadog\u2019s AI Opportunity Faces A New Challenge Heading Into 2027",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=22f0ef13671a08a2b0f99af3555e1577420b7aae954363f6b66701c3484ece15",
-      "datetime": 1798617149,
-      "summary": "Morningstar cut Datadog\u2019s economic moat, warning that rising competition and autonomous AI agents threaten pricing power."
-    },
-    {
-      "headline": "Snowflake Is Up 40% in 2026. Its February Report Has to Show AI Isn\u2019t Eating Its Margins",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=2bc50a49cb079ae9e8582e928aa368cf401edce4a75a216e18db48d68ceb8355",
-      "datetime": 1798613321,
-      "summary": "Key TakeawaysSnowflake stock is up 40. 1% in 2026, while MongoDB is down 30."
     }
   ],
   "filings": [
@@ -85,7 +85,7 @@
   "data_asof": "2026-12-31",
   "price": {
     "last": 281.72,
-    "open": 285.37,
+    "open": 285.38,
     "prev_close": 285.37,
     "move_day_pct": -1.28,
     "move_open_close_pct": -1.28,

@@ -2,7 +2,7 @@
   "ticker": "CGNX",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-31T16:46:32.390211-08:00",
+  "generated_at": "2027-01-01T16:46:38.959122-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -82,7 +82,7 @@
     },
     "atr14": {
       "value": 1.73,
-      "pct_of_price": 3.61,
+      "pct_of_price": 3.62,
       "read": "Elevated volatility"
     },
     "rel_volume": {

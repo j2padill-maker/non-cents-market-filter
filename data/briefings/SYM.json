@@ -2,7 +2,7 @@
   "ticker": "SYM",
   "user_id": "local",
   "session": "close",
-  "generated_at": "2026-12-31T16:46:34.415028-08:00",
+  "generated_at": "2027-01-01T16:46:41.124733-08:00",
   "disclaimer": "Informational only. Not financial advice.",
   "selected_indicators": [
     "rsi14",
@@ -16,6 +16,13 @@
     "mfi14"
   ],
   "news": [
+    {
+      "headline": "Is Trending Stock Symbotic Inc. (SYM) a Buy Now?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=cf3ed1b431339fe6f5759486a33be49862bc6dbf677a8eb186639d6b7c87baa5",
+      "datetime": 1798722003,
+      "summary": "Recently, Zacks.com users have been paying close attention to SYMBOTIC INC (SYM). This makes it worthwhile to examine what the stock has in store."
+    },
     {
       "headline": "Symbotic And Why The Walmart Dependency Doesn't Worry Me",
       "source": "SeekingAlpha",
